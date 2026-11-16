@@ -77,7 +77,7 @@ struct Event: Codable, Identifiable {
     }
     var awayFirst: Bool { title.contains(" at ") }
     var matchup: String {
-        guard let h = homeAbbr, let a = awayAbbr else { return String(title.prefix(26)) }
+        guard let h = homeAbbr, let a = awayAbbr else { return title }
         return awayFirst ? "\(a) @ \(h)" : "\(h) v \(a)"
     }
     /// The service to open: the first one that is owned or unconfirmed.
@@ -200,6 +200,58 @@ struct TVNote {
     let text: String
 }
 
+/// A one-line game update (kick-off, a goal, full time) shown briefly under the pill instead of opening the full view.
+struct GameAlert: Equatable {
+    enum Kind { case start, score, final }
+    let id: String
+    let kind: Kind
+    let emoji: String
+    let headline: String
+    let text: String
+}
+
+/// What one ESPN scoreboard poll says about one game.
+struct FeedUpdate {
+    var state: String?
+    var status: String?
+    var home: String?
+    var away: String?
+    var phase: String?
+    /// Match time, in seconds, of the newest scoring play, card or substitution.
+    var eventMax: Double?
+    /// Newest scoring play as "B. Saka 67'", and how many scoring plays the feed lists.
+    var scorer: String?
+    var scoringPlays: Int = 0
+}
+
+/// The newest line of ESPN's play-by-play for a game: "77'" and "Goal! Germany 5, Netherlands 0. …".
+struct LatestPlay {
+    let clock: String?
+    let text: String
+
+    /// Reads ESPN's game summary: soccer commentary, the current NFL drive, or the play list (NBA, NHL, MLB),
+    /// falling back to key events. Nil when the summary has none of these.
+    static func from(_ root: [String: Any], sport: String) -> LatestPlay? {
+        func shown(_ d: [String: Any], _ k: String) -> String? { (d[k] as? [String: Any])?["displayValue"] as? String }
+        func text(_ d: [String: Any]) -> String? { (d["text"] as? String).flatMap { $0.isEmpty ? nil : $0 } }
+        if let c = (root["commentary"] as? [[String: Any]])?.last(where: { text($0) != nil }) {
+            return LatestPlay(clock: shown(c, "time"), text: text(c)!)
+        }
+        let drives = root["drives"] as? [String: Any]
+        let drivePlay = ((drives?["current"] as? [String: Any])?["plays"] as? [[String: Any]])?.last
+            ?? ((drives?["previous"] as? [[String: Any]])?.last?["plays"] as? [[String: Any]])?.last
+        if let p = drivePlay ?? (root["plays"] as? [[String: Any]])?.last, let t = text(p) {
+            let period = ((p["period"] as? [String: Any])?["number"] as? Int).map { (sport == "hockey" ? "P" : "Q") + String($0) }
+            let when = sport == "baseball" ? "" : [period, shown(p, "clock")].compactMap { $0 }.joined(separator: " ")
+            return LatestPlay(clock: when.isEmpty ? nil : when, text: t)
+        }
+        if let k = (root["keyEvents"] as? [[String: Any]])?.last(where: { text($0) != nil }) {
+            return LatestPlay(clock: shown(k, "clock"), text: text(k)!)
+        }
+        return nil
+    }
+}
+
 struct Payload: Codable {
     let generatedAt: String
     let events: [Event]
@@ -243,7 +295,12 @@ final class Store: ObservableObject {
     @Published var now = Date()
     @Published var revealed: Set<String> = []
     @Published var pulse = false
-    @Published var hover = false
+    /// Pointer over the island. Opening it fetches the shown game's latest play so the full view is current.
+    @Published var hover = false {
+        didSet { if hover, !oldValue { fetchLatest() } }
+    }
+    /// Latest play per game id, fetched only while the full view is open (the summary is a few hundred KB).
+    @Published var latest: [String: LatestPlay] = [:]
     /// The game picked in the switcher. Cleared once that game is no longer on, which brings back the automatic choice.
     @Published var selectedId: String?
     /// Show the island all day (next game when nothing is on), as the app used to.
@@ -263,7 +320,11 @@ final class Store: ObservableObject {
         if loaded { return "Nothing on the schedule right now." }
         return loadFailed ? "Can't reach the board · retrying" : "Loading…"
     }
-    private var liveIds: Set<String> = []
+    /// Games whose "on now" alert has been shown this session, so a game is announced once, not on every reload.
+    private var announced: Set<String> = []
+    /// The small update line under the pill (kick-off, goal, full time). Cleared after a few seconds.
+    @Published var alert: GameAlert?
+    private var alertClear: DispatchWorkItem?
     private var lastActive: Date?
     private var lingerId: String?
     /// Events whose state has come from the ESPN poll, so their `pre` can be trusted over the clock.
@@ -421,13 +482,33 @@ final class Store: ObservableObject {
                 return
             }
             DispatchQueue.main.async {
-                self?.events = p.events + (fakeLive ? fakeEvents() : [])
-                let first = self?.loaded == false
-                self?.loaded = true
-                self?.loadFailed = false
-                self?.tick()
+                guard let self = self else { return }
+                // today.json is published hourly, so for games already polled from ESPN its state, clock and score
+                // are older than what we have. Keep ours; otherwise every reload flips a live game back to "pre".
+                let old = Dictionary(self.events.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+                var fresh = p.events + (fakeLive ? fakeEvents() : [])
+                for i in fresh.indices where self.polled.contains(fresh[i].id) {
+                    guard let o = old[fresh[i].id] else { continue }
+                    fresh[i].state = o.state
+                    fresh[i].statusText = o.statusText
+                    fresh[i].score = o.score
+                }
+                self.events = fresh
+                let first = !self.loaded
+                self.loaded = true
+                self.loadFailed = false
+                self.tick()
                 // `--demo` opens the island once at launch, for checking the expanded layout.
-                if first, CommandLine.arguments.contains("--demo") { self?.announce() }
+                // `--select ID` picks that game in the switcher at launch, as a click on its chip would.
+                if first, let i = CommandLine.arguments.firstIndex(of: "--select"), i + 1 < CommandLine.arguments.count {
+                    self.selectedId = CommandLine.arguments[i + 1]
+                    self.refreshOnAir()
+                }
+                if first, CommandLine.arguments.contains("--demo") { self.expandBriefly() }
+                // `--demo-alert` shows a sample update line, for checking the small alert layout.
+                if first, CommandLine.arguments.contains("--demo-alert") {
+                    self.flash(GameAlert(id: "demo", kind: .score, emoji: "⚽️", headline: "GOAL", text: "B. Saka 67' · ARS 2  CHE 1"))
+                }
             }
         }.resume()
     }
@@ -438,9 +519,30 @@ final class Store: ObservableObject {
         let hot = events.filter { $0.feed != nil && $0.state != "post" && (isActive($0) || abs($0.date.timeIntervalSince(now)) < 600) }
         for feed in Set(hot.compactMap { $0.feed }) { poll(feed) }
         refreshOnAir()
+        if hover || pulse { fetchLatest() }
     }
 
-    /// Works out whether the island should be up, drops a stale selection, and opens the island when a game goes live.
+    /// The latest play to show in place of the game's description: live games only, and never for a hidden score,
+    /// since the play-by-play gives goals away.
+    func latestFor(_ e: Event) -> LatestPlay? {
+        isLive(e) && !scoreHidden(e) ? latest[e.id] : nil
+    }
+
+    /// Fetches ESPN's game summary for the game on show and keeps its newest play.
+    func fetchLatest() {
+        guard let e = shown, isLive(e), !scoreHidden(e), let feed = e.feed else { return }
+        let espnId = e.id.components(separatedBy: "-").dropFirst().joined(separator: "-")
+        guard let url = URL(string: "\(espnBase)/\(feed)/summary?event=\(espnId)") else { return }
+        var req = URLRequest(url: url)
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        URLSession.shared.dataTask(with: req) { [weak self] data, _, _ in
+            guard let data = data, let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let play = LatestPlay.from(root, sport: e.sport) else { return }
+            DispatchQueue.main.async { self?.latest[e.id] = play }
+        }.resume()
+    }
+
+    /// Works out whether the island should be up, drops a stale selection, and flags a game the first time it goes live.
     func refreshOnAir() {
         let a = active
         if let s = selectedId, !a.contains(where: { $0.id == s }) { selectedId = nil }
@@ -451,16 +553,55 @@ final class Store: ObservableObject {
         let on = !a.isEmpty || (lastActive.map { now.timeIntervalSince($0) < 300 } ?? false)
         if !on { lingerId = nil }
         if on != onAir { onAir = on }
-        let ids = Set(live.filter { $0.timeTbc != true }.map(\.id))
-        if loaded, !ids.subtracting(liveIds).isEmpty { announce() }
-        liveIds = ids
+        guard loaded else { return }
+        // A game with a feed counts as started only once ESPN says so, not from the clock alone (it may be delayed).
+        for e in live where e.timeTbc != true && !announced.contains(e.id) && (e.feed == nil || polled.contains(e.id)) {
+            announced.insert(e.id)
+            if e.rank < 2 || e.id == chosen?.id {
+                flash(GameAlert(id: e.id, kind: .start, emoji: e.emoji, headline: "ON NOW", text: e.title))
+            }
+        }
     }
 
-    func announce() {
+    /// Shows the small update line under the pill for a few seconds. A newer alert replaces an older one.
+    func flash(_ a: GameAlert) {
+        alertClear?.cancel()
+        withAnimation(.spring(response: 0.36, dampingFraction: 0.82)) { alert = a }
+        let w = DispatchWorkItem { [weak self] in
+            withAnimation(.spring(response: 0.36, dampingFraction: 0.82)) { self?.alert = nil }
+        }
+        alertClear = w
+        DispatchQueue.main.asyncAfter(deadline: .now() + 7, execute: w)
+    }
+
+    /// Opens the full view for a few seconds. Only the `--demo` launch flag uses this now.
+    func expandBriefly() {
         withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { pulse = true }
+        fetchLatest()
         DispatchQueue.main.asyncAfter(deadline: .now() + 8) { [weak self] in
             withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { self?.pulse = false }
         }
+    }
+
+    /// The update worth flashing when a poll changes a game: the final whistle, or a score in a sport where
+    /// scores are rare enough to be news (not basketball or cricket). Only for the game on show, tier 1 and picks.
+    /// Score alerts never fire for a game whose score is hidden, since even "goal" would give it away.
+    private func alertFor(before b: Event, after e: Event, update u: FeedUpdate) -> GameAlert? {
+        guard b.state == "in", e.rank < 2 || e.id == shown?.id else { return nil }
+        if e.state == "post" {
+            let word = e.sport == "soccer" || e.sport == "rugby" ? "FULL TIME" : "FINAL"
+            return GameAlert(id: e.id, kind: .final, emoji: e.emoji, headline: word, text: scoreHidden(e) ? e.title : e.scoreLine)
+        }
+        let words = ["soccer": "GOAL", "hockey": "GOAL", "football": "SCORE", "rugby": "SCORE", "baseball": "RUN"]
+        guard e.state == "in", let word = words[e.sport], !scoreHidden(e) else { return nil }
+        let num = { (s: String?) in s.flatMap { Int(e.shortScore($0)) } }
+        guard let bh = num(b.score?.home), let ba = num(b.score?.away),
+              let h = num(e.score?.home), let a = num(e.score?.away), h + a > bh + ba else { return nil }
+        let team = h > bh ? (e.homeAbbr ?? e.home ?? "") : (e.awayAbbr ?? e.away ?? "")
+        // Name the scorer only when the feed's list of goals has caught up with the score, so it is this goal.
+        let who = (e.sport == "soccer" || e.sport == "hockey") && u.scoringPlays == h + a ? u.scorer : nil
+        let text = [who ?? team, e.scoreLine].filter { !$0.isEmpty }.joined(separator: " · ")
+        return GameAlert(id: e.id, kind: .score, emoji: e.emoji, headline: word, text: text)
     }
 
     private func poll(_ feed: String) {
@@ -471,34 +612,52 @@ final class Store: ObservableObject {
             guard let data = data,
                   let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                   let evs = root["events"] as? [[String: Any]] else { return }
-            var updates: [String: (String?, String?, String?, String?, String?, Double?)] = [:]
+            var updates: [String: FeedUpdate] = [:]
             for ev in evs {
                 guard let id = ev["id"] as? String,
                       let comp = (ev["competitions"] as? [[String: Any]])?.first else { continue }
                 let status = (comp["status"] as? [String: Any]) ?? (ev["status"] as? [String: Any]) ?? [:]
                 let type = status["type"] as? [String: Any] ?? [:]
-                var home: String?, away: String?
+                var u = FeedUpdate(state: type["state"] as? String,
+                                   status: (status["summary"] as? String) ?? (type["shortDetail"] as? String),
+                                   phase: type["name"] as? String)
                 for c in comp["competitors"] as? [[String: Any]] ?? [] {
                     let s = (c["score"] as? String) ?? ((c["score"] as? [String: Any])?["displayValue"] as? String)
-                    if c["homeAway"] as? String == "home" { home = s } else { away = s }
+                    if c["homeAway"] as? String == "home" { u.home = s } else { u.away = s }
                 }
-                // Match time, in seconds, of the newest scoring play, card or substitution.
-                let eventMax = (comp["details"] as? [[String: Any]] ?? []).compactMap { ($0["clock"] as? [String: Any])?["value"] as? Double }.max()
-                updates[id] = (type["state"] as? String, (status["summary"] as? String) ?? (type["shortDetail"] as? String), home, away, type["name"] as? String, eventMax)
+                let details = comp["details"] as? [[String: Any]] ?? []
+                let secs = { (d: [String: Any]) in (d["clock"] as? [String: Any])?["value"] as? Double }
+                u.eventMax = details.compactMap(secs).max()
+                let scoring = details.filter { $0["scoringPlay"] as? Bool == true }
+                u.scoringPlays = scoring.count
+                if let last = scoring.max(by: { (secs($0) ?? 0) < (secs($1) ?? 0) }) {
+                    let athlete = (last["athletesInvolved"] as? [[String: Any]])?.first
+                    let name = (athlete?["shortName"] as? String) ?? (athlete?["displayName"] as? String)
+                    let clock = (last["clock"] as? [String: Any])?["displayValue"] as? String
+                    let own = ((last["type"] as? [String: Any])?["text"] as? String)?.localizedCaseInsensitiveContains("own") == true
+                    u.scorer = name.map { [$0 + (own ? " (og)" : ""), clock].compactMap { $0 }.joined(separator: " ") }
+                }
+                updates[id] = u
             }
             DispatchQueue.main.async {
                 guard let self = self else { return }
                 var changed = self.events
+                var alerts: [GameAlert] = []
                 for i in changed.indices where changed[i].feed == feed {
                     let espnId = changed[i].id.components(separatedBy: "-").dropFirst().joined(separator: "-")
                     guard let u = updates[espnId] else { continue }
-                    let clock = u.0 == "in" ? self.liveClock(changed[i], phaseName: u.4, feedText: u.1, eventMax: u.5) : u.1
-                    if let st = u.0 { changed[i].state = st; self.polled.insert(changed[i].id) }
+                    let before = changed[i]
+                    let seenBefore = self.polled.contains(before.id)
+                    let clock = u.state == "in" ? self.liveClock(changed[i], phaseName: u.phase, feedText: u.status, eventMax: u.eventMax) : u.status
+                    if let st = u.state { changed[i].state = st; self.polled.insert(changed[i].id) }
                     if let d = clock { changed[i].statusText = d }
-                    if changed[i].state != "pre" { changed[i].score = Score(home: u.2, away: u.3) }
+                    if changed[i].state != "pre" { changed[i].score = Score(home: u.home, away: u.away) }
+                    // The first poll since launch is only a baseline: nothing has "just happened" yet.
+                    if seenBefore, self.loaded, let a = self.alertFor(before: before, after: changed[i], update: u) { alerts.append(a) }
                 }
                 self.events = changed
                 self.refreshOnAir()
+                if let a = alerts.last { self.flash(a) }
             }
         }.resume()
     }
@@ -511,33 +670,47 @@ struct IslandView: View {
     let notchWidth: CGFloat
     let barHeight: CGFloat
     private var expanded: Bool { store.hover || store.pulse }
+    /// The small update line shows only while the full view is closed; hovering opens the full view as usual.
+    private var alert: GameAlert? { expanded ? nil : store.alert }
     private var spring: Animation { .spring(response: 0.36, dampingFraction: 0.82) }
 
     var body: some View {
+        let pill = pillText
+        let collapsed = collapsedWidth(pill)
+        let width = expanded ? max(440, collapsed) : alert.map { max(collapsed, alertWidth($0)) } ?? collapsed
+        let radius: CGFloat = expanded ? 28 : alert != nil ? 18 : 13
         VStack(spacing: 0) {
             VStack(spacing: 0) {
-                collapsedRow.frame(height: barHeight)
+                collapsedRow(pill).frame(height: barHeight)
+                if let a = alert { alertRow(a).transition(.opacity) }
                 if expanded { expandedBody.transition(.opacity) }
             }
-            .frame(width: expanded ? 440 : collapsedWidth)
+            .frame(width: width)
             .background(Color.black)
-            .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: expanded ? 28 : 13, bottomTrailingRadius: expanded ? 28 : 13, style: .continuous))
-            .shadow(color: .black.opacity(expanded ? 0.4 : 0), radius: 20, y: 10)
+            .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: radius, bottomTrailingRadius: radius, style: .continuous))
+            .shadow(color: .black.opacity(expanded ? 0.4 : alert != nil ? 0.25 : 0), radius: 20, y: 10)
             .background(GeometryReader { g in Color.clear.onAppear { store.pillSize = g.size }.onChange(of: g.size) { _, n in store.pillSize = n } })
             Spacer(minLength: 0)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .environment(\.colorScheme, .dark)
         .animation(spring, value: expanded)
+        .animation(spring, value: store.alert)
     }
 
-    private var collapsedWidth: CGFloat { notchWidth > 0 ? notchWidth + 250 : 290 }
+    /// What the collapsed pill says, worked out once so the width can be measured from the same strings.
+    private struct PillText {
+        let emoji: String
+        let live: Bool
+        let left: String
+        let right: String
+        let others: Int
+    }
 
-    private var collapsedRow: some View {
+    private var pillText: PillText {
         let t = store.shown
         let live = t.map(store.isLive) ?? false
         let ended = t.map(store.isEnded) ?? false
-        let others = store.active.filter { $0.id != t?.id }.count
         let left: String = {
             guard let t = t else { return store.loaded ? "Nothing on" : "Matchday" }
             if store.hasScore(t) && !store.scoreHidden(t) { return t.scoreLine }
@@ -545,25 +718,76 @@ struct IslandView: View {
         }()
         let right: String = {
             guard let t = t else { return "" }
-            if live { return store.scoreHidden(t) ? "LIVE" : String((t.statusText ?? "LIVE").prefix(16)) }
-            if ended { return store.scoreHidden(t) ? "Ended" : String((t.statusText ?? "Ended").prefix(16)) }
+            // Manual events (darts) carry an empty status, so fall back to the plain word.
+            let status = t.statusText.flatMap { $0.isEmpty ? nil : String($0.prefix(16)) }
+            if live { return store.scoreHidden(t) ? "LIVE" : status ?? "LIVE" }
+            if ended { return store.scoreHidden(t) ? "Ended" : status ?? "Ended" }
             return store.whenText(t)
         }()
-        return HStack(spacing: 7) {
-            Text(t?.emoji ?? "🏟️").font(.system(size: 12))
-            if live { Circle().fill(Color.red).frame(width: 6, height: 6) }
-            Text(left).font(.system(size: 12, weight: .semibold)).monospacedDigit().lineLimit(1)
-            if others > 0 {
-                Text("+\(others)").font(.system(size: 10, weight: .bold)).foregroundStyle(.white.opacity(0.7))
-                    .padding(.horizontal, 5).padding(.vertical, 1)
-                    .background(Capsule().fill(Color.white.opacity(0.16)))
+        return PillText(emoji: t?.emoji ?? "🏟️", live: live, left: left, right: right,
+                        others: store.active.filter { $0.id != t?.id }.count)
+    }
+
+    private func textWidth(_ s: String, _ size: CGFloat, _ weight: NSFont.Weight, kerning: CGFloat = 0) -> CGFloat {
+        let w = (s as NSString).size(withAttributes: [.font: NSFont.monospacedDigitSystemFont(ofSize: size, weight: weight)]).width
+        return ceil(w + kerning * CGFloat(s.count))
+    }
+
+    /// Room each side needs: padding, emoji, live dot, text and the "+n" badge on the left; text and padding on the right.
+    private func leftWidth(_ p: PillText) -> CGFloat {
+        14 + 17 + 7 + (p.live ? 13 : 0) + textWidth(p.left, 12, .semibold) + (p.others > 0 ? 7 + 10 + textWidth("+\(p.others)", 10, .bold) : 0)
+    }
+    private func rightWidth(_ p: PillText) -> CGFloat { textWidth(p.right, 12, .medium) + 14 }
+    /// On a notched screen both sides get the same width so the pill stays centred on the notch.
+    private func sideWidth(_ p: PillText) -> CGFloat { min(max(leftWidth(p), rightWidth(p), 125), 260) }
+
+    /// The pill grows to fit its text, up to a cap, so names are not cut short while there is room.
+    private func collapsedWidth(_ p: PillText) -> CGFloat {
+        if notchWidth > 0 { return notchWidth + 2 * sideWidth(p) }
+        return min(max(leftWidth(p) + 16 + rightWidth(p), 290), 560)
+    }
+
+    private func alertWidth(_ a: GameAlert) -> CGFloat {
+        min(14 + 17 + 8 + textWidth(a.headline, 11, .bold, kerning: 0.5) + 8 + textWidth(a.text, 12, .semibold) + 14, 560)
+    }
+
+    private func collapsedRow(_ p: PillText) -> some View {
+        // Only a notch needs each side boxed in; without one, the left text takes whatever the right does not use.
+        let side: CGFloat? = notchWidth > 0 ? sideWidth(p) - 14 : nil
+        return HStack(spacing: 0) {
+            HStack(spacing: 7) {
+                Text(p.emoji).font(.system(size: 12))
+                if p.live { Circle().fill(Color.red).frame(width: 6, height: 6) }
+                Text(p.left).font(.system(size: 12, weight: .semibold)).monospacedDigit().lineLimit(1)
+                if p.others > 0 {
+                    Text("+\(p.others)").font(.system(size: 10, weight: .bold)).foregroundStyle(.white.opacity(0.7))
+                        .padding(.horizontal, 5).padding(.vertical, 1)
+                        .background(Capsule().fill(Color.white.opacity(0.16)))
+                }
             }
-            Spacer(minLength: notchWidth > 0 ? notchWidth : 8)
-            Text(right).font(.system(size: 12, weight: .medium)).monospacedDigit().lineLimit(1)
-                .foregroundStyle(live ? Color.red : Color.white.opacity(0.62))
+            .frame(maxWidth: side, alignment: .leading)
+            Spacer(minLength: notchWidth > 0 ? notchWidth : 16)
+            Text(p.right).font(.system(size: 12, weight: .medium)).monospacedDigit().lineLimit(1)
+                .foregroundStyle(p.live ? Color.red : Color.white.opacity(0.62))
+                .frame(maxWidth: side, alignment: .trailing)
         }
         .foregroundStyle(.white)
         .padding(.horizontal, 14)
+    }
+
+    /// One line under the pill: "⚽️ GOAL  B. Saka 67' · ARS 2  CHE 1".
+    private func alertRow(_ a: GameAlert) -> some View {
+        let tint: Color = a.kind == .score ? .green : a.kind == .start ? .red : .white.opacity(0.6)
+        return HStack(spacing: 8) {
+            Text(a.emoji).font(.system(size: 12))
+            Text(a.headline).font(.system(size: 11, weight: .bold)).kerning(0.5).foregroundStyle(tint).lineLimit(1)
+            Text(a.text).font(.system(size: 12, weight: .semibold)).monospacedDigit().lineLimit(1)
+            Spacer(minLength: 0)
+        }
+        .foregroundStyle(.white)
+        .padding(.horizontal, 14)
+        .frame(height: 26)
+        .padding(.bottom, 6)
     }
 
     @ViewBuilder private var expandedBody: some View {
@@ -589,7 +813,16 @@ struct IslandView: View {
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                if let why = t.why {
+                // While a game is on, the newest play replaces the editor's "why this matters" line.
+                if let l = store.latestFor(t) {
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text("LATEST" + (l.clock.map { " · \($0)" } ?? ""))
+                            .font(.system(size: 10, weight: .bold)).kerning(0.5).foregroundStyle(.white.opacity(0.5))
+                        Text(l.text).font(.system(size: 13)).foregroundStyle(.white.opacity(0.85))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.top, 8)
+                } else if let why = t.why {
                     Text(why).font(.system(size: 13)).foregroundStyle(.white.opacity(0.85)).padding(.top, 8)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -781,7 +1014,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         let menuBar = screen.frame.maxY - screen.visibleFrame.maxY
         let bar = max(screen.safeAreaInsets.top, menuBar, 24)
-        let size = NSSize(width: 520, height: 420)
+        // Wide enough for the widest pill (notch plus two 260-point sides, or 560 without a notch).
+        let size = NSSize(width: 760, height: 420)
         p.setFrame(NSRect(x: screen.frame.midX - size.width / 2, y: screen.frame.maxY - size.height, width: size.width, height: size.height), display: true)
         p.contentView = ClickThroughHostingView(rootView: IslandView(store: store, notchWidth: notch, barHeight: bar))
         applyVisibility()
