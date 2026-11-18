@@ -311,6 +311,11 @@ final class Store: ObservableObject {
     @Published private(set) var onAir = false
     /// Current size of the visible pill, reported by the view, used for hit-testing the mouse.
     var pillSize = CGSize(width: 290, height: 30)
+    /// Room kept at the right end of the pill for Lump (the Desk Buddy app), whose notch wing docks there while
+    /// both are up. 0 when Lump isn't showing. See `AppDelegate.postSlot`.
+    @Published var dock: CGFloat = 0
+    /// Width of the collapsed pill, reported by the view, so the delegate can tell Lump where his slot is.
+    @Published var collapsedWidth: CGFloat = 0
     @Published var loaded = false
     /// The last fetch of today.json failed (offline, or the board not published yet). Cleared by the next good load.
     @Published var loadFailed = false
@@ -681,7 +686,10 @@ struct IslandView: View {
         let radius: CGFloat = expanded ? 28 : alert != nil ? 18 : 13
         VStack(spacing: 0) {
             VStack(spacing: 0) {
-                collapsedRow(pill).frame(height: barHeight)
+                // On a notch the top row keeps its collapsed width even when the pill widens (alert, full view),
+                // so the emoji and Lump's slot stay hugging the notch.
+                Group { if notchWidth > 0 { notchRow(pill) } else { wideRow(pill) } }
+                    .frame(width: notchWidth > 0 ? collapsed : nil, height: barHeight)
                 if let a = alert { alertRow(a).transition(.opacity) }
                 if expanded { expandedBody.transition(.opacity) }
             }
@@ -692,6 +700,7 @@ struct IslandView: View {
             .background(GeometryReader { g in Color.clear.onAppear { store.pillSize = g.size }.onChange(of: g.size) { _, n in store.pillSize = n } })
             Spacer(minLength: 0)
         }
+        .onChange(of: collapsed, initial: true) { _, n in if store.collapsedWidth != n { store.collapsedWidth = n } }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .environment(\.colorScheme, .dark)
         .animation(spring, value: expanded)
@@ -704,6 +713,8 @@ struct IslandView: View {
         let live: Bool
         let left: String
         let right: String
+        /// The few characters shown right of the notch when Lump isn't there: clock, countdown or kick-off.
+        let glance: String
         let others: Int
     }
 
@@ -724,7 +735,19 @@ struct IslandView: View {
             if ended { return store.scoreHidden(t) ? "Ended" : status ?? "Ended" }
             return store.whenText(t)
         }()
-        return PillText(emoji: t?.emoji ?? "🏟️", live: live, left: left, right: right,
+        let glance: String = {
+            guard let t = t, !ended else { return "" }
+            if live {
+                // A short clock ("67'", "HT", "~23'") only; darts and the like have none, and "LIVE" is the red dot's job.
+                guard !store.scoreHidden(t), let s = t.statusText, !s.isEmpty, s.count <= 5, s.uppercased() != "LIVE" else { return "" }
+                return s
+            }
+            let mins = Int(t.date.timeIntervalSince(store.now) / 60)
+            if mins < 0 { return "" }
+            if mins < 60 { return "\(max(mins, 1))m" }
+            return Calendar.current.isDateInToday(t.date) ? timeFormatter.string(from: t.date) : ""
+        }()
+        return PillText(emoji: t?.emoji ?? "🏟️", live: live, left: left, right: right, glance: glance,
                         others: store.active.filter { $0.id != t?.id }.count)
     }
 
@@ -738,12 +761,19 @@ struct IslandView: View {
         14 + 17 + 7 + (p.live ? 13 : 0) + textWidth(p.left, 12, .semibold) + (p.others > 0 ? 7 + 10 + textWidth("+\(p.others)", 10, .bold) : 0)
     }
     private func rightWidth(_ p: PillText) -> CGFloat { textWidth(p.right, 12, .medium) + 14 }
-    /// On a notched screen both sides get the same width so the pill stays centred on the notch.
-    private func sideWidth(_ p: PillText) -> CGFloat { min(max(leftWidth(p), rightWidth(p), 125), 260) }
 
-    /// The pill grows to fit its text, up to a cap, so names are not cut short while there is room.
+    /// On a notched screen the pill is a slim band round the notch, like the iPhone's Dynamic Island: the sport's
+    /// emoji (and a red dot when live) on the left, Lump or a short glance on the right. Both sides get the same
+    /// width so the pill stays centred on the notch. The full story is in the hover view and the alert line.
+    private func notchSide(_ p: PillText) -> CGFloat {
+        let left: CGFloat = 14 + 17 + (p.live ? 13 : 0) + 6
+        let right: CGFloat = store.dock > 0 ? 8 + store.dock + 6 : p.glance.isEmpty ? 0 : 8 + textWidth(p.glance, 12, .semibold) + 14
+        return max(left, right, 44)
+    }
+
+    /// Without a notch the pill is free-standing, so it grows to fit its text, up to a cap.
     private func collapsedWidth(_ p: PillText) -> CGFloat {
-        if notchWidth > 0 { return notchWidth + 2 * sideWidth(p) }
+        if notchWidth > 0 { return notchWidth + 2 * notchSide(p) }
         return min(max(leftWidth(p) + 16 + rightWidth(p), 290), 560)
     }
 
@@ -751,10 +781,34 @@ struct IslandView: View {
         min(14 + 17 + 8 + textWidth(a.headline, 11, .bold, kerning: 0.5) + 8 + textWidth(a.text, 12, .semibold) + 14, 560)
     }
 
-    private func collapsedRow(_ p: PillText) -> some View {
-        // Only a notch needs each side boxed in; without one, the left text takes whatever the right does not use.
-        let side: CGFloat? = notchWidth > 0 ? sideWidth(p) - 14 : nil
+    private func notchRow(_ p: PillText) -> some View {
+        let side = notchSide(p)
         return HStack(spacing: 0) {
+            HStack(spacing: 7) {
+                Text(p.emoji).font(.system(size: 13))
+                if p.live { Circle().fill(Color.red).frame(width: 6, height: 6) }
+            }
+            .padding(.leading, 14)
+            .frame(width: side, alignment: .leading)
+            Color.clear.frame(width: notchWidth)
+            Group {
+                // Lump's slot: left empty, he draws himself into it from his own window (8 gap + slot + 6 edge).
+                if store.dock > 0 {
+                    Color.clear.frame(width: store.dock).padding(.trailing, 6)
+                } else {
+                    Text(p.glance).font(.system(size: 12, weight: .semibold)).monospacedDigit().lineLimit(1)
+                        .foregroundStyle(p.live ? Color.red : Color.white.opacity(0.7))
+                        .padding(.trailing, 14)
+                }
+            }
+            .frame(width: side, alignment: .trailing)
+        }
+        .foregroundStyle(.white)
+    }
+
+    /// Without a notch: matchup or score on the left, status or kick-off time on the right.
+    private func wideRow(_ p: PillText) -> some View {
+        HStack(spacing: 0) {
             HStack(spacing: 7) {
                 Text(p.emoji).font(.system(size: 12))
                 if p.live { Circle().fill(Color.red).frame(width: 6, height: 6) }
@@ -765,11 +819,9 @@ struct IslandView: View {
                         .background(Capsule().fill(Color.white.opacity(0.16)))
                 }
             }
-            .frame(maxWidth: side, alignment: .leading)
-            Spacer(minLength: notchWidth > 0 ? notchWidth : 16)
+            Spacer(minLength: 16)
             Text(p.right).font(.system(size: 12, weight: .medium)).monospacedDigit().lineLimit(1)
                 .foregroundStyle(p.live ? Color.red : Color.white.opacity(0.62))
-                .frame(maxWidth: side, alignment: .trailing)
         }
         .foregroundStyle(.white)
         .padding(.horizontal, 14)
@@ -920,11 +972,13 @@ final class IslandPanel: NSPanel {
         isOpaque = false
         backgroundColor = .clear
         hasShadow = false
-        level = NSWindow.Level(rawValue: NSWindow.Level.mainMenu.rawValue + 2)
         collectionBehavior = [.canJoinAllSpaces, .stationary, .fullScreenAuxiliary, .ignoresCycle]
         isMovable = false
         hidesOnDeactivate = false
         isFloatingPanel = true
+        // After isFloatingPanel, which resets the level to plain floating (under the menu bar and its icons).
+        // Above the menu bar, the pill covers the status icons it sits on; Lump docks one level higher still.
+        level = NSWindow.Level(rawValue: NSWindow.Level.mainMenu.rawValue + 2)
     }
     override var canBecomeKey: Bool { false }
     override var canBecomeMain: Bool { false }
@@ -947,11 +1001,27 @@ final class ClosureItem: NSMenuItem {
     @objc private func fire() { handler?() }
 }
 
+/// Sharing the notch with Lump (the Desk Buddy app, ~/…/desk-buddy/tools/lumpbar), over distributed notifications:
+/// - Lump posts `lumpWing` with ["width": n] when his notch wing shows (0 when it hides or he moves to the menu bar).
+/// - The island then keeps a slot that wide at the right end of the pill and posts `islandSlot` with the slot's
+///   global rect (["x","y","w","h"]), or [:] while the island is down. Lump moves into the slot, above the island.
+/// - `islandHello` at launch asks a Lump that is already running to say how wide he is.
+let lumpWing = Notification.Name("com.deskbuddy.lump.wing")
+let islandSlot = Notification.Name("local.matchday.island.slot")
+let islandHello = Notification.Name("local.matchday.island.hello")
+let lumpBundleId = "com.deskbuddy.lumpbar"
+
 final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     let store = Store()
     var panel: IslandPanel?
     var statusItem: NSStatusItem!
     var bag: Set<AnyCancellable> = []
+    var notchWidth: CGFloat = 0
+    var barHeight: CGFloat = 24
+    /// How wide Lump's wing says it is; 0 when he isn't in the notch.
+    var lumpWidth: CGFloat = 0
+    /// The slot last sent to Lump (nil: told him the island is down), so it is posted only when it moves.
+    var sentSlot: NSRect?? = .none
     var islandHidden: Bool {
         get { UserDefaults.standard.bool(forKey: "hideIsland") }
         set { UserDefaults.standard.set(newValue, forKey: "hideIsland") }
@@ -979,6 +1049,45 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         layout()
         refreshStatus()
+        let dnc = DistributedNotificationCenter.default()
+        dnc.addObserver(forName: lumpWing, object: nil, queue: .main) { [weak self] n in
+            guard let self = self else { return }
+            self.lumpWidth = CGFloat((n.userInfo?["width"] as? NSNumber)?.doubleValue ?? 0)
+            self.updateDock(force: true)   // always answer, so a Lump that just started learns where to go
+        }
+        NSWorkspace.shared.notificationCenter.addObserver(forName: NSWorkspace.didTerminateApplicationNotification, object: nil, queue: .main) { [weak self] n in
+            guard (n.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication)?.bundleIdentifier == lumpBundleId else { return }
+            self?.lumpWidth = 0
+            self?.updateDock()
+        }
+        dnc.postNotificationName(islandHello, object: nil, userInfo: nil, deliverImmediately: true)
+    }
+
+    func applicationWillTerminate(_ notification: Notification) {
+        DistributedNotificationCenter.default().postNotificationName(islandSlot, object: nil, userInfo: [:], deliverImmediately: true)
+    }
+
+    /// Lump docks only on a notched screen: that is the only place he draws a wing, and the only place they collide.
+    func updateDock(force: Bool = false) {
+        let d = notchWidth > 0 ? lumpWidth : 0
+        if store.dock != d { store.dock = d }
+        postSlot(force: force)
+    }
+
+    /// Lump's slot in global screen coordinates: the right end of the collapsed pill, under the menu bar.
+    var slotRect: NSRect? {
+        guard let p = panel, p.isVisible, store.dock > 0, store.collapsedWidth > 0 else { return nil }
+        let f = p.frame
+        let right = f.midX + store.collapsedWidth / 2 - 6
+        return NSRect(x: right - store.dock, y: f.maxY - barHeight, width: store.dock, height: barHeight)
+    }
+
+    func postSlot(force: Bool = false) {
+        let slot = slotRect
+        if !force, case .some(let sent) = sentSlot, sent == slot { return }
+        sentSlot = .some(slot)
+        let info: [String: Double] = slot.map { ["x": $0.minX, "y": $0.minY, "w": $0.width, "h": $0.height] } ?? [:]
+        DistributedNotificationCenter.default().postNotificationName(islandSlot, object: nil, userInfo: info, deliverImmediately: true)
     }
 
     func trackPointer() {
@@ -986,7 +1095,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let size = store.pillSize, m = NSEvent.mouseLocation, f = p.frame
         let slop: CGFloat = store.hover ? 10 : 0
         let rect = NSRect(x: f.midX - size.width / 2 - slop, y: f.maxY - size.height - slop, width: size.width + slop * 2, height: size.height + slop + 2)
-        let inside = rect.contains(m)
+        var inside = rect.contains(m)
+        // Pointing at Lump is reaching for Lump, not opening the island.
+        if inside, !store.hover, let s = slotRect, s.contains(m) { inside = false }
         if inside != store.hover { store.hover = inside }
     }
 
@@ -1001,6 +1112,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             p.orderOut(nil)
             if store.hover { store.hover = false }
         }
+        postSlot()
     }
 
     /// Pins the island to the top centre of the main screen. On a notched display it wraps the notch.
@@ -1014,10 +1126,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         let menuBar = screen.frame.maxY - screen.visibleFrame.maxY
         let bar = max(screen.safeAreaInsets.top, menuBar, 24)
-        // Wide enough for the widest pill (notch plus two 260-point sides, or 560 without a notch).
+        notchWidth = notch
+        barHeight = bar
+        // Wide enough for the widest pill: a 560-point alert line.
         let size = NSSize(width: 760, height: 420)
         p.setFrame(NSRect(x: screen.frame.midX - size.width / 2, y: screen.frame.maxY - size.height, width: size.width, height: size.height), display: true)
         p.contentView = ClickThroughHostingView(rootView: IslandView(store: store, notchWidth: notch, barHeight: bar))
+        updateDock()
         applyVisibility()
     }
 
