@@ -54,3 +54,51 @@ struct LossyList<T: Decodable>: Decodable {
         self.skipped = skipped
     }
 }
+
+/// ESPN's football clock is reliable, but its rugby clock sticks at "1'" all match. Its rugby feed does carry
+/// the exact match time of every try, card and substitution, so anchor the clock to the newest event when it
+/// appears (plus ~30 s for the feed's delay), tick from there, and snap again at the next event. Stoppages
+/// make it run a little fast between events, so it is shown with "~". Before the first event seen since
+/// launch there is nothing to anchor to, so show only the half. ESPN's own clock text is never shown.
+struct RugbyClock: Equatable {
+    /// Latest event time seen in the feed, in match seconds.
+    var seenMax: Double
+    var anchorSecs: Double?
+    var anchorWall: Date?
+    /// Last ESPN status name, e.g. STATUS_FIRST_HALF.
+    var phase: String
+
+    /// Feeds one poll of a live game into `clock` (nil the first time) and returns what to show:
+    /// "~23'", "1st half", "Half-time", or "" for a phase this doesn't know (shown as plain LIVE).
+    static func text(_ clock: inout RugbyClock?, phase name: String, eventMax: Double?, now: Date) -> String {
+        let second = name.contains("SECOND_HALF"), half = name.contains("HALFTIME")
+        guard second || half || name.contains("FIRST_HALF") else { return "" }
+        let m = eventMax ?? 0
+        var st = clock ?? RugbyClock(seenMax: m, anchorSecs: nil, anchorWall: nil, phase: name)
+        if clock != nil {
+            let fresh = m > st.seenMax
+            if fresh {
+                st.anchorSecs = m + 30
+                st.anchorWall = now
+            }
+            // Saw the second half start: the clock restarts from 40:00. An anchor from the first half doesn't
+            // count, even one past 40:00 (a penalty in first-half stoppage time), or the clock would run on
+            // through the half-time break. Only an event in this same poll can already be into the second half.
+            if second, !st.phase.contains("SECOND_HALF") {
+                st.anchorSecs = fresh && m >= 2400 ? m + 30 : 2400
+                st.anchorWall = now
+            }
+        }
+        // Never move back: a feed that briefly lists fewer events would otherwise re-anchor to an old one.
+        st.seenMax = max(st.seenMax, m)
+        st.phase = name
+        clock = st
+        if half { return "Half-time" }
+        guard let anchor = st.anchorSecs, let wall = st.anchorWall, !(second && anchor < 2400) else {
+            return second ? "2nd half" : "1st half"
+        }
+        let minute = Int((anchor + now.timeIntervalSince(wall)) / 60)
+        let cap = second ? 80 : 40
+        return minute >= cap ? "~\(cap)+'" : "~\(minute)'"
+    }
+}

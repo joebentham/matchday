@@ -350,40 +350,13 @@ final class Store: ObservableObject {
     private var polled: Set<String> = []
     private var timers: [Timer] = []
     /// Per rugby game: the latest event time seen in the feed, the clock anchor taken from it, and the last phase.
-    private var rugby: [String: (seenMax: Double, anchorSecs: Double?, anchorWall: Date?, phase: String)] = [:]
+    private var rugby: [String: RugbyClock] = [:]
 
-    /// ESPN's football clock is reliable, but its rugby clock sticks at "1'" all match. Its rugby feed does carry
-    /// the exact match time of every try, card and substitution, so anchor the clock to the newest event when it
-    /// appears (plus ~30 s for the feed's delay), tick from there, and snap again at the next event. Stoppages
-    /// make it run a little fast between events, so it is shown with "~". Before the first event seen since
-    /// launch there is nothing to anchor to, so show only the half.
+    /// The clock text for a live game. ESPN's own text, except rugby, whose feed clock sticks at "1'" all match
+    /// (see `RugbyClock`).
     private func liveClock(_ e: Event, phaseName: String?, feedText: String?, eventMax: Double?) -> String? {
-        guard e.sport == "rugby", let name = phaseName else { return feedText }
-        let second = name.contains("SECOND_HALF"), half = name.contains("HALFTIME")
-        guard second || half || name.contains("FIRST_HALF") else { return feedText }
-        let m = eventMax ?? 0
-        var st = rugby[e.id] ?? (m, nil, nil, name)
-        if rugby[e.id] != nil {
-            if m > st.seenMax {
-                st.anchorSecs = m + 30
-                st.anchorWall = now
-            }
-            // Saw the second half start: the clock restarts from 40:00 unless a later event already says more.
-            if second, !st.phase.contains("SECOND_HALF"), (st.anchorSecs ?? 0) < 2400 {
-                st.anchorSecs = 2400
-                st.anchorWall = now
-            }
-        }
-        st.seenMax = m
-        st.phase = name
-        rugby[e.id] = st
-        if half { return "Half-time" }
-        guard let anchor = st.anchorSecs, let wall = st.anchorWall, !(second && anchor < 2400) else {
-            return second ? "2nd half" : "1st half"
-        }
-        let minute = Int((anchor + now.timeIntervalSince(wall)) / 60)
-        let cap = second ? 80 : 40
-        return minute >= cap ? "~\(cap)+'" : "~\(minute)'"
+        guard e.sport == "rugby" else { return feedText }
+        return RugbyClock.text(&rugby[e.id], phase: phaseName ?? "", eventMax: eventMax, now: now)
     }
 
     func start() {

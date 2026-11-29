@@ -36,5 +36,29 @@ if let l = try? JSONDecoder().decode(LossyList<Ev>.self, from: json) {
 }
 check((try? JSONDecoder().decode(LossyList<Ev>.self, from: Data("[]".utf8)))?.items.isEmpty == true, "empty list decodes")
 
+print("Rugby clock")
+let t0 = Date(timeIntervalSince1970: 1_800_000_000)
+var rc: RugbyClock? = nil
+check(RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: 300, now: t0) == "1st half",
+      "first sight: no anchor yet (the newest event may be old), so just the half")
+check(RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: 600, now: t0) == "~10'", "a new event at 10:00 anchors the clock (+30 s)")
+check(RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: 600, now: t0.addingTimeInterval(300)) == "~15'", "ticks on from the anchor")
+_ = RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: nil, now: t0.addingTimeInterval(330))
+check(RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: 600, now: t0.addingTimeInterval(360)) == "~16'",
+      "a poll with no events listed doesn't make the next one re-anchor to an old event")
+check(RugbyClock.text(&rc, phase: "STATUS_FIRST_HALF", eventMax: 600, now: t0.addingTimeInterval(3000)) == "~40+'", "capped at 40+ in the first half")
+check(RugbyClock.text(&rc, phase: "STATUS_HALFTIME", eventMax: 2410, now: t0.addingTimeInterval(3100)) == "Half-time", "half-time")
+check(RugbyClock.text(&rc, phase: "STATUS_SECOND_HALF", eventMax: 2410, now: t0.addingTimeInterval(4000)) == "~40'",
+      "second half starts from 40:00 even though a first-half event was later than 40:00")
+check(RugbyClock.text(&rc, phase: "STATUS_SECOND_HALF", eventMax: 3300, now: t0.addingTimeInterval(4600)) == "~55'", "a second-half try re-anchors")
+check(RugbyClock.text(&rc, phase: "STATUS_SOMETHING_ELSE", eventMax: 3300, now: t0.addingTimeInterval(4700)) == "",
+      "an unknown phase shows nothing (plain LIVE), never ESPN's stuck clock")
+var rc2: RugbyClock? = nil
+check(RugbyClock.text(&rc2, phase: "STATUS_SECOND_HALF", eventMax: 3000, now: t0) == "2nd half", "first sight in the second half: just the half")
+var rc3: RugbyClock? = nil
+_ = RugbyClock.text(&rc3, phase: "STATUS_HALFTIME", eventMax: 2350, now: t0)
+check(RugbyClock.text(&rc3, phase: "STATUS_SECOND_HALF", eventMax: 2700, now: t0.addingTimeInterval(1200)) == "~45'",
+      "a try already scored when the second half is first seen anchors to that try, not 40:00")
+
 print(failures == 0 ? "\nAll island checks passed." : "\n\(failures) island check(s) failed.")
 exit(failures == 0 ? 0 : 1)
