@@ -69,6 +69,7 @@
   .tabs svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
   .tabs a[aria-current="page"] { background: var(--seg-on); color: var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); }
   .stamp .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+  .stamp.old { color: var(--amber); }
 
   /* Hero: the one answer to "what should I put on?" */
   .hero { padding: 20px; position: relative; overflow: hidden; display: block; }
@@ -330,7 +331,8 @@ function pageToday(now) {
   const { live, upcoming, done, top } = buckets(now);
   const today = dayKey(now);
   let html = '';
-  html += top ? hero(top, now) : '<div class="glass empty">Nothing on the schedule right now.</div>';
+  const failed = data.problems?.length > 0;
+  html += top ? hero(top, now) : `<div class="glass empty">${failed ? "Nothing listed right now, but some sports feeds didn't load at the last update." : 'Nothing on the schedule right now.'}</div>`;
 
   const todays = [...live.filter(e => e !== top), ...upcoming.filter(e => e !== top && dayKey(new Date(e.start)) === today)]
     .sort((a, b) => a.start.localeCompare(b.start));
@@ -342,6 +344,7 @@ function pageToday(now) {
   if (recent.length) html += section('Latest results') + list(recent, now);
 
   if (data.stories?.length) html += section('Top storylines', `<a href="#stories">See all ›</a>`) + `<div class="glass list">${storylines(data.stories.slice(0, 3).map((s, i) => [s, i]))}</div>`;
+  if (failed && top) html += `<p class="legend">⚠︎ Some sports feeds didn't load at the last update, so games may be missing.</p>`;
 
   return html;
 }
@@ -401,8 +404,12 @@ function render() {
   document.getElementById('ptitle').textContent = PAGES[page];
   document.title = page === 'today' ? 'Matchday' : `${PAGES[page]} · Matchday`;
   for (const a of document.querySelectorAll('.tabs a')) if (a.dataset.page === page) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-  const polled = lastPoll && now - lastPoll < 90e3;
-  document.getElementById('stamp').innerHTML = polled ? '<span class="dot"></span>Live scores' : 'Updated ' + esc(tf.format(new Date(data.generatedAt)));
+  const polled = lastPoll && now - lastPoll < 90e3, gen = new Date(data.generatedAt), stamp = document.getElementById('stamp');
+  // The data is rebuilt hourly; hours old means the updates have stopped, so say when it is from.
+  const old = !polled && now - gen > 3 * 36e5;
+  stamp.classList.toggle('old', old);
+  stamp.innerHTML = polled ? '<span class="dot"></span>Live scores' : isNaN(gen) ? ''
+    : (old ? '⚠︎ ' : '') + 'Updated ' + esc(dayKey(gen) === dayKey(now) ? tf.format(gen) : now - gen < 6 * 864e5 ? `${wdf.format(gen)} ${tf.format(gen)}` : sdf.format(gen));
   const strip = document.querySelector('.strip'), on = strip?.querySelector('[aria-pressed="true"]');
   if (strip && on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
 }
