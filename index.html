@@ -287,7 +287,7 @@ function miniRow(e, now) {
 function row(e, now) {
   if (isMini(e)) return miniRow(e, now);
   const d = new Date(e.start), live = isLive(e, now), post = e.state === 'post', link = post ? null : linkOf(e);
-  const when = post ? `Final<small>${sdf.format(d)}</small>` : live ? `Live<small>${tf.format(d)}</small>` : e.timeTbc ? `TBC` : tf.format(d);
+  const when = post ? `Final<small>${sdf.format(d)}</small>` : live ? `Live<small>${dayKey(d) === dayKey(now) ? tf.format(d) : sdf.format(d)}</small>` : e.timeTbc ? `TBC` : tf.format(d);
   const score = hasScore(e) ? (hidden(e) ? revealBtn(e.id, post ? 'Result hidden · show' : 'Score hidden · show') : `<div class="rowscore">${fullScore(e)}</div>`) : '';
   const st = statusOf(e), status = st && e.state !== 'pre' && !hidden(e) && !/^(FT|Final)$/i.test(st) ? ' · ' + esc(st) : '';
   // Finished games: final score plus a highlights link (both behind the reveal for hidden teams).
@@ -358,6 +358,8 @@ function pageCalendar(now) {
   for (; d <= last; d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)) days.push(d);
   const byDay = new Map(days.map(x => [dayKey(x), []]));
   for (const e of evs) byDay.get(dayKey(new Date(e.start)))?.push(e);
+  // Still on from an earlier day (a Test match, a multi-day event): list it under today too.
+  for (const e of evs) if (isLive(e, now) && dayKey(new Date(e.start)) !== today) byDay.get(today)?.push(e);
   if (!calDay || !byDay.has(calDay)) calDay = today;
 
   let html = `<div class="seg" role="group" aria-label="Filter" style="margin-top:0">${[['all', 'Everything'], ['mine', 'My teams'], ['picks', 'Top picks']]
