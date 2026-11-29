@@ -92,8 +92,10 @@ console.log('\n2. Faked live game + faked hideScore game, ESPN feeds stubbed');
 {
   const data = structuredClone(real);
   const now = new Date(Date.parse(real.generatedAt) + 60 * 6e4);
-  const live = data.events.find((e) => e.tier === 1 && e.state === 'pre' && e.feed && e.home && e.sport !== 'rugby');
+  // A game whose score may be shown: with Arsenal next up, the first tier-1 game would otherwise be a hidden one.
+  const live = data.events.find((e) => e.tier === 1 && e.state === 'pre' && e.feed && e.home && e.sport !== 'rugby' && !e.hideScore);
   live.start = new Date(now - 40 * 6e4).toISOString(); live.state = 'in'; live.score = { home: '0', away: '0' }; live.statusText = "40'";
+  live.sport = 'soccer'; // a home-first sport whatever the day's data, so the checks below read home–away ("2–1")
   const hidden = {
     ...structuredClone(live), id: 'soccer-999001', sport: 'soccer', league: 'Premier League', feed: 'soccer/eng.1',
     title: 'Chelsea at Arsenal', home: 'Arsenal', away: 'Chelsea', homeAbbr: 'ARS', awayAbbr: 'CHE', tier: 1, hideScore: true,
@@ -137,7 +139,7 @@ console.log('\n2. Faked live game + faked hideScore game, ESPN feeds stubbed');
   ok(!m2.lines.some((l) => /^\d+$/.test(l)), 'medium: hidden-score game on top shows no score numbers');
   const colorOf = (n, text) => n.text === text ? n.textColor : (n.children || []).map((c) => colorOf(c, text)).find(Boolean);
   const sm = await render('small', data, now);
-  ok(colorOf(sm.w, 'ENG').hex === '#8E8E93' && colorOf(sm.w, 'AUS').hex === '#FFFFFF', 'scoreboard dims the team that is behind');
+  ok(colorOf(sm.w, live.awayAbbr).hex === '#8E8E93' && colorOf(sm.w, live.homeAbbr).hex === '#FFFFFF', 'scoreboard dims the team that is behind');
   const r3 = await render('accessoryRectangular', d2, now);
   ok(r3.lines[1] === '● LIVE', 'Lock Screen: hideScore second line is just "● LIVE"');
 

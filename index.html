@@ -69,6 +69,7 @@
   .tabs svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
   .tabs a[aria-current="page"] { background: var(--seg-on); color: var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); }
   .stamp .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+  .stamp.old { color: var(--amber); }
 
   /* Hero: the one answer to "what should I put on?" */
   .hero { padding: 20px; position: relative; overflow: hidden; display: block; }
@@ -219,7 +220,7 @@ const pageOf = () => { const h = location.hash.slice(1); return PAGES[h] ? h : '
 let calDay = null; // chosen calendar day; starts on today each visit
 let data = null;
 const liveData = new Map();   // event id -> fresher state/status/score from the browser's own polling
-const feedFails = new Map();  // feed -> consecutive failures; a feed that keeps failing is left to the hourly data
+const feedFails = new Map();  // feed -> { n, until }: after three failures in a row a feed rests for five minutes
 let lastPoll = 0;
 
 const isLive = (e, now) => { const d = new Date(e.start); return e.state === 'in' || (e.state === 'pre' && !e.timeTbc && d <= now && now - d < (LEN[e.sport] || 2.5) * 36e5); };
@@ -289,7 +290,7 @@ function miniRow(e, now) {
 function row(e, now) {
   if (isMini(e)) return miniRow(e, now);
   const d = new Date(e.start), live = isLive(e, now), post = e.state === 'post', link = post ? null : linkOf(e);
-  const when = post ? `Final<small>${sdf.format(d)}</small>` : live ? `Live<small>${tf.format(d)}</small>` : e.timeTbc ? `TBC` : tf.format(d);
+  const when = post ? `Final<small>${sdf.format(d)}</small>` : live ? `Live<small>${dayKey(d) === dayKey(now) ? tf.format(d) : sdf.format(d)}</small>` : e.timeTbc ? `TBC` : tf.format(d);
   const score = hasScore(e) ? (hidden(e) ? revealBtn(e.id, post ? 'Result hidden · show' : 'Score hidden · show') : `<div class="rowscore">${fullScore(e)}</div>`) : '';
   const st = statusOf(e), status = st && e.state !== 'pre' && !hidden(e) && !/^(FT|Final)$/i.test(st) ? ' · ' + esc(st) : '';
   // Finished games: final score plus a highlights link (both behind the reveal for hidden teams).
@@ -332,7 +333,8 @@ function pageToday(now) {
   const { live, upcoming, done, top } = buckets(now);
   const today = dayKey(now);
   let html = '';
-  html += top ? hero(top, now) : '<div class="glass empty">Nothing on the schedule right now.</div>';
+  const failed = data.problems?.length > 0;
+  html += top ? hero(top, now) : `<div class="glass empty">${failed ? "Nothing listed right now, but some sports feeds didn't load at the last update." : 'Nothing on the schedule right now.'}</div>`;
 
   const todays = [...live.filter(e => e !== top), ...upcoming.filter(e => e !== top && dayKey(new Date(e.start)) === today)]
     .sort((a, b) => a.start.localeCompare(b.start));
@@ -344,6 +346,7 @@ function pageToday(now) {
   if (recent.length) html += section('Latest results') + list(recent, now);
 
   if (data.stories?.length) html += section('Top storylines', `<a href="#stories">See all ›</a>`) + `<div class="glass list">${storylines(data.stories.slice(0, 3).map((s, i) => [s, i]))}</div>`;
+  if (failed && top) html += `<p class="legend">⚠︎ Some sports feeds didn't load at the last update, so games may be missing.</p>`;
 
   return html;
 }
@@ -360,6 +363,8 @@ function pageCalendar(now) {
   for (; d <= last; d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)) days.push(d);
   const byDay = new Map(days.map(x => [dayKey(x), []]));
   for (const e of evs) byDay.get(dayKey(new Date(e.start)))?.push(e);
+  // Still on from an earlier day (a Test match, a multi-day event): list it under today too.
+  for (const e of evs) if (isLive(e, now) && dayKey(new Date(e.start)) !== today) byDay.get(today)?.push(e);
   if (!calDay || !byDay.has(calDay)) calDay = today;
 
   let html = `<div class="seg" role="group" aria-label="Filter" style="margin-top:0">${[['all', 'Everything'], ['mine', 'My teams'], ['picks', 'Top picks']]
@@ -393,18 +398,26 @@ function pageStories() {
   return html;
 }
 
+let stripKey = ''; // page and day the strip was last centred for
 function render() {
   if (!data) return;
   const now = new Date(), page = pageOf();
+  const prevScroll = document.querySelector('.strip')?.scrollLeft;
   document.getElementById('app').innerHTML = page === 'calendar' ? pageCalendar(now) : page === 'stories' ? pageStories(now) : pageToday(now);
   document.getElementById('date').textContent = df.format(now);
   document.getElementById('ptitle').textContent = PAGES[page];
   document.title = page === 'today' ? 'Matchday' : `${PAGES[page]} · Matchday`;
   for (const a of document.querySelectorAll('.tabs a')) if (a.dataset.page === page) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-  const polled = lastPoll && now - lastPoll < 90e3;
-  document.getElementById('stamp').innerHTML = polled ? '<span class="dot"></span>Live scores' : 'Updated ' + esc(tf.format(new Date(data.generatedAt)));
-  const strip = document.querySelector('.strip'), on = strip?.querySelector('[aria-pressed="true"]');
-  if (strip && on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+  const polled = lastPoll && now - lastPoll < 90e3, gen = new Date(data.generatedAt), stamp = document.getElementById('stamp');
+  // The data is rebuilt hourly; hours old means the updates have stopped, so say when it is from.
+  const old = !polled && now - gen > 3 * 36e5;
+  stamp.classList.toggle('old', old);
+  stamp.innerHTML = polled ? '<span class="dot"></span>Live scores' : isNaN(gen) ? ''
+    : (old ? '⚠︎ ' : '') + 'Updated ' + esc(dayKey(gen) === dayKey(now) ? tf.format(gen) : now - gen < 6 * 864e5 ? `${wdf.format(gen)} ${tf.format(gen)}` : sdf.format(gen));
+  // Centre the chosen day when it changes; otherwise keep the strip where it was, or every refresh snaps it back.
+  const strip = document.querySelector('.strip'), on = strip?.querySelector('[aria-pressed="true"]'), key = page + calDay;
+  if (strip && on) strip.scrollLeft = key === stripKey && prevScroll != null ? prevScroll : on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+  stripKey = strip ? key : '';
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
@@ -420,8 +433,9 @@ document.addEventListener('click', (ev) => {
 // ---- Live scores: poll ESPN scoreboards straight from the browser while anything is on or about to start.
 const espnId = (e) => e.id.slice(e.id.indexOf('-') + 1);
 const scoreOf = (c) => c?.score == null ? null : (typeof c.score === 'object' ? c.score.displayValue : String(c.score));
+const resting = (feed) => { const f = feedFails.get(feed); return !!f && f.n >= 3 && Date.now() < f.until; };
 function wantsPoll(e, now) {
-  if (!e.feed || e.timeTbc || e.state === 'post' || (feedFails.get(e.feed) || 0) >= 3) return false;
+  if (!e.feed || e.timeTbc || e.state === 'post' || resting(e.feed)) return false;
   const d = new Date(e.start);
   return e.state === 'in' || (d - now <= 10 * 6e4 && now - d < (LEN[e.sport] || 2.5) * 36e5);
 }
@@ -443,7 +457,9 @@ function trackRugby(id, ev, now = Date.now()) {
   const r = rugby.get(id);
   if (!r) { rugby.set(id, { phase, max, anchorSecs: null, anchorWall: 0 }); return; } // first sight: no anchor, the last event may be old
   if (max > r.max) { r.anchorSecs = max + 30; r.anchorWall = now; }
-  if (phase === R2 && r.phase && r.phase !== R2 && (r.anchorSecs == null || r.anchorSecs < 2400)) { r.anchorSecs = 2400; r.anchorWall = now; }
+  // Second half seen starting: restart from 40:00. A first-half anchor past 40:00 (a penalty in stoppage time) doesn't
+  // count, or the clock would run on through half-time; only an event in this same poll can be into the second half.
+  if (phase === R2 && r.phase && r.phase !== R2) { r.anchorSecs = max > r.max && max >= 2400 ? max + 30 : 2400; r.anchorWall = now; }
   r.max = Math.max(r.max, max); r.phase = phase;
 }
 function rugbyText(id, now = Date.now()) {
@@ -468,7 +484,15 @@ function fromBoard(ev) {
   const state = st.state || 'pre';
   return { state, statusText: comp.status?.summary || st.shortDetail || st.detail || '', score: state === 'pre' ? null : { home: scoreOf(home), away: scoreOf(away) } };
 }
-const applyLive = () => { if (data) for (const e of data.events) if (liveData.has(e.id)) Object.assign(e, liveData.get(e.id)); };
+// The browser's own poll is fresher than the hourly data, except when the hourly data has the game further along:
+// the poll last saw it live, then the feed stopped answering (or the page slept) before the final whistle.
+const STATE_ORDER = { pre: 0, in: 1, post: 2 };
+const applyLive = () => {
+  if (data) for (const e of data.events) {
+    const u = liveData.get(e.id);
+    if (u && (STATE_ORDER[u.state] ?? 0) >= (STATE_ORDER[e.state] ?? 0)) Object.assign(e, u);
+  }
+};
 async function poll() {
   if (!data || document.hidden) return;
   const now = new Date();
@@ -484,13 +508,23 @@ async function poll() {
         found = new Map([...found, ...await board(feed, '?dates=' + day)]);
       for (const e of evs) { const ev = found.get(espnId(e)); const u = ev && fromBoard(ev); if (u) { if (e.sport === 'rugby') trackRugby(e.id, ev); liveData.set(e.id, u); got = true; } }
       feedFails.delete(feed);
-    } catch { feedFails.set(feed, (feedFails.get(feed) || 0) + 1); }
+    } catch {
+      // A blip (Wi-Fi, a laptop waking) must not end live scores for the rest of the visit: rest, then try again.
+      const f = feedFails.get(feed) || { n: 0, until: 0 };
+      f.n++; if (f.n >= 3) f.until = Date.now() + 5 * 6e4;
+      feedFails.set(feed, f);
+    }
   }));
   if (got) { lastPoll = Date.now(); applyLive(); render(); }
 }
 
 async function load() {
-  try { data = await (await fetch('data/today.json', { cache: 'no-store' })).json(); applyLive(); render(); }
+  try {
+    const j = await (await fetch('data/today.json', { cache: 'no-store' })).json();
+    // A file with no events list (a broken build) is no better than no file: keep what is on screen, retry later.
+    if (!Array.isArray(j?.events)) throw new Error('today.json has no events list');
+    data = j; applyLive(); render();
+  }
   catch (e) { if (!data) document.getElementById('app').innerHTML = '<div class="glass empty">Could not load the schedule.</div>'; }
 }
 load().then(poll);

@@ -64,7 +64,7 @@ struct Event: Codable, Identifiable {
         return f
     }()
 
-    var date: Date { Event.iso.date(from: start) ?? .distantFuture }
+    var date: Date { parseISODate(start) ?? .distantFuture }
     var rank: Int { tier.raw == "1" ? 0 : (pick != nil || tier.raw == "marquee" || tier.raw == "wildcard") ? 1 : 2 }
     var isMine: Bool { tier.raw == "1" }
     var emoji: String {
@@ -254,9 +254,21 @@ struct LatestPlay {
     }
 }
 
-struct Payload: Codable {
-    let generatedAt: String
+struct Payload: Decodable {
+    let generatedAt: String?
     let events: [Event]
+    /// Feed requests that failed in the build that wrote this file.
+    let problems: [String]
+
+    private enum Keys: String, CodingKey { case generatedAt, events, problems }
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: Keys.self)
+        generatedAt = try? c.decode(String.self, forKey: .generatedAt)
+        let list = try c.decode(LossyList<Event>.self, forKey: .events)
+        if list.skipped > 0 { NSLog("today.json: skipped \(list.skipped) event(s) that could not be read") }
+        events = list.items
+        problems = (try? c.decode([String].self, forKey: .problems)) ?? []
+    }
 }
 
 let timeFormatter: DateFormatter = {
@@ -268,6 +280,12 @@ let timeFormatter: DateFormatter = {
 let dayFormatter: DateFormatter = {
     let f = DateFormatter()
     f.dateFormat = "EEE"
+    return f
+}()
+/// "Dec 5", for games a week or more away, where a weekday alone ("Sat" on a Saturday) would read as today.
+let weekOutFormatter: DateFormatter = {
+    let f = DateFormatter()
+    f.setLocalizedDateFormatFromTemplate("MMMd")
     return f
 }()
 
@@ -321,10 +339,12 @@ final class Store: ObservableObject {
     @Published var loaded = false
     /// The last fetch of today.json failed (offline, or the board not published yet). Cleared by the next good load.
     @Published var loadFailed = false
+    /// How many feed requests failed in the build behind the loaded today.json.
+    @Published var problems = 0
     private var retryPending = false
     /// What to say when there are no games to list: empty schedule, still loading, or the board can't be reached.
     var emptyText: String {
-        if loaded { return "Nothing on the schedule right now." }
+        if loaded { return problems > 0 ? "Nothing listed · some feeds didn't load" : "Nothing on the schedule right now." }
         return loadFailed ? "Can't reach the board · retrying" : "Loading…"
     }
     /// Games whose "on now" alert has been shown this session, so a game is announced once, not on every reload.
@@ -338,40 +358,13 @@ final class Store: ObservableObject {
     private var polled: Set<String> = []
     private var timers: [Timer] = []
     /// Per rugby game: the latest event time seen in the feed, the clock anchor taken from it, and the last phase.
-    private var rugby: [String: (seenMax: Double, anchorSecs: Double?, anchorWall: Date?, phase: String)] = [:]
+    private var rugby: [String: RugbyClock] = [:]
 
-    /// ESPN's football clock is reliable, but its rugby clock sticks at "1'" all match. Its rugby feed does carry
-    /// the exact match time of every try, card and substitution, so anchor the clock to the newest event when it
-    /// appears (plus ~30 s for the feed's delay), tick from there, and snap again at the next event. Stoppages
-    /// make it run a little fast between events, so it is shown with "~". Before the first event seen since
-    /// launch there is nothing to anchor to, so show only the half.
+    /// The clock text for a live game. ESPN's own text, except rugby, whose feed clock sticks at "1'" all match
+    /// (see `RugbyClock`).
     private func liveClock(_ e: Event, phaseName: String?, feedText: String?, eventMax: Double?) -> String? {
-        guard e.sport == "rugby", let name = phaseName else { return feedText }
-        let second = name.contains("SECOND_HALF"), half = name.contains("HALFTIME")
-        guard second || half || name.contains("FIRST_HALF") else { return feedText }
-        let m = eventMax ?? 0
-        var st = rugby[e.id] ?? (m, nil, nil, name)
-        if rugby[e.id] != nil {
-            if m > st.seenMax {
-                st.anchorSecs = m + 30
-                st.anchorWall = now
-            }
-            // Saw the second half start: the clock restarts from 40:00 unless a later event already says more.
-            if second, !st.phase.contains("SECOND_HALF"), (st.anchorSecs ?? 0) < 2400 {
-                st.anchorSecs = 2400
-                st.anchorWall = now
-            }
-        }
-        st.seenMax = m
-        st.phase = name
-        rugby[e.id] = st
-        if half { return "Half-time" }
-        guard let anchor = st.anchorSecs, let wall = st.anchorWall, !(second && anchor < 2400) else {
-            return second ? "2nd half" : "1st half"
-        }
-        let minute = Int((anchor + now.timeIntervalSince(wall)) / 60)
-        let cap = second ? 80 : 40
-        return minute >= cap ? "~\(cap)+'" : "~\(minute)'"
+        guard e.sport == "rugby" else { return feedText }
+        return RugbyClock.text(&rugby[e.id], phase: phaseName ?? "", eventMax: eventMax, now: now)
     }
 
     func start() {
@@ -406,7 +399,7 @@ final class Store: ObservableObject {
     var chosen: Event? { active.first { $0.id == selectedId } ?? active.first }
     var live: [Event] { events.filter(isLive).sorted { $0.rank < $1.rank } }
     var upcoming: [Event] {
-        events.filter { !isLive($0) && $0.state != "post" && $0.timeTbc != true && $0.date > now }
+        events.filter { !isLive($0) && $0.state != "post" && $0.timeTbc != true && $0.date > now }.sorted { $0.date < $1.date }
     }
     /// The single answer to "what should I put on?": the best live game, else the next one worth knowing about.
     var top: Event? { live.first ?? upcoming.first { $0.rank < 2 } ?? upcoming.first }
@@ -467,7 +460,8 @@ final class Store: ObservableObject {
         if mins < 0 { return "starting" }
         if mins < 60 { return "in \(max(mins, 1)) min" }
         if Calendar.current.isDateInToday(e.date) { return timeFormatter.string(from: e.date) }
-        return "\(dayFormatter.string(from: e.date)) \(timeFormatter.string(from: e.date))"
+        let day = e.date.timeIntervalSince(now) < 6 * 86400 ? dayFormatter : weekOutFormatter
+        return "\(day.string(from: e.date)) \(timeFormatter.string(from: e.date))"
     }
 
     func load() {
@@ -491,16 +485,19 @@ final class Store: ObservableObject {
             DispatchQueue.main.async {
                 guard let self = self else { return }
                 // today.json is published hourly, so for games already polled from ESPN its state, clock and score
-                // are older than what we have. Keep ours; otherwise every reload flips a live game back to "pre".
+                // are usually older than what we have. Keep ours, or every reload flips a live game back to "pre",
+                // unless today.json has the game further along: after the Mac sleeps through a final whistle the
+                // scoreboard no longer lists the game, and keeping ours would leave it "live" for good.
                 let old = Dictionary(self.events.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
                 var fresh = p.events + (fakeLive ? fakeEvents() : [])
                 for i in fresh.indices where self.polled.contains(fresh[i].id) {
-                    guard let o = old[fresh[i].id] else { continue }
+                    guard let o = old[fresh[i].id], keepsPolledState(o.state, over: fresh[i].state) else { continue }
                     fresh[i].state = o.state
                     fresh[i].statusText = o.statusText
                     fresh[i].score = o.score
                 }
                 self.events = fresh
+                self.problems = p.problems.count
                 let first = !self.loaded
                 self.loaded = true
                 self.loadFailed = false
@@ -850,7 +847,8 @@ struct IslandView: View {
             if let t = store.shown {
                 let live = store.isLive(t)
                 let ended = store.isEnded(t)
-                Text(live ? "ON NOW" : ended ? "FINISHED" : store.isSoon(t) ? "STARTING · \(store.whenText(t).uppercased())" : "NEXT UP · \(store.whenText(t).uppercased())")
+                let soon = t.date > store.now ? "STARTING · \(store.whenText(t).uppercased())" : "STARTING SOON"
+                Text(live ? "ON NOW" : ended ? "FINISHED" : store.isSoon(t) ? soon : "NEXT UP · \(store.whenText(t).uppercased())")
                     .font(.system(size: 11, weight: .bold)).kerning(0.5)
                     .foregroundStyle(live ? Color.red : ended ? Color.white.opacity(0.55) : Color.blue)
                 Text((t.isMine ? "★ " : "") + t.title)
@@ -862,7 +860,7 @@ struct IslandView: View {
                         Button("Score hidden · show") { store.revealed.insert(t.id) }
                             .buttonStyle(PillButton(fill: Color.white.opacity(0.14))).padding(.top, 9)
                     } else {
-                        Text("\(t.scoreLine)\(t.statusText.map { "  ·  \($0)" } ?? "")")
+                        Text("\(t.scoreLine)\(t.statusText.flatMap { $0.isEmpty ? nil : "  ·  \($0)" } ?? "")")
                             .font(.system(size: 15, weight: .semibold)).monospacedDigit().padding(.top, 9)
                             .fixedSize(horizontal: false, vertical: true)
                     }
