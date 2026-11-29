@@ -1,4 +1,5 @@
 name: Build and publish
+# Hourly and on every push to main: build data/*.json from the feeds, check health, deploy GitHub Pages.
 on:
   push:
     branches: [main]
@@ -15,21 +16,65 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.redeploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node brain/build.mjs
-      - run: |
+
+      # data/today.json is not committed, so the build reads the published copy as last-good data and
+      # keeps a failed feed's events (marked stale). Exit 2: most feeds failed and there was nothing to
+      # fall back on, so nothing below runs and the site keeps its last good deploy.
+      - id: build
+        run: node brain/build.mjs
+
+      # Health: pushes an ntfy alert for each new problem, at most once per problem per New York day.
+      # Actions keeps no state between runs, so the record of what was alerted today rides in the cache.
+      # A health problem never stops good data deploying (continue-on-error); the last step turns the run red.
+      - if: ${{ !cancelled() }}
+        uses: actions/cache/restore@v6
+        with:
+          path: .health
+          key: health-alerts-${{ github.run_id }}
+          restore-keys: health-alerts-
+      - id: health
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node brain/health.mjs --notify --state .health/alerts.json
+      - if: ${{ !cancelled() && steps.health.outputs.state-changed == 'true' }}
+        uses: actions/cache/save@v6
+        with:
+          path: .health
+          key: health-alerts-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Assemble the site
+        run: |
           mkdir _site
           cp index.html _site/
           cp -r data _site/data
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+
+      # Deploys occasionally fail on GitHub's side ("No artifacts named github-pages were found",
+      # run 45758397677 on 2026-11-26). Wait and try once more; the next hourly run would also fix it.
       - id: deploy
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: redeploy
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+      - name: Fail the run for a new health problem (the site was still deployed)
+        if: steps.health.outcome == 'failure'
+        run: |
+          echo "::error::The health check found a new problem and sent an ntfy alert (or could not). See the health step and the run summary."
+          exit 1
