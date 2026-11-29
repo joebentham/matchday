@@ -1,8 +1,9 @@
 // candidateLeagues kind "f1": Formula 1 qualifying, sprint and race sessions, one board entry each (practice is skipped).
 // Sessions, results and US listings come from ESPN (`racing/f1`). The free jolpica API (Ergast-compatible) stands in
 // for the whole schedule if ESPN's feed fails. With `jolpicaNames: true` it is also asked every build for clean race
-// names ("Qatar Grand Prix", not ESPN's "Qatar Airways Qatar Grand Prix"). That is off by default: jolpica's
-// Cloudflare refuses Node's default User-Agent ("node"), and a refused request counts against the whole F1 source.
+// names ("Qatar Grand Prix", not ESPN's "Qatar Airways Qatar Grand Prix"). jolpica's Cloudflare refuses Node's
+// default User-Agent ("node"), so this needs lib/fetch.mjs to send its own User-Agent; a refused request counts
+// against the whole F1 source.
 // Ids are keyed by the race date so both sources give the same id:
 // f1-20261206-race, f1-20261206-qual, f1-20261206-sprint, f1-20261206-sq.
 import { eventOf, channels, linksOf } from '../lib/normalize.mjs';

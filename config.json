@@ -214,7 +214,8 @@
     {
       "kind": "f1",
       "path": "racing/f1",
-      "league": "Formula 1"
+      "league": "Formula 1",
+      "jolpicaNames": true
     },
     {
       "kind": "golf",

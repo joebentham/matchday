@@ -31,9 +31,9 @@ test('one entry per qualifying, sprint and race session; practice is skipped', (
   }
 });
 
-test('collect: by default only ESPN is asked, and its names stand', async () => {
+test('collect: without jolpicaNames only ESPN is asked, and its names stand', async () => {
   const { ctx, out, calls } = makeCtx({ now, routes: [...ESPN, ...JOLPICA] });
-  await collect(entry, ctx);
+  await collect({ ...entry, jolpicaNames: false }, ctx);
   assert.ok(!calls.some(u => u.includes('jolpi.ca')), 'jolpica is not asked while ESPN works');
   const ids = byId(out);
   assert.equal(ids['f1-20261129-race'].title, 'Qatar Airways Qatar Grand Prix');
@@ -42,12 +42,13 @@ test('collect: by default only ESPN is asked, and its names stand', async () => 
 });
 
 test('collect: with jolpicaNames, ESPN sessions get jolpica race names; a jolpica failure keeps ESPN names', async () => {
+  assert.equal(entry.jolpicaNames, true, 'config.json asks jolpica for names (needs the fetcher\'s User-Agent)');
   const withNames = makeCtx({ now, routes: [...ESPN, ...JOLPICA] });
-  await collect({ ...entry, jolpicaNames: true }, withNames.ctx);
+  await collect(entry, withNames.ctx);
   assert.equal(byId(withNames.out)['f1-20261129-race'].title, 'Qatar Grand Prix');
   assert.equal(byId(withNames.out)['f1-20261206-qual'].title, 'Abu Dhabi Grand Prix');
   const failed = makeCtx({ now, routes: ESPN });
-  await collect({ ...entry, jolpicaNames: true }, failed.ctx);
+  await collect(entry, failed.ctx);
   assert.equal(byId(failed.out)['f1-20261129-race'].title, 'Qatar Airways Qatar Grand Prix');
 });
 
