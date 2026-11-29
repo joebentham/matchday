@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createFetcher, retryAfterMs, familyOf } from '../lib/fetch.mjs';
+import { createFetcher, retryAfterMs, familyOf, USER_AGENT } from '../lib/fetch.mjs';
 
 // A fake fetch that answers each call from a script: a Response, an Error to throw, or a function.
 function scripted(steps) {
@@ -170,4 +170,15 @@ test('circuit breaker: a 404 or a success resets the counts', async () => {
   assert.equal(f.stats.skipped, 0, 'a8 is sent: only a6 and a7 failed in a row');
   await f.get(`${ESPN}/cricket/a9`);
   assert.equal(f.stats.skipped, 1);
+});
+
+test('every request carries a generic User-Agent (some APIs refuse Node\'s default)', async () => {
+  const seen = [];
+  const f = createFetcher({ fetchImpl: async (url, opts) => { seen.push(opts.headers); return json({}); }, ...fast().opts });
+  await f.get('https://api.jolpi.test/f1/2026.json');
+  assert.deepEqual(seen, [{ 'user-agent': USER_AGENT }]);
+  assert.match(USER_AGENT, /^[a-z-]+\/\d+\.\d+$/, 'a plain product token: no names, URLs or contact details');
+  const g = createFetcher({ fetchImpl: async (url, opts) => { seen.push(opts.headers); return json({}); }, headers: { accept: 'application/json' }, ...fast().opts });
+  await g.get('https://x.test/');
+  assert.deepEqual(seen[1], { accept: 'application/json' }, 'replaceable');
 });

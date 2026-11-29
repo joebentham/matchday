@@ -14,6 +14,10 @@
 //                `familyBreakAfter` failures in a row, the rest of that family is skipped this build.
 //   host         after `hostBreakAfter` failures in a row on one host spanning at least two families, the
 //                whole host is skipped. One broken feed (cricket, say) never takes the other sports with it.
+// Sent with every request. Some APIs refuse Node's default "node" (Cloudflare in front of api.jolpi.ca answers 403)
+// or ask clients to identify themselves. Deliberately generic: no names, addresses or contact details.
+export const USER_AGENT = 'personal-sports-schedule/1.0';
+
 const TRANSIENT = (status) => status === 408 || status === 429 || status >= 500;
 
 // Retry-After is either seconds or an HTTP date. Returns milliseconds, or null when absent or unreadable.
@@ -49,6 +53,7 @@ export function createFetcher({
   random = Math.random,
   clock = () => Date.now(),
   onRetry = null,
+  headers = { 'user-agent': USER_AGENT },
 } = {}) {
   const cache = new Map();
   const familyRun = new Map(); // family -> URLs in a row that failed after all retries
@@ -69,7 +74,7 @@ export function createFetcher({
   async function attempt(url, signal) {
     let r;
     try {
-      r = await fetchImpl(url, { signal });
+      r = await fetchImpl(url, { signal, headers });
     } catch (e) {
       return { error: describe(e), transient: true };
     }
