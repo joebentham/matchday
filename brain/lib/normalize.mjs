@@ -42,6 +42,8 @@ export function eventOf({ id, sport, league, title, detail = null, start, timeTb
 export function normalize(ev, { sport, league, tier, team, feed }, cfg) {
   const comp = ev.competitions?.[0];
   if (!comp || !ev.date) return null;
+  const when = new Date(ev.date);
+  if (Number.isNaN(when.getTime())) return null; // one unreadable date loses that event, not the whole source
   const cs = comp.competitors || [];
   const home = cs.find(c => c.homeAway === 'home') || cs[0];
   const away = cs.find(c => c.homeAway === 'away') || cs[1];
@@ -56,7 +58,9 @@ export function normalize(ev, { sport, league, tier, team, feed }, cfg) {
     homeAbbr: home?.team?.abbreviation || null, awayAbbr: away?.team?.abbreviation || null,
     // Scoreboard path the island app polls for live scores.
     feed: feed || (sport === 'soccer' && ev.league?.slug ? `soccer/${ev.league.slug}` : null),
-    start: new Date(ev.date).toISOString(),
+    start: when.toISOString(),
+    // ESPN lists an unconfirmed kick-off with a placeholder time and timeValid false ("TBD"): only the date holds.
+    ...(ev.timeValid === false || comp.timeValid === false ? { timeTbc: true } : {}),
     state: st.state || 'pre',
     statusText: comp.status?.summary || st.shortDetail || st.detail || '',
     score: st.state === 'pre' ? null : { home: scoreOf(home), away: scoreOf(away) },
@@ -65,7 +69,10 @@ export function normalize(ev, { sport, league, tier, team, feed }, cfg) {
     links: linksOf(ev),
     preseason: ev.seasonType?.type === 1 || ev.season?.type === 1,
     tier, team: team || null,
-    hideScore: tier === 1 && sport === 'soccer' && cfg.hideScoresFor.includes(team),
+    // Spoiler rule: hidden for the Tier 1 team itself, and for any football game a hidden team plays in, whatever
+    // route it reached the board by. Exact display names, so "Arsenal Women" is not hidden.
+    hideScore: sport === 'soccer' && ((tier === 1 && cfg.hideScoresFor.includes(team))
+      || [home?.team?.displayName, away?.team?.displayName].some(n => n && cfg.hideScoresFor.includes(n))),
     watch: watchFor(cfg, channels(comp), lg, sport, null, [home?.team?.displayName, away?.team?.displayName].filter(Boolean)),
   };
 }

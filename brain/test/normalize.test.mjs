@@ -28,11 +28,29 @@ test('scores: strings, numbers and { displayValue } objects', () => {
   assert.deepEqual(e.score, { home: '1', away: '2' });
 });
 
-test('hideScore: only a Tier 1 football team listed in hideScoresFor', () => {
+test('hideScore: any football game a hideScoresFor team plays in, whatever tier or route', () => {
   assert.equal(normalize(espnEvent(), opts, cfg).hideScore, true);
-  assert.equal(normalize(espnEvent(), { ...opts, tier: 2 }, cfg).hideScore, false);
-  assert.equal(normalize(espnEvent(), { ...opts, team: 'England' }, cfg).hideScore, false);
+  // Arsenal (at home in the default event) reached the board some other way: still hidden.
+  assert.equal(normalize(espnEvent(), { ...opts, tier: 2 }, cfg).hideScore, true);
+  assert.equal(normalize(espnEvent(), { ...opts, tier: 'candidate', team: null }, cfg).hideScore, true);
+  assert.equal(normalize(espnEvent(), { ...opts, team: 'England' }, cfg).hideScore, true);
   assert.equal(normalize(espnEvent(), { ...opts, sport: 'rugby' }, cfg).hideScore, false);
+  // Not playing, or a different team with a similar name: shown.
+  const other = (name) => { const ev = espnEvent(); ev.competitions[0].competitors[0].team.displayName = name; return ev; };
+  assert.equal(normalize(other('Chelsea'), { ...opts, tier: 'candidate', team: null }, cfg).hideScore, false);
+  assert.equal(normalize(other('Arsenal Women'), { ...opts, tier: 'candidate', team: null }, cfg).hideScore, false);
+});
+
+test('timeTbc: ESPN timeValid false marks a placeholder kick-off time', () => {
+  assert.equal(normalize(espnEvent(), opts, cfg).timeTbc, undefined);
+  assert.equal(normalize({ ...espnEvent(), timeValid: false }, opts, cfg).timeTbc, true);
+  const ev = espnEvent(); ev.competitions[0].timeValid = false;
+  assert.equal(normalize(ev, opts, cfg).timeTbc, true);
+  assert.equal(normalize({ ...espnEvent(), timeValid: true }, opts, cfg).timeTbc, undefined);
+});
+
+test('an unreadable date drops that event instead of throwing', () => {
+  assert.equal(normalize({ ...espnEvent(), date: 'not a date' }, opts, cfg), null);
 });
 
 test('feed: the given scoreboard path, else the soccer league slug, else null', () => {
