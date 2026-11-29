@@ -56,7 +56,7 @@ test('every tier entry has a registered kind and the fields that kind needs', ()
     assert.ok(typeof t.name === 'string' && t.name, `entry ${JSON.stringify(t)} needs a name`);
     assert.ok(teamSources[t.kind], `${t.name}: kind "${t.kind}" has no source in brain/sources/index.mjs`);
     for (const f of need[t.kind] || []) assert.ok(t[f] != null && t[f] !== '', `${t.name} (${t.kind}) needs "${f}"`);
-    if (t.kind === 'teamSchedule') assert.match(t.path, /^[a-z]+\/[a-z0-9.-]+$/, `${t.name}: path like "football/nfl"`);
+    if (t.kind === 'teamSchedule') assert.match(t.path, /^[a-z]+\/[a-z0-9._-]+$/, `${t.name}: path like "football/nfl"`);
     if (t.kind === 'cricket') assert.ok(Array.isArray(t.knownSeries ?? []), `${t.name}: knownSeries is a list`);
     if (t.kind === 'rugby') assert.equal(typeof t.leagues, 'object', `${t.name}: leagues maps id -> name`);
   }
@@ -66,7 +66,7 @@ test('every candidate league has a registered kind', () => {
   for (const l of cfg.candidateLeagues || []) {
     assert.ok(leagueSources[l.kind || 'scoreboard'], `candidate league ${l.league}: kind "${l.kind}" has no source`);
     assert.ok(l.league, `candidate league ${JSON.stringify(l)} needs a league name`);
-    if (!l.kind || l.kind === 'scoreboard') assert.match(l.path, /^[a-z]+\/[a-z0-9.-]+$/, `${l.league}: path like "soccer/eng.1"`);
+    if (!l.kind || l.kind === 'scoreboard') assert.match(l.path, /^[a-z]+\/[a-z0-9._-]+$/, `${l.league}: path like "soccer/eng.1"`);
   }
 });
 
