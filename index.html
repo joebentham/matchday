@@ -442,7 +442,9 @@ function trackRugby(id, ev, now = Date.now()) {
   const r = rugby.get(id);
   if (!r) { rugby.set(id, { phase, max, anchorSecs: null, anchorWall: 0 }); return; } // first sight: no anchor, the last event may be old
   if (max > r.max) { r.anchorSecs = max + 30; r.anchorWall = now; }
-  if (phase === R2 && r.phase && r.phase !== R2 && (r.anchorSecs == null || r.anchorSecs < 2400)) { r.anchorSecs = 2400; r.anchorWall = now; }
+  // Second half seen starting: restart from 40:00. A first-half anchor past 40:00 (a penalty in stoppage time) doesn't
+  // count, or the clock would run on through half-time; only an event in this same poll can be into the second half.
+  if (phase === R2 && r.phase && r.phase !== R2) { r.anchorSecs = max > r.max && max >= 2400 ? max + 30 : 2400; r.anchorWall = now; }
   r.max = Math.max(r.max, max); r.phase = phase;
 }
 function rugbyText(id, now = Date.now()) {
