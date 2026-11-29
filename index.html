@@ -396,9 +396,11 @@ function pageStories() {
   return html;
 }
 
+let stripKey = ''; // page and day the strip was last centred for
 function render() {
   if (!data) return;
   const now = new Date(), page = pageOf();
+  const prevScroll = document.querySelector('.strip')?.scrollLeft;
   document.getElementById('app').innerHTML = page === 'calendar' ? pageCalendar(now) : page === 'stories' ? pageStories(now) : pageToday(now);
   document.getElementById('date').textContent = df.format(now);
   document.getElementById('ptitle').textContent = PAGES[page];
@@ -410,8 +412,10 @@ function render() {
   stamp.classList.toggle('old', old);
   stamp.innerHTML = polled ? '<span class="dot"></span>Live scores' : isNaN(gen) ? ''
     : (old ? '⚠︎ ' : '') + 'Updated ' + esc(dayKey(gen) === dayKey(now) ? tf.format(gen) : now - gen < 6 * 864e5 ? `${wdf.format(gen)} ${tf.format(gen)}` : sdf.format(gen));
-  const strip = document.querySelector('.strip'), on = strip?.querySelector('[aria-pressed="true"]');
-  if (strip && on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+  // Centre the chosen day when it changes; otherwise keep the strip where it was, or every refresh snaps it back.
+  const strip = document.querySelector('.strip'), on = strip?.querySelector('[aria-pressed="true"]'), key = page + calDay;
+  if (strip && on) strip.scrollLeft = key === stripKey && prevScroll != null ? prevScroll : on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+  stripKey = strip ? key : '';
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
