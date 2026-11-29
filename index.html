@@ -517,7 +517,12 @@ async function poll() {
 }
 
 async function load() {
-  try { data = await (await fetch('data/today.json', { cache: 'no-store' })).json(); applyLive(); render(); }
+  try {
+    const j = await (await fetch('data/today.json', { cache: 'no-store' })).json();
+    // A file with no events list (a broken build) is no better than no file: keep what is on screen, retry later.
+    if (!Array.isArray(j?.events)) throw new Error('today.json has no events list');
+    data = j; applyLive(); render();
+  }
   catch (e) { if (!data) document.getElementById('app').innerHTML = '<div class="glass empty">Could not load the schedule.</div>'; }
 }
 load().then(poll);
