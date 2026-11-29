@@ -21,6 +21,24 @@ export function linksOf(ev) {
 // Does this ESPN event feature the team with this display name?
 export const isTeam = (ev, name) => (ev.competitions?.[0]?.competitors || []).some(c => c.team?.displayName === name);
 
+// A board event for a sport with no home and away side (golf round, F1 session, UFC card, chess round, tennis day):
+// no score (the result goes in statusText), no feed (the clients' live polling reads home/away scores), no team.
+// `chans` are the listed channel names, mapped to services like any other listing.
+export function eventOf({ id, sport, league, title, detail = null, start, timeTbc = false, state = 'pre', statusText = '',
+  venue = null, links = null, tier = 'candidate', chans = [] }, cfg) {
+  const t = new Date(start);
+  if (!id || !title || Number.isNaN(t.getTime())) return null;
+  return {
+    id, sport, league, title, detail,
+    home: null, away: null, homeAbbr: null, awayAbbr: null,
+    feed: null,
+    start: t.toISOString(), ...(timeTbc ? { timeTbc: true } : {}),
+    state, statusText, score: null, venue, links, preseason: false,
+    tier, team: null, hideScore: false,
+    watch: watchFor(cfg, chans, league, sport),
+  };
+}
+
 export function normalize(ev, { sport, league, tier, team, feed }, cfg) {
   const comp = ev.competitions?.[0];
   if (!comp || !ev.date) return null;
