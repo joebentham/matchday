@@ -112,7 +112,7 @@ test('runHealthCheck: alerts once, remembers it, and goes red only the first tim
   const dir = await dataDir(await todayAt('2026-11-29T15:30:00Z', { brief: { ...editorData().brief, date: '2026-11-28' } }));
   const statePath = join(dir, 'state', 'alerts.json');
   const ntfy = fakeNtfy();
-  const env = { NTFY_TOPIC: 'topic-x', GITHUB_RUN_ID: '42', GITHUB_REPOSITORY: 'o/r' };
+  const env = { NTFY_TOPIC: 'topic-x', GITHUB_RUN_ID: '42', GITHUB_REPOSITORY: 'o/r', GITHUB_OUTPUT: join(dir, 'out1') };
   const opts = { dataDir: dir, cfg: fixtureCfg(), now, statePath, notify: true, env, fetchImpl: ntfy.fetchImpl, log: () => {} };
 
   const first = await runHealthCheck(opts);
@@ -124,8 +124,10 @@ test('runHealthCheck: alerts once, remembers it, and goes red only the first tim
   assert.equal(ntfy.sent[0].body.title, 'Matchday: No brief today');
   assert.equal(ntfy.sent[0].body.click, 'https://github.com/o/r/actions/runs/42');
   assert.deepEqual(JSON.parse(await readFile(statePath, 'utf8')), { brief: '2026-11-29' });
+  assert.equal(await readFile(join(dir, 'out1'), 'utf8'), 'state-changed=true\nissues=brief\n');
 
-  const second = await runHealthCheck({ ...opts, now: at('2026-11-29T17:00:00Z') });
+  const second = await runHealthCheck({ ...opts, env: { ...env, GITHUB_OUTPUT: join(dir, 'out2') }, now: at('2026-11-29T17:00:00Z') });
+  assert.equal(await readFile(join(dir, 'out2'), 'utf8'), 'state-changed=false\nissues=brief\n');
   assert.equal(second.exitCode, 0, 'already alerted today: green');
   assert.deepEqual(ids(second.issues), ['brief']);
   assert.equal(ntfy.sent.length, 1, 'no second push');

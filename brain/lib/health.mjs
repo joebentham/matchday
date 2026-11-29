@@ -130,10 +130,12 @@ export async function runHealthCheck({ dataDir, cfg, now = new Date(), statePath
   }
 
   // Remember what was alerted only once it really went out, so a failed send is tried again next run.
-  if (statePath && notify && delivered && send.length) {
+  const remember = !!(statePath && notify && delivered && send.length);
+  if (remember) {
     await mkdir(dirname(statePath), { recursive: true });
     await writeFileAtomic(statePath, JSON.stringify(next));
   }
+  if (env.GITHUB_OUTPUT) await appendFile(env.GITHUB_OUTPUT, `state-changed=${remember}\nissues=${issues.map(i => i.id).join(' ')}\n`);
 
   if (env.GITHUB_STEP_SUMMARY) {
     const lines = ['## Matchday health', '', issues.length ? '' : `All good${today?.health ? `: ${today.health.summary}` : ''}.`,
