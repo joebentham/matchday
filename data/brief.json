@@ -1,20 +1,22 @@
 {
-  "date": "2026-11-28",
-  "headline": "England meet New Zealand in the Nations Championship third-place play-off at Twickenham (11:40 AM), with chess Game 4 and the UK Championship snooker also starting today.",
+  "date": "2026-11-29",
+  "headline": "Arsenal host Manchester City at 11:30 AM and the Jets visit the Dolphins at 1:00 PM, with Game 5 of the world chess championship at 9:00 AM.",
   "today": [
-    "11:40 AM: England v New Zealand, Nations Championship third-place play-off, RugbyPass TV",
-    "10:00 AM: Reading at Sheffield Wednesday and Oxford United at Luton Town, League One, Paramount+",
-    "9:00 AM: Gukesh v Sindarov, world chess championship Game 4, YouTube",
-    "8:00 AM: UK Championship snooker opens in York (US broadcaster TBC)",
-    "7:00 PM: Calgary Flames at Rangers, NHL Network/MSG Networks (not on your services)"
+    "11:30 AM: Manchester City at Arsenal, Premier League, Hulu Live (USA Network)",
+    "1:00 PM: Jets at Dolphins, NFL, Paramount+/Hulu Live (CBS)",
+    "9:00 AM: Gukesh v Sindarov, world chess championship Game 5, YouTube",
+    "6:00 PM: Hawks at Knicks, NBA, MSG Networks (not on your services)"
   ],
   "recaps": [
     {
-      "text": "Stephen Bunting beat Max Hopp 6-5 in round one of the Players Championship Finals, where Gerwyn Price and top seed Wessel Nijman both lost."
+      "text": "England lost 26-8 to New Zealand in the Nations Championship third-place play-off at Twickenham, a week after beating them 37-12."
     },
     {
-      "text": "Rangers lost 2-1 at the Blackhawks and the Knicks lost 108-105 to the Heat at Madison Square Garden."
+      "text": "England won the fourth T20I at the SCG by seven runs, 181/7 to 174/7, to take an unassailable 3-1 lead with one match left."
+    },
+    {
+      "text": "Game 4 of the world chess championship was a 34-move draw."
     }
   ],
-  "lookAhead": "Sunday has Manchester City at Arsenal (11:30 AM), the Jets at the Dolphins (1:00 PM) and the fourth T20I from Sydney (3:15 AM); Wednesday brings the fifth T20I and Arsenal at Brentford."
+  "lookAhead": "Wednesday brings the fifth T20I (3:15 AM) and Arsenal at Brentford (3:15 PM); England host Ukraine on Saturday at 12:30 PM."
 }
