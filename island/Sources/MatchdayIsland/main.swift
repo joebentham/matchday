@@ -280,6 +280,12 @@ let dayFormatter: DateFormatter = {
     f.dateFormat = "EEE"
     return f
 }()
+/// "Dec 5", for games a week or more away, where a weekday alone ("Sat" on a Saturday) would read as today.
+let weekOutFormatter: DateFormatter = {
+    let f = DateFormatter()
+    f.setLocalizedDateFormatFromTemplate("MMMd")
+    return f
+}()
 
 /// Debug: `--fake-live` (or MATCHDAY_FAKE_LIVE=1) adds two made-up games, one live and one about to start,
 /// so the switcher and show/hide logic can be checked when nothing real is on. Off in normal launches.
@@ -452,7 +458,8 @@ final class Store: ObservableObject {
         if mins < 0 { return "starting" }
         if mins < 60 { return "in \(max(mins, 1)) min" }
         if Calendar.current.isDateInToday(e.date) { return timeFormatter.string(from: e.date) }
-        return "\(dayFormatter.string(from: e.date)) \(timeFormatter.string(from: e.date))"
+        let day = e.date.timeIntervalSince(now) < 6 * 86400 ? dayFormatter : weekOutFormatter
+        return "\(day.string(from: e.date)) \(timeFormatter.string(from: e.date))"
     }
 
     func load() {
