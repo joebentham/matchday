@@ -25,7 +25,7 @@ BEGIN:VEVENT
 UID:manual-chess-wcc-2026-g4@matchday
 DTSTAMP:20261129T030000Z
 DTSTART:20261128T140000Z
-DTEND:20261128T163000Z
+DTEND:20261128T200000Z
 SUMMARY:Gukesh v Sindarov\, Game 4
 DESCRIPTION:Game 4 of the world championship match in Geneva follows Frid
  ay's rest day\, with the match level at 1.5-1.5\; play starts at 9:00 AM 
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 UID:manual-chess-wcc-2026-g5@matchday
 DTSTAMP:20261129T030000Z
 DTSTART:20261129T140000Z
-DTEND:20261129T163000Z
+DTEND:20261129T200000Z
 SUMMARY:Gukesh v Sindarov\, Game 5
 DESCRIPTION:Game 5 of the world championship match in Geneva\, scheduled 
  for Sunday 29 November at 9:00 AM New York time\; streams free on YouTube
