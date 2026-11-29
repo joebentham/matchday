@@ -838,7 +838,8 @@ struct IslandView: View {
             if let t = store.shown {
                 let live = store.isLive(t)
                 let ended = store.isEnded(t)
-                Text(live ? "ON NOW" : ended ? "FINISHED" : store.isSoon(t) ? "STARTING · \(store.whenText(t).uppercased())" : "NEXT UP · \(store.whenText(t).uppercased())")
+                let soon = t.date > store.now ? "STARTING · \(store.whenText(t).uppercased())" : "STARTING SOON"
+                Text(live ? "ON NOW" : ended ? "FINISHED" : store.isSoon(t) ? soon : "NEXT UP · \(store.whenText(t).uppercased())")
                     .font(.system(size: 11, weight: .bold)).kerning(0.5)
                     .foregroundStyle(live ? Color.red : ended ? Color.white.opacity(0.55) : Color.blue)
                 Text((t.isMine ? "★ " : "") + t.title)
@@ -850,7 +851,7 @@ struct IslandView: View {
                         Button("Score hidden · show") { store.revealed.insert(t.id) }
                             .buttonStyle(PillButton(fill: Color.white.opacity(0.14))).padding(.top, 9)
                     } else {
-                        Text("\(t.scoreLine)\(t.statusText.map { "  ·  \($0)" } ?? "")")
+                        Text("\(t.scoreLine)\(t.statusText.flatMap { $0.isEmpty ? nil : "  ·  \($0)" } ?? "")")
                             .font(.system(size: 15, weight: .semibold)).monospacedDigit().padding(.top, 9)
                             .fixedSize(horizontal: false, vertical: true)
                     }
