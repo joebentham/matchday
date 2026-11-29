@@ -24,7 +24,8 @@ const EMOJI = { soccer: '⚽️', football: '🏈', cricket: '🏏', rugby: '�
   nascar: '🏁', indycar: '🏁', motogp: '🏍️', mma: '🥋', ufc: '🥋', skiing: '⛷️', athletics: '🏃', swimming: '🏊', rowing: '🚣',
   sailing: '⛵️', 'horse racing': '🏇', volleyball: '🏐', handball: '🤾', lacrosse: '🥍', chess: '♟️', esports: '🎮' };
 // Rough game lengths in hours: after this a game that never reported "in" is no longer treated as live.
-const LEN = { cricket: 8, football: 3.5, baseball: 3.5, darts: 9, soccer: 2, rugby: 2, basketball: 2.5, hockey: 2.5 };
+const LEN = { cricket: 8, football: 3.5, baseball: 3.5, darts: 9, soccer: 2, rugby: 2, basketball: 2.5, hockey: 2.5,
+  golf: 10, f1: 2, tennis: 3, mma: 3, chess: 6 };
 // Sports where the away team is written first ("NYJ @ BUF"); everything else is "home v away".
 const AWAY_FIRST = ['football', 'basketball', 'hockey', 'baseball'];
 

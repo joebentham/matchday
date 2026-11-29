@@ -69,11 +69,13 @@ struct Event: Codable, Identifiable {
     var isMine: Bool { tier.raw == "1" }
     var emoji: String {
         ["soccer": "⚽️", "football": "🏈", "cricket": "🏏", "rugby": "🏉", "darts": "🎯",
-         "basketball": "🏀", "hockey": "🏒", "baseball": "⚾️"][sport] ?? "🏟️"
+         "basketball": "🏀", "hockey": "🏒", "baseball": "⚾️", "golf": "⛳️", "f1": "🏎️",
+         "tennis": "🎾", "mma": "🥋", "chess": "♟️", "snooker": "🎱"][sport] ?? "🏟️"
     }
     /// Rough "probably still on" length in hours, for when the feed has not caught up.
     var hours: Double {
-        ["cricket": 8, "football": 3.5, "baseball": 3.5, "darts": 9, "soccer": 2, "rugby": 2][sport] ?? 2.5
+        ["cricket": 8, "football": 3.5, "baseball": 3.5, "darts": 9, "soccer": 2, "rugby": 2,
+         "golf": 10, "f1": 2, "tennis": 3, "mma": 3, "chess": 6][sport] ?? 2.5
     }
     var awayFirst: Bool { title.contains(" at ") }
     var matchup: String {

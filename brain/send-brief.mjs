@@ -27,7 +27,10 @@ const EMOJI = { soccer: '⚽', football: '🏈', cricket: '🏏', rugby: '🏉',
   motorsport: '🏎️', f1: '🏎️', boxing: '🥊', mma: '🥊', swimming: '🏊', chess: '♟️', sumo: '🤼' };
 const KEYWORDS = [[/\b(ODI|T20|Test match|Ashes|wicket)/i, 'cricket'], [/\bdarts|Bunting|Littler/i, 'darts'],
   [/\bNFL|Thursday Night Football|touchdown/i, 'football'], [/\brugby|Six Nations/i, 'rugby'], [/\bNBA\b/i, 'basketball'],
-  [/\bNHL\b/i, 'hockey'], [/\bcurling/i, 'curling'], [/\b(Premier League|Champions League|Nations League|FA Cup)/i, 'soccer']];
+  [/\bNHL\b/i, 'hockey'], [/\bcurling/i, 'curling'], [/\b(Premier League|Champions League|Nations League|FA Cup)/i, 'soccer'],
+  [/\b(Grand Prix|Formula 1|F1)\b/i, 'f1'], [/\b(golf|PGA|LPGA|DP World Tour)\b/i, 'golf'], [/\bUFC\b/, 'mma'],
+  [/\b(tennis|ATP|WTA|Wimbledon|Roland Garros|Australian Open)\b/i, 'tennis'], [/\b(chess|Gukesh|Sindarov)\b/i, 'chess'],
+  [/\bsnooker/i, 'snooker'], [/\b(college football|CFP)\b/i, 'football']];
 let events = [];
 try { events = JSON.parse(await readFile(join(ROOT, 'data', 'today.json'), 'utf8')).events || []; } catch {}
 const names = e => [e.home, e.away].filter(Boolean).flatMap(n => [n, n.split(' ').pop()]).filter(n => n.length > 2);
