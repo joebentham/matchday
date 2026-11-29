@@ -131,8 +131,11 @@ function dayText(d, now) {
   if (sameDay(d, now)) return 'Today';
   const tmrw = new Date(now); tmrw.setDate(now.getDate() + 1);
   if (sameDay(d, tmrw)) return 'Tomorrow';
-  return d.toLocaleDateString([], { weekday: 'short' });
+  // A weekday alone is ambiguous a week out: next Saturday's game would read "Sat" on a Saturday.
+  return Math.abs(d - now) < 6 * 864e5 ? d.toLocaleDateString([], { weekday: 'short' }) : d.toLocaleDateString([], { month: 'short', day: 'numeric' });
 }
+// When something past happened: "10:48 PM" today, "Wed 10:48 PM" this week, "Nov 18" before that.
+const agoText = (d, now) => sameDay(d, now) ? timeText(d) : `${dayText(d, now)}${Math.abs(d - now) < 6 * 864e5 ? ' ' + timeText(d) : ''}`;
 function untilText(d, now) {
   const m = Math.round((d - now) / 6e4);
   if (m < 60) return `in ${Math.max(m, 1)} min`;
@@ -165,6 +168,14 @@ function nextRefresh(sel, now) {
 
 // The published data is rebuilt hourly; older than three hours means something upstream is stuck.
 const isOld = (data, now) => !data || !data.generatedAt || now - new Date(data.generatedAt) > 3 * 36e5;
+
+// What an empty widget says: no data at all, a build whose feeds failed, or a genuinely quiet day.
+function emptyText(info) {
+  if (info.noData) return 'No connection yet. Will try again soon.';
+  return info.problems ? "Nothing listed. Some feeds didn't load at the last update." : 'Nothing on the schedule right now.';
+}
+// "⚠︎ Stale · Wed 10:48 PM": with the day, since stale data may be days old.
+const staleText = (info, now) => `⚠︎ Stale${info.generatedAt && !isNaN(new Date(info.generatedAt)) ? ' · ' + agoText(new Date(info.generatedAt), now) : ''}`;
 
 // ---------------------------------------------------------------------------------------------
 // Scriptable side: fetching, caching, drawing.
@@ -268,8 +279,7 @@ function serviceLine(stack, e, size) {
 
 function staleLine(stack, info, size) {
   if (!info.stale) return;
-  const when = info.generatedAt ? ` · ${timeText(new Date(info.generatedAt))}` : '';
-  txt(stack, `⚠︎ Stale${when}`, Font.mediumSystemFont(size), C.amber, { scale: 0.7 });
+  txt(stack, staleText(info, new Date()), Font.mediumSystemFont(size), C.amber, { scale: 0.7 });
 }
 
 // "2–1" when the score may be shown, otherwise ''.
@@ -450,7 +460,7 @@ function emptyWidget(w, info) {
   w.url = BOARD_URL;
   txt(w, '🏟️ Matchday', Font.semiboldSystemFont(14), C.text);
   w.addSpacer(4);
-  txt(w, info.noData ? 'No connection yet. Will try again soon.' : 'Nothing on the schedule right now.', Font.systemFont(12), C.secondary, { lines: 3 });
+  txt(w, emptyText(info), Font.systemFont(12), C.secondary, { lines: 3 });
   w.addSpacer();
   staleLine(w, info, 9);
   return w;
@@ -465,7 +475,8 @@ async function main() {
     if (!offline || changed) writeCache(data);
   }
   const sel = choose(events, now);
-  const info = { stale: !!data && (offline || isOld(data, now)), noData: !data, generatedAt: data && data.generatedAt };
+  const info = { stale: !!data && (offline || isOld(data, now)), noData: !data, generatedAt: data && data.generatedAt,
+    problems: data && Array.isArray(data.problems) ? data.problems.length : 0 };
 
   const family = config.widgetFamily || 'medium';
   const build = { small: buildSmall, medium: buildMedium, large: buildMedium, extraLarge: buildMedium,
@@ -481,7 +492,7 @@ async function main() {
 // Exposed for testing outside Scriptable. Harmless inside the app.
 if (typeof module !== 'undefined' && module) {
   module.exports = { choose, isLive, rank, wantsPoll, espnId, fromBoard, watchLabel, tapUrl, stateLine, showsScore,
-    shortMatchup, phase, clockText, nextRefresh, isOld, refreshLive, main };
+    shortMatchup, phase, clockText, nextRefresh, isOld, refreshLive, main, dayText, agoText, emptyText, staleText };
 }
 
 if (typeof ListWidget !== 'undefined' && !(typeof module !== 'undefined' && module && module.__noMain)) await main();
