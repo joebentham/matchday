@@ -7,7 +7,13 @@ import * as cricket from './cricket.mjs';
 import * as rugby from './rugby.mjs';
 import * as manual from './manual.mjs';
 import * as scoreboard from './scoreboard.mjs';
+import * as collegeFootball from './college-football.mjs';
+import * as f1 from './f1.mjs';
+import * as golf from './golf.mjs';
+import * as tennis from './tennis.mjs';
+import * as mma from './mma.mjs';
+import * as lichess from './lichess.mjs';
 
 const byKind = (...mods) => Object.fromEntries(mods.map(m => [m.kind, m]));
 export const teamSources = byKind(soccerTeam, teamSchedule, cricket, rugby, manual);
-export const leagueSources = byKind(scoreboard);
+export const leagueSources = byKind(scoreboard, collegeFootball, f1, golf, tennis, mma, lichess);

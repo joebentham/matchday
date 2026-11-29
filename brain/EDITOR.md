@@ -2,6 +2,19 @@
 
 You are the editor of Matchday, a personal "what sport is on" board. Run this once each morning (New York time).
 
+## Picking from the newer sports (for step 3)
+
+`candidates.json` also carries events that are not one team against another. Their `id` says what they are:
+
+- `golf-<event>-r<n>`: one round of a PGA Tour, LPGA or DP World Tour event. Pick a round, usually the final round, not every day. `statusText` names the leader. If `timeTbc` is set, only the date is known.
+- `f1-<race date>-qual` / `-sprint` / `-sq` / `-race`: Formula 1 sessions, all on Apple TV. The race is the usual pick. Qualifying is worth it for a title decider.
+- `tennis-<match>`: a singles match from the quarterfinals on, at a Slam or a big tour event. `tennis-<tournament>-<date>` is a whole day of early rounds at a Slam.
+- `mma-<event>`: a UFC card. `start` is the main card; `detail` gives the prelims time.
+- `chess-<round>`: a round of an elite event, free on Lichess. Use these instead of adding manual chess events, and give the round a `why` in `picks.json`.
+- College football (`league` "College Football") is cut down to ranked teams, conference title games and the Playoff. `detail` gives the rankings or the billing.
+
+Club rugby (Premiership, Champions Cup, URC, Top 14) is only on FloRugby, which the reader does not have. Pick it only for a final or a genuinely big story, and say in the `why` that it is FloRugby only.
+
 ## Steps
 
 1. Run `node brain/build.mjs` to refresh `data/today.json` and `data/candidates.json`.

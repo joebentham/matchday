@@ -209,7 +209,7 @@ const EMOJI = { soccer: '⚽️', football: '🏈', cricket: '🏏', rugby: '�
   volleyball: '🏐', handball: '🤾', badminton: '🏸', 'table tennis': '🏓', chess: '♟️', esports: '🎮', lacrosse: '🥍', triathlon: '🏊' };
 const icon = (sport) => EMOJI[String(sport || '').toLowerCase()] || '🏟️';
 // Rough "probably still on" lengths in hours, used when the hourly data has not caught up with a live game.
-const LEN = { cricket: 8, football: 3.5, baseball: 3.5, darts: 9, soccer: 2, rugby: 2, basketball: 2.5, hockey: 2.5 };
+const LEN = { cricket: 8, football: 3.5, baseball: 3.5, darts: 9, soccer: 2, rugby: 2, basketball: 2.5, hockey: 2.5, golf: 10, f1: 2, tennis: 3, mma: 3, chess: 6 };
 const SCOREBOARD = 'https://site.api.espn.com/apis/site/v2/sports/';
 const revealed = new Set();
 let filter = 'all';
@@ -252,7 +252,9 @@ const shortScore = (e) => e.awayAbbr && e.homeAbbr ? `${esc(e.awayAbbr)} ${esc(e
 function highlightsUrl(e) {
   if (e.links?.highlights) return e.links.highlights;
   const d = new Date(e.start).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-  return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(`${e.home || ''} vs ${e.away || ''} highlights ${d}`.trim());
+  // Golf rounds, F1 sessions, UFC cards and the like have no home/away: search by the event's own title.
+  const what = e.home && e.away ? `${e.home} vs ${e.away}` : [e.title, e.detail].filter(Boolean).join(' ');
+  return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(`${what} highlights ${d}`.trim());
 }
 
 function hero(e, now) {

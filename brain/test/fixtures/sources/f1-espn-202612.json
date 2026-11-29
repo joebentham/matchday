@@ -1,0 +1,305 @@
+{
+ "events": [
+  {
+   "id": "600057451",
+   "date": "2026-12-04T09:30Z",
+   "endDate": "2026-12-06T13:00Z",
+   "name": "Etihad Airways Abu Dhabi Grand Prix",
+   "shortName": "Etihad Airways Abu Dhabi GP",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "0:00",
+    "period": 0,
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Fri, December 4th at 4:30 AM EST",
+     "shortDetail": "12/4 - 4:30 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/f1/race/_/id/600057451"
+    }
+   ],
+   "circuit": {
+    "id": "744",
+    "fullName": "Yas Marina Circuit",
+    "address": {
+     "city": "Abu Dhabi",
+     "country": "United Arab Emirates"
+    }
+   },
+   "competitions": [
+    {
+     "id": "401839143",
+     "date": "2026-12-04T09:30Z",
+     "startDate": "2026-12-04T09:30Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP1"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Fri, December 4th at 4:30 AM EST",
+       "shortDetail": "12/4 - 4:30 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": []
+    },
+    {
+     "id": "401839144",
+     "date": "2026-12-04T13:00Z",
+     "startDate": "2026-12-04T13:00Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP2"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Fri, December 4th at 8:00 AM EST",
+       "shortDetail": "12/4 - 8:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": []
+    },
+    {
+     "id": "401839145",
+     "date": "2026-12-05T10:30Z",
+     "startDate": "2026-12-05T10:30Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP3"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 5:30 AM EST",
+       "shortDetail": "12/5 - 5:30 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": []
+    },
+    {
+     "id": "401839146",
+     "date": "2026-12-05T14:00Z",
+     "startDate": "2026-12-05T14:00Z",
+     "type": {
+      "id": "2",
+      "abbreviation": "Qual"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 9:00 AM EST",
+       "shortDetail": "12/5 - 9:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": []
+    },
+    {
+     "id": "401839147",
+     "date": "2026-12-06T13:00Z",
+     "startDate": "2026-12-06T13:00Z",
+     "type": {
+      "id": "3",
+      "abbreviation": "Race"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sun, December 6th at 8:00 AM EST",
+       "shortDetail": "12/6 - 8:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": []
+    }
+   ]
+  }
+ ]
+}

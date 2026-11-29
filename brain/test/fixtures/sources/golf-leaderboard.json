@@ -1,0 +1,34 @@
+{
+ "events": [
+  {
+   "id": "401921631",
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "id": "5119683",
+       "status": {
+        "period": 4,
+        "teeTime": "2026-11-28T19:30Z"
+       }
+      },
+      {
+       "id": "1367",
+       "status": {
+        "period": 4,
+        "teeTime": "2026-11-28T19:37Z"
+       }
+      },
+      {
+       "id": "8980",
+       "status": {
+        "period": 4,
+        "teeTime": "2026-11-28T19:37Z"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

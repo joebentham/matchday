@@ -1,0 +1,205 @@
+{
+ "events": [
+  {
+   "id": "600061400",
+   "date": "2026-11-14T22:00Z",
+   "name": "UFC 334: Gane vs. Hokit",
+   "shortName": "UFC 334",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mma/fightcenter/_/id/600061400/league/ufc"
+    }
+   ],
+   "venues": [
+    {
+     "fullName": "Madison Square Garden"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401922638",
+     "date": "2026-11-15T02:00Z",
+     "startDate": "2026-11-15T02:00Z",
+     "type": {
+      "id": "1003",
+      "abbreviation": "W Bantamweight"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 89,
+      "displayClock": "1:29",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "venue": {
+      "id": "1830",
+      "fullName": "Madison Square Garden",
+      "address": {
+       "city": "New York",
+       "state": "NY",
+       "address1": "Madison Square Garden, Two Pennsylvania Plaza",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "2516131",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Amanda Nunes",
+        "shortName": "A. Nunes"
+       }
+      },
+      {
+       "id": "4332765",
+       "order": 1,
+       "winner": true,
+       "athlete": {
+        "displayName": "Kayla Harrison",
+        "shortName": "K. Harrison"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401913646",
+     "date": "2026-11-15T02:00Z",
+     "startDate": "2026-11-15T02:00Z",
+     "type": {
+      "id": "982",
+      "abbreviation": "Heavyweight"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 300,
+      "displayClock": "5:00",
+      "period": 5,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": true
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "venue": {
+      "id": "1830",
+      "fullName": "Madison Square Garden",
+      "address": {
+       "city": "New York",
+       "state": "NY",
+       "address1": "Madison Square Garden, Two Pennsylvania Plaza",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4049391",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Josh Hokit",
+        "shortName": "J. Hokit"
+       }
+      },
+      {
+       "id": "4426000",
+       "order": 1,
+       "winner": true,
+       "athlete": {
+        "displayName": "Ciryl Gane",
+        "shortName": "C. Gane"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

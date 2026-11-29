@@ -1,0 +1,81 @@
+{
+ "events": [
+  {
+   "id": "604639",
+   "date": "2026-12-04T19:45Z",
+   "name": "Bath Rugby vs Bristol Rugby",
+   "shortName": "BAT VS BRI",
+   "season": {
+    "year": 2027,
+    "type": 1,
+    "slug": "202526-gallagher-premiership"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "1'",
+    "period": 0,
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Fri, December 4th at 2:45 PM EST",
+     "shortDetail": "12/4 - 2:45 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604639/league/267979"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "604639",
+     "date": "2026-12-04T19:45Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "1'",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Fri, December 4th at 2:45 PM EST",
+       "shortDetail": "12/4 - 2:45 PM EST"
+      }
+     },
+     "broadcasts": [],
+     "geoBroadcasts": [],
+     "competitors": [
+      {
+       "id": "25898",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Bath Rugby",
+        "abbreviation": "BAT"
+       }
+      },
+      {
+       "id": "25899",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Bristol Rugby",
+        "abbreviation": "BRI"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

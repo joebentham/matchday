@@ -1,0 +1,1028 @@
+{
+ "events": [
+  {
+   "id": "13-2026",
+   "date": "2026-10-31T04:00Z",
+   "endDate": "2026-11-09T04:59Z",
+   "name": "Rolex Paris Masters",
+   "shortName": "Rolex Paris Masters",
+   "season": {
+    "year": 2026,
+    "type": 2
+   },
+   "status": {
+    "period": 2,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/tennis/scoreboard/tournament/_/eventId/13-2026/competitionType/1"
+    }
+   ],
+   "venue": {
+    "displayName": "Paris, France"
+   },
+   "major": false,
+   "groupings": [
+    {
+     "grouping": {
+      "id": "1",
+      "slug": "mens-singles",
+      "displayName": "Men's Singles"
+     },
+     "competitions": [
+      {
+       "id": "187349",
+       "date": "2026-11-01T10:05Z",
+       "startDate": "2026-11-01T10:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Mattia Bellucci (ITA) bt Thiago Agustin Tirante (ARG) 6-4 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "10153",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Mattia Bellucci",
+          "shortName": "M. Bellucci"
+         }
+        },
+        {
+         "id": "4010",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Thiago Agustin Tirante",
+          "shortName": "T. Tirante"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187354",
+       "date": "2026-11-01T10:05Z",
+       "startDate": "2026-11-01T10:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Rinky Hijikata (AUS) bt Vit Kopriva (CZE) 7-6 (7-5) 6-2",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 1"
+       },
+       "competitors": [
+        {
+         "id": "3809",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Vit Kopriva",
+          "shortName": "V. Kopriva"
+         }
+        },
+        {
+         "id": "3716",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Rinky Hijikata",
+          "shortName": "R. Hijikata"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187348",
+       "date": "2026-11-01T11:05Z",
+       "startDate": "2026-11-01T11:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Juan Manuel Cerundolo (ARG) bt Miomir Kecmanovic (SER) 6-4 6-7 (6-8) 7-6 (8-6)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 2"
+       },
+       "competitors": [
+        {
+         "id": "2874",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Miomir Kecmanovic",
+          "shortName": "M. Kecmanovic"
+         }
+        },
+        {
+         "id": "4008",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Juan Manuel Cerundolo",
+          "shortName": "J. Cerundolo"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187350",
+       "date": "2026-11-01T11:50Z",
+       "startDate": "2026-11-01T11:50Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Benjamin Bonzi (FRA) bt Yannick Hanfmann (GER) 7-5 3-6 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "3322",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Yannick Hanfmann",
+          "shortName": "Y. Hanfmann"
+         }
+        },
+        {
+         "id": "2355",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Benjamin Bonzi",
+          "shortName": "B. Bonzi"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187351",
+       "date": "2026-11-01T11:55Z",
+       "startDate": "2026-11-01T11:55Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Tomas Machac (CZE) bt Sebastian Baez (ARG) 6-2 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 1"
+       },
+       "competitors": [
+        {
+         "id": "3811",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Tomas Machac",
+          "shortName": "T. Machac"
+         }
+        },
+        {
+         "id": "3340",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Sebastian Baez",
+          "shortName": "S. Baez"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187353",
+       "date": "2026-11-01T13:40Z",
+       "startDate": "2026-11-01T13:40Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Lorenzo Sonego (ITA) bt Adolfo Daniel Vallejo (PAR) 6-3 4-6 7-6 (7-5)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 1"
+       },
+       "competitors": [
+        {
+         "id": "3052",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Lorenzo Sonego",
+          "shortName": "L. Sonego"
+         }
+        },
+        {
+         "id": "11396",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Adolfo Daniel Vallejo",
+          "shortName": "A. Vallejo"
+         }
+        }
+       ]
+      },
+      {
+       "id": "187352",
+       "date": "2026-11-01T13:55Z",
+       "startDate": "2026-11-01T13:55Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Alex Molcan (SVK) bt Nuno Borges (POR) 7-6 (7-5) 6-2",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 2"
+       },
+       "competitors": [
+        {
+         "id": "2635",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Alex Molcan",
+          "shortName": "A. Molcan"
+         }
+        },
+        {
+         "id": "4115",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Nuno Borges",
+          "shortName": "N. Borges"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186460",
+       "date": "2026-11-02T15:55Z",
+       "startDate": "2026-11-02T15:55Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "Tomas Machac (CZE) bt Kyrian Jacquet (FRA) 7-6 (9-7) 6-1",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 1"
+       },
+       "competitors": [
+        {
+         "id": "3811",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Tomas Machac",
+          "shortName": "T. Machac"
+         }
+        },
+        {
+         "id": "7509",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Kyrian Jacquet",
+          "shortName": "K. Jacquet"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186470",
+       "date": "2026-11-03T18:30Z",
+       "startDate": "2026-11-03T18:30Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "Jan-Lennard Struff (GER) bt Arthur Gea (FRA) 7-6 (7-3) 6-3",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court 1"
+       },
+       "competitors": [
+        {
+         "id": "10427",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Arthur Gea",
+          "shortName": "A. Gea"
+         }
+        },
+        {
+         "id": "2337",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Jan-Lennard Struff",
+          "shortName": "J. Struff"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186500",
+       "date": "2026-11-06T13:10Z",
+       "startDate": "2026-11-06T13:10Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "(3) Ben Shelton (USA) bt (12) Tommy Paul (USA) 6-4 4-6 6-3",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "2964",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Tommy Paul",
+          "shortName": "T. Paul"
+         }
+        },
+        {
+         "id": "9250",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186501",
+       "date": "2026-11-06T15:20Z",
+       "startDate": "2026-11-06T15:20Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "Luca Van Assche (FRA) bt Rinky Hijikata (AUS) 6-4 6-7 (4-7) 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "3716",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Rinky Hijikata",
+          "shortName": "R. Hijikata"
+         }
+        },
+        {
+         "id": "8814",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Luca Van Assche",
+          "shortName": "L. Van Assche"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186492",
+       "date": "2026-11-06T19:00Z",
+       "startDate": "2026-11-06T19:00Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "(2) Carlos Alcaraz (ESP) bt (11) Taylor Fritz (USA) 6-7 (10-12) 7-5 6-3",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "3782",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Carlos Alcaraz",
+          "shortName": "C. Alcaraz"
+         }
+        },
+        {
+         "id": "2946",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Taylor Fritz",
+          "shortName": "T. Fritz"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186493",
+       "date": "2026-11-06T22:10Z",
+       "startDate": "2026-11-06T22:10Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "Casper Ruud (NOR) bt Nuno Borges (POR) 7-6 (7-5) 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "4115",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Nuno Borges",
+          "shortName": "N. Borges"
+         }
+        },
+        {
+         "id": "2989",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Casper Ruud",
+          "shortName": "C. Ruud"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186504",
+       "date": "2026-11-07T13:40Z",
+       "startDate": "2026-11-07T13:40Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "6",
+        "displayName": "Semifinal"
+       },
+       "notes": [
+        {
+         "text": "(3) Ben Shelton (USA) bt Luca Van Assche (FRA) 5-7 6-3 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "9250",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        },
+        {
+         "id": "8814",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Luca Van Assche",
+          "shortName": "L. Van Assche"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186505",
+       "date": "2026-11-07T16:25Z",
+       "startDate": "2026-11-07T16:25Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "6",
+        "displayName": "Semifinal"
+       },
+       "notes": [
+        {
+         "text": "(2) Carlos Alcaraz (ESP) bt Casper Ruud (NOR) 6-4 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "3782",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Carlos Alcaraz",
+          "shortName": "C. Alcaraz"
+         }
+        },
+        {
+         "id": "2989",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Casper Ruud",
+          "shortName": "C. Ruud"
+         }
+        }
+       ]
+      },
+      {
+       "id": "186507",
+       "date": "2026-11-08T14:15Z",
+       "startDate": "2026-11-08T14:15Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "(2) Carlos Alcaraz (ESP) bt (3) Ben Shelton (USA) 7-6 (7-5) 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Paris, France",
+        "court": "Court Central"
+       },
+       "competitors": [
+        {
+         "id": "3782",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Carlos Alcaraz",
+          "shortName": "C. Alcaraz"
+         }
+        },
+        {
+         "id": "9250",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

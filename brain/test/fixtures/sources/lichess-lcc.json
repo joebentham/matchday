@@ -1,0 +1,36 @@
+{
+ "tour": {
+  "id": "wCiCBmw1",
+  "name": "London Chess Classic 2026: Masters",
+  "slug": "london-chess-classic-2026-masters",
+  "info": {
+   "format": "10 player Round-Robin",
+   "tc": "40 moves in 90 min f.b. 30 minutes with 30 seconds added per move",
+   "fideTC": "standard",
+   "location": "London",
+   "timeZone": "Europe/London",
+   "players": "Abdusattorov, Aronian, Nihal, Maroroa Jones",
+   "website": "https://www.londonchessclassic.com/",
+   "standings": "https://s2.chess-results.com/tnr1549252.aspx?lan=1&art=1"
+  },
+  "url": "https://lichess.org/broadcast/london-chess-classic-2026-masters/wCiCBmw1",
+  "tier": 5
+ },
+ "rounds": [
+  {
+   "id": "Ev2wRjJG",
+   "name": "Round 4",
+   "slug": "round-4",
+   "startsAt": 1795881600000,
+   "finished": true,
+   "url": "https://lichess.org/broadcast/london-chess-classic-2026-masters/round-4/Ev2wRjJG"
+  },
+  {
+   "id": "SLS3hf5p",
+   "name": "Round 5",
+   "slug": "round-5",
+   "startsAt": 1795968000000,
+   "url": "https://lichess.org/broadcast/london-chess-classic-2026-masters/round-5/SLS3hf5p"
+  }
+ ]
+}

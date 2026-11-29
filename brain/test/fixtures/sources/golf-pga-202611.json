@@ -1,0 +1,954 @@
+{
+ "events": [
+  {
+   "id": "401850981",
+   "date": "2026-11-19T05:00Z",
+   "endDate": "2026-11-23T05:00Z",
+   "name": "The RSM Classic",
+   "shortName": "The RSM Classic",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/golf/leaderboard?tournamentId=401850981"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401850981",
+     "date": "2026-11-19T05:00Z",
+     "status": {
+      "period": 5,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Complete"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ESPN+",
+        "Golf Chnl"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "ESPN+",
+        "logo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default.png",
+        "darkLogo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default-dark.png"
+       },
+       "lang": "en",
+       "region": "us"
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Golf Chnl"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "competitors": [
+      {
+       "id": "4585549",
+       "order": 1,
+       "athlete": {
+        "displayName": "Marco Penge",
+        "shortName": "M. Penge"
+       },
+       "score": "-16",
+       "linescores": [
+        {
+         "period": 1,
+         "value": 68,
+         "displayValue": "-4",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 12,
+              "displayValue": "12"
+             },
+             {
+              "displayValue": "Thu Nov 19 09:14:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 2,
+         "value": 65,
+         "displayValue": "-5",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 6,
+              "displayValue": "6"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 11,
+              "displayValue": "11"
+             },
+             {
+              "displayValue": "Fri Nov 20 10:20:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 3,
+         "value": 68,
+         "displayValue": "-2",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 14,
+              "displayValue": "14"
+             },
+             {
+              "displayValue": "Sat Nov 21 11:15:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 4,
+         "value": 65,
+         "displayValue": "-5",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 6,
+              "displayValue": "6"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 11,
+              "displayValue": "11"
+             },
+             {
+              "displayValue": "Sun Nov 22 08:59:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 5,
+         "value": 0,
+         "displayValue": "-",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "displayValue": "Mon Nov 23 14:09:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 402
+        }
+       ]
+      },
+      {
+       "id": "9221",
+       "order": 2,
+       "athlete": {
+        "displayName": "Haotong Li",
+        "shortName": "H. Li"
+       },
+       "score": "-16",
+       "linescores": [
+        {
+         "period": 1,
+         "value": 66,
+         "displayValue": "-4",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 7,
+              "displayValue": "7"
+             },
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 8,
+              "displayValue": "8"
+             },
+             {
+              "displayValue": "Thu Nov 19 09:25:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 2,
+         "value": 68,
+         "displayValue": "-4",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 7,
+              "displayValue": "7"
+             },
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 8,
+              "displayValue": "8"
+             },
+             {
+              "displayValue": "Fri Nov 20 10:31:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 3,
+         "value": 67,
+         "displayValue": "-3",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 2,
+              "displayValue": "2"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 11,
+              "displayValue": "11"
+             },
+             {
+              "displayValue": "Sat Nov 21 10:53:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 4,
+         "value": 65,
+         "displayValue": "-5",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 13,
+              "displayValue": "13"
+             },
+             {
+              "displayValue": "Sun Nov 22 08:59:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 5,
+         "value": 0,
+         "displayValue": "-",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "displayValue": "Mon Nov 23 14:09:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 402
+        }
+       ]
+      },
+      {
+       "id": "11101",
+       "order": 3,
+       "athlete": {
+        "displayName": "Max Greyserman",
+        "shortName": "M. Greyserman"
+       },
+       "score": "-16",
+       "linescores": [
+        {
+         "period": 1,
+         "value": 65,
+         "displayValue": "-7",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 12,
+              "displayValue": "12"
+             },
+             {
+              "displayValue": "Thu Nov 19 08:30:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 2,
+         "value": 70,
+         "displayValue": "E",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 12,
+              "displayValue": "12"
+             },
+             {
+              "displayValue": "Fri Nov 20 09:36:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 3,
+         "value": 65,
+         "displayValue": "-5",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 6,
+              "displayValue": "6"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 11,
+              "displayValue": "11"
+             },
+             {
+              "displayValue": "Sat Nov 21 10:42:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 4,
+         "value": 66,
+         "displayValue": "-4",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 12,
+              "displayValue": "12"
+             },
+             {
+              "displayValue": "Sun Nov 22 09:10:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 5,
+         "value": 0,
+         "displayValue": "-",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "displayValue": "Mon Nov 23 14:09:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 402
+        }
+       ]
+      },
+      {
+       "id": "4425904",
+       "order": 4,
+       "athlete": {
+        "displayName": "Michael Thorbjornsen",
+        "shortName": "M. Thorbjornsen"
+       },
+       "score": "-16",
+       "linescores": [
+        {
+         "period": 1,
+         "value": 64,
+         "displayValue": "-6",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 7,
+              "displayValue": "7"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 10,
+              "displayValue": "10"
+             },
+             {
+              "displayValue": "Thu Nov 19 09:58:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 2,
+         "value": 69,
+         "displayValue": "-3",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 4,
+              "displayValue": "4"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 13,
+              "displayValue": "13"
+             },
+             {
+              "displayValue": "Fri Nov 20 08:52:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 3,
+         "value": 66,
+         "displayValue": "-4",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 5,
+              "displayValue": "5"
+             },
+             {
+              "value": 1,
+              "displayValue": "1"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 12,
+              "displayValue": "12"
+             },
+             {
+              "displayValue": "Sat Nov 21 11:15:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 4,
+         "value": 67,
+         "displayValue": "-3",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 3,
+              "displayValue": "3"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 15,
+              "displayValue": "15"
+             },
+             {
+              "displayValue": "Sun Nov 22 09:10:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 5,
+         "value": 0,
+         "displayValue": "-",
+         "statistics": {
+          "categories": [
+           {
+            "stats": [
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0.0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "value": 0,
+              "displayValue": "0"
+             },
+             {
+              "displayValue": "Mon Nov 23 14:09:00 PST 2026"
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "period": 402
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

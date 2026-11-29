@@ -47,7 +47,10 @@ A source module exports `kind` and `async collect(entry, ctx)`, and is registere
 
 - `teamSources` handle `config.json` `tier1` / `tier2` entries, chosen by the entry's `kind`
   (`soccerTeam`, `teamSchedule`, `cricket`, `rugby`, `manual`).
-- `leagueSources` handle `candidateLeagues` entries, chosen by the entry's `kind` (default `scoreboard`).
+- `leagueSources` handle `candidateLeagues` entries, chosen by the entry's `kind` (default `scoreboard`):
+  `scoreboard` (any ESPN league; optional `onlyListed`, `skipStages`), `collegeFootball`, `f1` (ESPN plus jolpica),
+  `golf`, `tennis` (Slams plus an `include` regex), `mma` and `lichess` (chess broadcasts).
+  Sports with no home and away side build their events with `eventOf` in `lib/normalize.mjs`: no score and no `feed`.
 
 `ctx` gives a source everything it needs, so it never touches the network or the clock directly:
 
@@ -71,9 +74,9 @@ An unknown `kind` is reported in `problems` rather than silently skipped. A sour
 | Field | |
 | --- | --- |
 | `id` | `<sport>-<espn id>`, or `manual-…` for editor events. Stable across builds. |
-| `sport` | `soccer`, `football`, `baseball`, `basketball`, `hockey`, `cricket`, `rugby`, `darts`, … |
+| `sport` | `soccer`, `football`, `baseball`, `basketball`, `hockey`, `cricket`, `rugby`, `darts`, `golf`, `f1`, `tennis`, `mma`, `chess`, … |
 | `league`, `title`, `detail` | `detail` is e.g. "1st ODI" for cricket, otherwise `null`. |
-| `home`, `away`, `homeAbbr`, `awayAbbr` | Display names and abbreviations (may be missing for non-team events). |
+| `home`, `away`, `homeAbbr`, `awayAbbr` | Display names and abbreviations; `null` for golf, F1, tennis, UFC and chess events, whose `title` names the event and `statusText` carries the leader or result. |
 | `feed` | ESPN scoreboard path the clients poll for live scores, e.g. `soccer/eng.1`, or `null`. |
 | `start` | ISO 8601 UTC. With `timeTbc: true` only the date is reliable. |
 | `state`, `statusText`, `score` | `pre` / `in` / `post`; feed status text; `{ home, away }` strings or `null` before the start. |

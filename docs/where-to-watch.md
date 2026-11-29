@@ -1,15 +1,15 @@
 # Where to watch: rules and sources
 
-The board works out where to watch each game in `watchFor` in `brain/build.mjs`, using `config.json`:
+The board works out where to watch each game in `watchFor` in `brain/lib/watch.mjs`, using `config.json`:
 
 1. **Listed channels.** ESPN's `broadcasts`/`geoBroadcasts` channel names are mapped through `channelToService`. A value can be one service key, a list of keys (a simulcast, e.g. NBC → Hulu Live and Peacock), or `null` (a known channel this viewer can't get, such as another team's regional network).
 2. **In-market blackout.** If a New York regional network (MSG family, SNY, YES) is listed, the ESPN+ listing is dropped: ESPN+ carries NHL/MLB local games only outside the home market (`inMarketBlackout`).
-3. **Fallback rules.** If no listed channel maps to a service, the first matching `leagueFallback` rule applies. `team:<name>` rules are tried first, then league-name substrings and `sport:<sport>`, in file order. Put specific rules before general ones, e.g. `premier league darts` before `darts` and `darts` before `premier league`.
+3. **Fallback rules.** If no listed channel maps to a service, the first matching `leagueFallback` rule applies. `team:<name>` rules are tried first, then league-name substrings and `sport:<sport>`, in file order. Put specific rules before general ones, e.g. `premier league darts` before `darts` and `darts` before `premier league`, and `lpga` before `pga tour` ("LPGA Tour" contains "pga tour"). `brain/test/sources-config.test.mjs` checks that each new league reaches its own rule.
 4. **Editor events.** Entries in `data/manual.json` may carry `watchKeys`, which replace the fallback.
 
 `services.<key>.owned` is `true`, `false` or `null` (unconfirmed). Re-check every rule below at the start of each season.
 
-Last full check: **12 November 2026**.
+Last full check: **12 November 2026**. New sports and leagues added **28 November 2026** (next section).
 
 ## Rules
 
@@ -39,6 +39,43 @@ Last full check: **12 November 2026**.
 | Ligue 1 (Paris FC) | beIN Sports, not owned (Fubo, Sling, DirecTV) | US rights run through 2028–29 | https://www.livesoccertv.com/competitions/france/ligue-1/watch/usa/ · https://wheresports.com/league/french-ligue-1/ |
 
 Rules carried over from the November 2026 research and not re-checked this pass: Premier League (Peacock/USA), Champions League, Europa, League Cup, Serie A, WSL, Women's Champions League (Paramount+), La Liga and FA Cup (ESPN+), Bundesliga (USA Network or free on Fandango), Nations League (mostly Fubo), Nations Championship rugby (free on RugbyPass TV) and Six Nations (Peacock, expected).
+
+## Added 28 November 2026: more football, club rugby, college football, F1, golf, tennis, UFC, chess
+
+Checked 28 November 2026. ESPN's own listings were read from the feeds the same day; they are what the board uses first, so most of these rules only apply when a game has no listing.
+
+| Rule | Answer | Status | Source |
+|---|---|---|---|
+| Europa League, Conference League (`europa`, `conference league`) | Paramount+ (some also on CBSSN or the free Golazo Network) | Confirmed: every match on Paramount+; CBS holds the rights through 2029-30. ESPN lists "Paramount+" on every Europa League game. | https://www.fourfourtwo.com/us/competition/watch-europa-league-2026-27 · https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States |
+| FA Cup (`fa cup`, existing rule) | ESPN+ | Confirmed by ESPN's listings ("ESPN+" on the second-round games it shows, none on the rest). The board keeps only listed FA Cup games as candidates. ESPN's press release (79 matches a season, first round to final, through 2027-28) was behind a bot check when I tried it; the research agent read it. | https://espnpressroom.com/press-release/espn-the-english-fa-agree-to-four-year-extension-of-the-emirates-fa-cup-media-rights-in-the-u-s/ |
+| Carabao Cup, Championship (`carabao`, `efl championship`) | Paramount+ | Confirmed: CBS shows at least 30 Carabao Cup and 155 Championship games a season, so not all. Championship candidates are only the games ESPN lists on Paramount+ (`onlyListed`). | https://www.sportsvideo.org/2024/07/18/cbs-sports-announces-multi-year-multi-platform-rights-agreement-with-english-football-league/ |
+| MLS Cup Playoffs and MLS Cup 2026 (`mls`, existing rule) | Apple TV (included; Season Pass is gone); some games also on FS1 or FOX | Confirmed. MLS Cup is Fri 18 Dec 2026 on FOX and Apple TV. Candidates are playoff games only (`skipStages: ["regular-season"]`). | https://www.mlssoccer.com/playoffs/2026/news/audi-2026-mls-cup-playoffs-key-dates-schedule-information |
+| Premiership Rugby (`premiership rugby`) | FloRugby, **not owned** | Confirmed: every Prem match, three-year deal from 2025-26 | https://www.sportsvideo.org/2025/09/11/prem-rugby-signs-three-year-us-tv-deal-with-flosports/ |
+| Champions Cup (`champions cup`) | FloRugby, **not owned** | Confirmed (also the Challenge Cup, which is not a candidate league) | https://www.planetrugby.com/news/investec-champions-cup-and-epcr-challenge-cup-pools-confirmed-ahead-of-2026-27-season |
+| United Rugby Championship (`united rugby championship`) | FloRugby, **not owned** | Confirmed | https://www.rugbyworld.com/how-to-watch/urc-rugby-2026-27-185707 |
+| Top 14 (`top 14`) | FloRugby, **not owned** | FloRugby confirmed. RugbyPass TV also listed Top 14 for the US in 2025-26; **unconfirmed** for 2026-27, so it is only in the note. | https://www.rugbyworld.com/how-to-watch/urc-rugby-2026-27-185707 · https://www.sportcal.com/media/top-14-secures-international-coverage-dtc-service-launches-with-two-circles/ |
+| Six Nations 2027 (`six nations`, existing rule) | Peacock | **Unconfirmed** for 2027: Peacock had every 2026 match; no 2027 US deal announced. The note now says so. England open at Ireland, Fri 5 Feb 2027, 20:10 GMT. ESPN lists no 2027 games yet, so England (rugby) has `offseason: "Six Nations from 5 Feb (at Ireland)"` in `config.json` (remove it once ESPN lists the fixtures, or after February). | https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027/ · https://www.nbcsports.com/pressbox/press-releases/nbc-sports-presents-coverage-of-2026-guinness-mens-six-nations-rugby-championship-beginning-this-thursday-february-5-exclusively-on-peacock |
+| Formula 1 (`formula 1`) | Apple TV, F1 TV Premium included | Confirmed: exclusive US home from 2026. ESPN lists "Apple TV" on every session. | https://www.apple.com/newsroom/2025/10/apple-is-the-exclusive-new-broadcast-partner-for-formula-1-in-the-us/ |
+| PGA Tour (`pga tour`) | ESPN+ (PGA Tour Live, every round), Golf Channel (Hulu Live), weekends NBC/Peacock or CBS/Paramount+ | Confirmed. ESPN lists NBC, Golf Channel and Peacock for the Hero World Challenge (3-6 Dec). | https://golf.com/news/2026-memorial-tournament-tv-schedule-watch-tee-times/ |
+| LPGA Tour (`lpga`) | Mostly Golf Channel (Hulu Live); some rounds on CNBC or NBC/Peacock | Confirmed for 2026 | https://www.nbcsports.com/golf/news/lpga-announces-enhanced-viewing-including-every-round-live-in-2026 |
+| DP World Tour (`dp world tour`) | Golf Channel (Hulu Live) | Confirmed: every event, through 2030. ESPN lists "Golf Chnl" on the December events. | https://www.sportsvideo.org/2026/01/16/golf-channel-secures-multi-year-rights-extension-with-dp-world-tour-through-2030/ |
+| Australian Open tennis (`australian open`) | ESPN, ESPN2 (Hulu Live) and ESPN+ | Confirmed, through 2031 | https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States |
+| Roland Garros (`roland garros`) | TNT and truTV (Hulu Live), HBO Max | Confirmed: ten-year deal from 2025. WBD's own page blocked automated reading. | as above |
+| Wimbledon, US Open tennis (`wimbledon`, `us open`) | ESPN (Hulu Live) | Confirmed (Wimbledon through 2035, US Open through 2037). ESPN's 2026 US Open listings say ESPN or ABC for the late rounds and "ESPN Unlmtd" for some early-round days. | as above |
+| ATP and WTA tour, ATP/WTA Finals (`sport:tennis`) | Tennis Channel, `owned: null` | Confirmed on Tennis Channel. It is **not** in base Hulu + Live TV, only in the $9.99 Sports Add-on, which the user may or may not have, hence unconfirmed. | https://www.cabletv.com/hulu/channels · https://www.wtatennis.com/news/4295643 |
+| UFC (`ufc`) | Paramount+ | Confirmed: every card from the early prelims, no pay-per-view, from 2026. ESPN lists "Paramount+" on every bout. | https://www.paramountplus.com/sneak-peak/is-ufc-still-pay-per-view-2026/ |
+| Chess broadcasts (channel `Lichess`) | Lichess, free | Confirmed: the source reads Lichess's own broadcast, so every round it lists is live there. A free FIDE YouTube stream of the world championship is **unconfirmed**, so YouTube is not added. | https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn |
+
+Channels added to `channelToService`:
+
+| Channel (as ESPN lists it) | Service | Status | Source |
+|---|---|---|---|
+| Golf Chnl, Golf Channel, SEC Network / SECN, ACC Network / ACCN, ESPNU, ESPNEWS, BTN / Big Ten Network | Hulu Live | Confirmed in the base plan | https://www.cabletv.com/hulu/channels |
+| Tennis Channel | Tennis Channel (`owned: null`) | Sports Add-on only | as above |
+| ESPN Unlmtd | ESPN Unlimited (`owned: null`) | **Unconfirmed**: Hulu + Live TV includes ESPN Select plus "additional ESPN Unlimited content in the ESPN app"; full ESPN Unlimited is a $31.99 add-on | https://www.hulu.com/hulu-plus-live-tv |
+| Lichess | Lichess (free) | The source itself | — |
+
+Not mapped, on purpose: **The CW** (on Hulu Live, but local carriage varies and New York was not checked), so a CW-only game falls back to its league rule or "unknown". Scottish Premiership is on Paramount+ this season (all listings 28 Nov to 27 Dec), but it is not a candidate league and has no rule yet.
 
 ## Does the user have Willow?
 

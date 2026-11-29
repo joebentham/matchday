@@ -4,7 +4,8 @@ const W = 1080, PAD = 64;
 const C = { bg: '#0f1720', panel: '#17222e', text: '#eef2f6', dim: '#8a9aab', accent: '#5fd1a4', rule: '#26323f' };
 const SPORT = { soccer: ['Football', '#4caf7a'], football: ['NFL', '#d9822b'], cricket: ['Cricket', '#c9a227'],
   rugby: ['Rugby', '#9b6bd3'], basketball: ['NBA', '#e0673b'], hockey: ['NHL', '#4a90d9'], darts: ['Darts', '#d64550'],
-  curling: ['Curling', '#5fb7c9'], baseball: ['MLB', '#3f7fd1'], tennis: ['Tennis', '#a5c93c'], golf: ['Golf', '#3fa86b'] };
+  curling: ['Curling', '#5fb7c9'], baseball: ['MLB', '#3f7fd1'], tennis: ['Tennis', '#a5c93c'], golf: ['Golf', '#3fa86b'],
+  f1: ['F1', '#e10600'], mma: ['UFC', '#c0392b'], chess: ['Chess', '#8a9aab'], snooker: ['Snooker', '#2e9e5b'] };
 const FONT = "-apple-system, 'Helvetica Neue', Helvetica, Arial, 'DejaVu Sans', sans-serif";
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

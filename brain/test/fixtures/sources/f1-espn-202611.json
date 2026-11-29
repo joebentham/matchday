@@ -1,0 +1,398 @@
+{
+ "events": [
+  {
+   "id": "600057450",
+   "date": "2026-11-27T13:30Z",
+   "endDate": "2026-11-29T16:00Z",
+   "name": "Qatar Airways Qatar Grand Prix",
+   "shortName": "Qatar Airways Qatar GP",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "0:00",
+    "period": 31,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/f1/race/_/id/600057450"
+    }
+   ],
+   "circuit": {
+    "id": "4211",
+    "fullName": "Lusail International Circuit",
+    "address": {
+     "city": "Lusail",
+     "country": "Qatar"
+    }
+   },
+   "competitions": [
+    {
+     "id": "401839138",
+     "date": "2026-11-27T13:30Z",
+     "startDate": "2026-11-27T13:30Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP1"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 31,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": [
+      {
+       "id": "5829",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Kimi Antonelli",
+        "shortName": "K. Antonelli"
+       }
+      },
+      {
+       "id": "5503",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "George Russell",
+        "shortName": "G. Russell"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401839139",
+     "date": "2026-11-27T17:00Z",
+     "startDate": "2026-11-27T17:00Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP2"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 31,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": [
+      {
+       "id": "5829",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Kimi Antonelli",
+        "shortName": "K. Antonelli"
+       }
+      },
+      {
+       "id": "5503",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "George Russell",
+        "shortName": "G. Russell"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401839140",
+     "date": "2026-11-28T14:30Z",
+     "startDate": "2026-11-28T14:30Z",
+     "type": {
+      "id": "1",
+      "abbreviation": "FP3"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 14,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": [
+      {
+       "id": "5829",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Kimi Antonelli",
+        "shortName": "K. Antonelli"
+       }
+      },
+      {
+       "id": "5503",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "George Russell",
+        "shortName": "G. Russell"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401839141",
+     "date": "2026-11-28T18:00Z",
+     "startDate": "2026-11-28T18:00Z",
+     "type": {
+      "id": "2",
+      "abbreviation": "Qual"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 12,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": [
+      {
+       "id": "5503",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "George Russell",
+        "shortName": "G. Russell"
+       }
+      },
+      {
+       "id": "5829",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Kimi Antonelli",
+        "shortName": "K. Antonelli"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401839142",
+     "date": "2026-11-29T16:00Z",
+     "startDate": "2026-11-29T16:00Z",
+     "type": {
+      "id": "3",
+      "abbreviation": "Race"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sun, November 29th at 11:00 AM EST",
+       "shortDetail": "11/29 - 11:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Apple TV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Apple TV"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "competitors": [
+      {
+       "id": "5503",
+       "winner": false,
+       "athlete": {
+        "displayName": "George Russell",
+        "shortName": "G. Russell"
+       }
+      },
+      {
+       "id": "5829",
+       "winner": false,
+       "athlete": {
+        "displayName": "Kimi Antonelli",
+        "shortName": "K. Antonelli"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

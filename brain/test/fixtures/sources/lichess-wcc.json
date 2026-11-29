@@ -1,0 +1,50 @@
+{
+ "tour": {
+  "id": "qfkdt8mn",
+  "name": "FIDE World Chess Championship 2026",
+  "slug": "fide-world-chess-championship-2026",
+  "info": {
+   "format": "Match",
+   "tc": "120 min / 40 moves + 30 min / rest + 30 sec / move starting 41",
+   "fideTC": "standard",
+   "location": "Geneva, Switzerland",
+   "timeZone": "Europe/Zurich",
+   "players": "Gukesh Dommaraju vs Javokhir Sindarov",
+   "website": "https://worldchampionship.fide.com/",
+   "regulations": "https://worldchampionship.fide.com/regulations"
+  },
+  "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn",
+  "tier": 5
+ },
+ "rounds": [
+  {
+   "id": "wIwJtPqz",
+   "name": "Game 4",
+   "slug": "game-4",
+   "startsAt": 1795874400000,
+   "finished": true,
+   "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz"
+  },
+  {
+   "id": "ueVpeXxW",
+   "name": "Game 5",
+   "slug": "game-5",
+   "startsAt": 1795960800000,
+   "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW"
+  },
+  {
+   "id": "b0ACq4LF",
+   "name": "Game 6",
+   "slug": "game-6",
+   "startsAt": 1796047200000,
+   "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF"
+  },
+  {
+   "id": "MDkKXuQD",
+   "name": "Game 14",
+   "slug": "game-14",
+   "startsAt": 1796997600000,
+   "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-14/MDkKXuQD"
+  }
+ ]
+}
