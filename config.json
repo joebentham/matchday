@@ -51,7 +51,8 @@
       "leagues": {
         "17567": "Nations Championship",
         "180659": "Six Nations"
-      }
+      },
+      "offseason": "Six Nations from 5 Feb (at Ireland)"
     }
   ],
   "tier2": [
@@ -156,6 +157,101 @@
     {
       "path": "rugby/17567",
       "league": "Nations Championship"
+    },
+    {
+      "path": "soccer/uefa.europa",
+      "league": "Europa League"
+    },
+    {
+      "path": "soccer/uefa.europa.conf",
+      "league": "Conference League",
+      "skipStages": [
+        "league-phase"
+      ]
+    },
+    {
+      "path": "soccer/eng.fa",
+      "league": "FA Cup",
+      "onlyListed": true
+    },
+    {
+      "path": "soccer/eng.league_cup",
+      "league": "Carabao Cup"
+    },
+    {
+      "path": "soccer/eng.2",
+      "league": "EFL Championship",
+      "onlyListed": true
+    },
+    {
+      "path": "soccer/usa.1",
+      "league": "MLS",
+      "skipStages": [
+        "regular-season"
+      ]
+    },
+    {
+      "path": "rugby/267979",
+      "league": "Premiership Rugby"
+    },
+    {
+      "path": "rugby/271937",
+      "league": "Champions Cup"
+    },
+    {
+      "path": "rugby/270557",
+      "league": "United Rugby Championship"
+    },
+    {
+      "path": "rugby/270559",
+      "league": "Top 14"
+    },
+    {
+      "kind": "collegeFootball",
+      "path": "football/college-football",
+      "league": "College Football"
+    },
+    {
+      "kind": "f1",
+      "path": "racing/f1",
+      "league": "Formula 1"
+    },
+    {
+      "kind": "golf",
+      "path": "golf/pga",
+      "league": "PGA Tour"
+    },
+    {
+      "kind": "golf",
+      "path": "golf/lpga",
+      "league": "LPGA Tour"
+    },
+    {
+      "kind": "golf",
+      "path": "golf/eur",
+      "league": "DP World Tour"
+    },
+    {
+      "kind": "tennis",
+      "path": "tennis/atp",
+      "league": "ATP",
+      "include": "BNP Paribas Open|Miami Open|Monte-Carlo Masters|Mutua Madrid Open|Internazionali BNL|Omnium Banque Nationale|National Bank Open|Cincinnati Open|Shanghai Masters|Paris Masters|ATP Finals|HSBC Championships"
+    },
+    {
+      "kind": "tennis",
+      "path": "tennis/wta",
+      "league": "WTA",
+      "include": "Qatar Ladies Open|Qatar TotalEnergies Open|Dubai Duty Free|BNP Paribas Open|Miami Open|Mutua Madrid Open|Internazionali BNL|Omnium Banque Nationale|National Bank Open|Cincinnati Open|China Open|Wuhan Open|WTA Finals|HSBC Championships"
+    },
+    {
+      "kind": "mma",
+      "path": "mma/ufc",
+      "league": "UFC"
+    },
+    {
+      "kind": "lichess",
+      "league": "Chess",
+      "minTier": 5
     }
   ],
   "services": {
@@ -261,6 +357,22 @@
       "name": "YES Network",
       "owned": false,
       "url": "https://www.dazn.com/"
+    },
+    "lichess": {
+      "name": "Lichess",
+      "owned": true,
+      "free": true,
+      "url": "https://lichess.org/broadcast"
+    },
+    "tennischannel": {
+      "name": "Tennis Channel",
+      "owned": null,
+      "url": "https://www.tennischannel.com/"
+    },
+    "espnunlimited": {
+      "name": "ESPN Unlimited",
+      "owned": null,
+      "url": "https://www.espn.com/watch/"
     }
   },
   "channelToService": {
@@ -370,7 +482,20 @@
     "ABTV": null,
     "KTTV": null,
     "KSTC": null,
-    "ABC32": null
+    "ABC32": null,
+    "Lichess": "lichess",
+    "Golf Chnl": "hulu",
+    "Golf Channel": "hulu",
+    "SEC Network": "hulu",
+    "SECN": "hulu",
+    "ACC Network": "hulu",
+    "ACCN": "hulu",
+    "ESPNU": "hulu",
+    "ESPNEWS": "hulu",
+    "BTN": "hulu",
+    "Big Ten Network": "hulu",
+    "Tennis Channel": "tennischannel",
+    "ESPN Unlmtd": "espnunlimited"
   },
   "leagueFallback": [
     {
@@ -428,7 +553,36 @@
       "match": "six nations",
       "services": [
         "peacock"
-      ]
+      ],
+      "note": "Peacock had every 2026 match; the 2027 US deal is not confirmed yet"
+    },
+    {
+      "match": "premiership rugby",
+      "services": [
+        "flo"
+      ],
+      "note": "FloRugby has every Prem match in the US (through 2027-28); not on your services"
+    },
+    {
+      "match": "champions cup",
+      "services": [
+        "flo"
+      ],
+      "note": "FloRugby in the US; not on your services"
+    },
+    {
+      "match": "united rugby championship",
+      "services": [
+        "flo"
+      ],
+      "note": "FloRugby in the US; not on your services"
+    },
+    {
+      "match": "top 14",
+      "services": [
+        "flo"
+      ],
+      "note": "FloRugby in the US (RugbyPass TV also had Top 14 in 2025-26; unconfirmed this season)"
     },
     {
       "match": "premier league",
@@ -452,6 +606,12 @@
     },
     {
       "match": "europa",
+      "services": [
+        "paramount"
+      ]
+    },
+    {
+      "match": "conference league",
       "services": [
         "paramount"
       ]
@@ -483,6 +643,13 @@
     },
     {
       "match": "league championship",
+      "services": [
+        "paramount"
+      ],
+      "note": "Selected Championship games on Paramount+"
+    },
+    {
+      "match": "efl championship",
       "services": [
         "paramount"
       ],
@@ -594,6 +761,78 @@
       "services": [
         "mlb"
       ]
+    },
+    {
+      "match": "formula 1",
+      "services": [
+        "appletv"
+      ],
+      "note": "Apple TV has every session in the US from 2026, F1 TV Premium included"
+    },
+    {
+      "match": "lpga",
+      "services": [
+        "hulu"
+      ],
+      "note": "Mostly Golf Channel (on Hulu Live); some rounds on CNBC or NBC/Peacock"
+    },
+    {
+      "match": "pga tour",
+      "services": [
+        "espn",
+        "hulu"
+      ],
+      "note": "ESPN+ (PGA Tour Live) streams every round; Golf Channel on Hulu Live; weekends on NBC/Peacock or CBS/Paramount+"
+    },
+    {
+      "match": "dp world tour",
+      "services": [
+        "hulu"
+      ],
+      "note": "Golf Channel (on Hulu Live) shows every DP World Tour event"
+    },
+    {
+      "match": "australian open",
+      "services": [
+        "espn",
+        "hulu"
+      ],
+      "note": "ESPN, ESPN2 (Hulu Live) and ESPN+"
+    },
+    {
+      "match": "roland garros",
+      "services": [
+        "hulu"
+      ],
+      "note": "TNT and truTV (on Hulu Live), and HBO Max"
+    },
+    {
+      "match": "wimbledon",
+      "services": [
+        "hulu"
+      ],
+      "note": "ESPN (on Hulu Live)"
+    },
+    {
+      "match": "us open",
+      "services": [
+        "hulu"
+      ],
+      "note": "ESPN (on Hulu Live)"
+    },
+    {
+      "match": "sport:tennis",
+      "services": [
+        "tennischannel"
+      ],
+      "note": "ATP and WTA tour events and the Finals are on Tennis Channel: Hulu's Sports Add-on or Tennis Channel's own app"
+    },
+    {
+      "match": "ufc",
+      "services": [
+        "paramount"
+      ],
+      "note": "Every UFC card on Paramount+, early prelims to main event, no pay-per-view"
     }
   ],
   "inMarketBlackout": {
