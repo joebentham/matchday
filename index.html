@@ -219,7 +219,7 @@ const pageOf = () => { const h = location.hash.slice(1); return PAGES[h] ? h : '
 let calDay = null; // chosen calendar day; starts on today each visit
 let data = null;
 const liveData = new Map();   // event id -> fresher state/status/score from the browser's own polling
-const feedFails = new Map();  // feed -> consecutive failures; a feed that keeps failing is left to the hourly data
+const feedFails = new Map();  // feed -> { n, until }: after three failures in a row a feed rests for five minutes
 let lastPoll = 0;
 
 const isLive = (e, now) => { const d = new Date(e.start); return e.state === 'in' || (e.state === 'pre' && !e.timeTbc && d <= now && now - d < (LEN[e.sport] || 2.5) * 36e5); };
@@ -418,8 +418,9 @@ document.addEventListener('click', (ev) => {
 // ---- Live scores: poll ESPN scoreboards straight from the browser while anything is on or about to start.
 const espnId = (e) => e.id.slice(e.id.indexOf('-') + 1);
 const scoreOf = (c) => c?.score == null ? null : (typeof c.score === 'object' ? c.score.displayValue : String(c.score));
+const resting = (feed) => { const f = feedFails.get(feed); return !!f && f.n >= 3 && Date.now() < f.until; };
 function wantsPoll(e, now) {
-  if (!e.feed || e.timeTbc || e.state === 'post' || (feedFails.get(e.feed) || 0) >= 3) return false;
+  if (!e.feed || e.timeTbc || e.state === 'post' || resting(e.feed)) return false;
   const d = new Date(e.start);
   return e.state === 'in' || (d - now <= 10 * 6e4 && now - d < (LEN[e.sport] || 2.5) * 36e5);
 }
@@ -466,7 +467,15 @@ function fromBoard(ev) {
   const state = st.state || 'pre';
   return { state, statusText: comp.status?.summary || st.shortDetail || st.detail || '', score: state === 'pre' ? null : { home: scoreOf(home), away: scoreOf(away) } };
 }
-const applyLive = () => { if (data) for (const e of data.events) if (liveData.has(e.id)) Object.assign(e, liveData.get(e.id)); };
+// The browser's own poll is fresher than the hourly data, except when the hourly data has the game further along:
+// the poll last saw it live, then the feed stopped answering (or the page slept) before the final whistle.
+const STATE_ORDER = { pre: 0, in: 1, post: 2 };
+const applyLive = () => {
+  if (data) for (const e of data.events) {
+    const u = liveData.get(e.id);
+    if (u && (STATE_ORDER[u.state] ?? 0) >= (STATE_ORDER[e.state] ?? 0)) Object.assign(e, u);
+  }
+};
 async function poll() {
   if (!data || document.hidden) return;
   const now = new Date();
@@ -482,7 +491,12 @@ async function poll() {
         found = new Map([...found, ...await board(feed, '?dates=' + day)]);
       for (const e of evs) { const ev = found.get(espnId(e)); const u = ev && fromBoard(ev); if (u) { if (e.sport === 'rugby') trackRugby(e.id, ev); liveData.set(e.id, u); got = true; } }
       feedFails.delete(feed);
-    } catch { feedFails.set(feed, (feedFails.get(feed) || 0) + 1); }
+    } catch {
+      // A blip (Wi-Fi, a laptop waking) must not end live scores for the rest of the visit: rest, then try again.
+      const f = feedFails.get(feed) || { n: 0, until: 0 };
+      f.n++; if (f.n >= 3) f.until = Date.now() + 5 * 6e4;
+      feedFails.set(feed, f);
+    }
   }));
   if (got) { lastPoll = Date.now(); applyLive(); render(); }
 }
