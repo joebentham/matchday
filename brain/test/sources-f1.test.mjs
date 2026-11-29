@@ -31,19 +31,24 @@ test('one entry per qualifying, sprint and race session; practice is skipped', (
   }
 });
 
-test('collect: ESPN sessions with jolpica race names', async () => {
-  const { ctx, out } = makeCtx({ now, routes: [...ESPN, ...JOLPICA] });
+test('collect: by default only ESPN is asked, and its names stand', async () => {
+  const { ctx, out, calls } = makeCtx({ now, routes: [...ESPN, ...JOLPICA] });
   await collect(entry, ctx);
+  assert.ok(!calls.some(u => u.includes('jolpi.ca')), 'jolpica is not asked while ESPN works');
   const ids = byId(out);
-  assert.equal(ids['f1-20261129-race'].title, 'Qatar Grand Prix');
-  assert.equal(ids['f1-20261206-qual'].title, 'Abu Dhabi Grand Prix');
+  assert.equal(ids['f1-20261129-race'].title, 'Qatar Airways Qatar Grand Prix');
+  assert.ok(ids['f1-20261206-qual']);
   assert.ok(!ids['f1-20261206-race']); // 6 Dec 13:00 is past the window's end
 });
 
-test('collect: without jolpica the ESPN names stand', async () => {
-  const { ctx, out } = makeCtx({ now, routes: ESPN });
-  await collect(entry, ctx);
-  assert.equal(byId(out)['f1-20261129-race'].title, 'Qatar Airways Qatar Grand Prix');
+test('collect: with jolpicaNames, ESPN sessions get jolpica race names; a jolpica failure keeps ESPN names', async () => {
+  const withNames = makeCtx({ now, routes: [...ESPN, ...JOLPICA] });
+  await collect({ ...entry, jolpicaNames: true }, withNames.ctx);
+  assert.equal(byId(withNames.out)['f1-20261129-race'].title, 'Qatar Grand Prix');
+  assert.equal(byId(withNames.out)['f1-20261206-qual'].title, 'Abu Dhabi Grand Prix');
+  const failed = makeCtx({ now, routes: ESPN });
+  await collect({ ...entry, jolpicaNames: true }, failed.ctx);
+  assert.equal(byId(failed.out)['f1-20261129-race'].title, 'Qatar Airways Qatar Grand Prix');
 });
 
 test('collect: when ESPN fails, jolpica supplies the same sessions under the same ids', async () => {

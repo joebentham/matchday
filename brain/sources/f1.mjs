@@ -1,7 +1,9 @@
 // candidateLeagues kind "f1": Formula 1 qualifying, sprint and race sessions, one board entry each (practice is skipped).
-// Sessions, results and US listings come from ESPN (`racing/f1`). Clean race names ("Qatar Grand Prix", not
-// "Qatar Airways Qatar Grand Prix") come from the free jolpica API (Ergast-compatible), which also stands in for
-// the whole schedule if ESPN's feed fails. Ids are keyed by the race date so both sources give the same id:
+// Sessions, results and US listings come from ESPN (`racing/f1`). The free jolpica API (Ergast-compatible) stands in
+// for the whole schedule if ESPN's feed fails. With `jolpicaNames: true` it is also asked every build for clean race
+// names ("Qatar Grand Prix", not ESPN's "Qatar Airways Qatar Grand Prix"). That is off by default: jolpica's
+// Cloudflare refuses Node's default User-Agent ("node"), and a refused request counts against the whole F1 source.
+// Ids are keyed by the race date so both sources give the same id:
 // f1-20261206-race, f1-20261206-qual, f1-20261206-sprint, f1-20261206-sq.
 import { eventOf, channels, linksOf } from '../lib/normalize.mjs';
 import { hoursFor } from '../lib/sports.mjs';
@@ -67,9 +69,10 @@ export function f1FromJolpica(r, { league, now }, cfg) {
 export async function collect(l, { get, base, months, now, cfg, add }) {
   const league = l.league || 'Formula 1';
   const years = [...new Set(months.map(m => m.slice(0, 4)))];
-  const jol = (await Promise.all(years.map(y => get(`${JOLPICA}/${y}/races.json?limit=100`))))
+  const jolpica = async () => (await Promise.all(years.map(y => get(`${JOLPICA}/${y}/races.json?limit=100`))))
     .flatMap(j => j?.MRData?.RaceTable?.Races || []);
-  const names = new Map(jol.map(r => [ymd(r.date), r.raceName]));
+  const jol = l.jolpicaNames ? await jolpica() : null;
+  const names = new Map((jol || []).map(r => [ymd(r.date), r.raceName]));
   let espnOk = false;
   for (const m of months) {
     const j = await get(`${base}/${l.path || 'racing/f1'}/scoreboard?dates=${m}`);
@@ -77,5 +80,5 @@ export async function collect(l, { get, base, months, now, cfg, add }) {
     espnOk = true;
     for (const ev of j.events || []) for (const e of f1FromEspn(ev, { league, names }, cfg)) add(e);
   }
-  if (!espnOk) for (const r of jol) for (const e of f1FromJolpica(r, { league, now }, cfg)) add(e);
+  if (!espnOk) for (const r of jol || await jolpica()) for (const e of f1FromJolpica(r, { league, now }, cfg)) add(e);
 }
