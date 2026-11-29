@@ -70,7 +70,7 @@ test('collect asks for the leaderboard only for events on or about to start, and
   assert.equal(calls.filter(u => u.includes('/leaderboard')).length, 1);
   const r4 = byId(out)['golf-401921631-r4'];
   assert.equal(r4.timeTbc, true); // no leaderboard, so no tee time for the round to come
-  assert.equal(r4.start, '2026-11-29T05:00:00.000Z');
+  assert.equal(r4.start, '2026-11-29T17:00:00.000Z'); // midday-ish UTC, so the date is the same across US time zones
 });
 
 test('a failed scoreboard adds nothing', async () => {

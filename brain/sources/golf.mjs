@@ -50,6 +50,11 @@ function leaderNow(cs, alone) {
   return { names: names.filter(Boolean), par: top.score };
 }
 
+// A round with no tee time yet is known only by its date. ESPN dates rounds at midnight Eastern (05:00Z), which a
+// viewer west of New York would see as the evening before; 17:00 UTC falls on the same calendar day from Hawaii
+// to Asia, and the clients show the event as "TBC" anyway.
+const dateOnly = (day0, n) => new Date(Date.UTC(day0.getUTCFullYear(), day0.getUTCMonth(), day0.getUTCDate() + n, 17));
+
 // One ESPN golf tournament -> one board event per round. `teeTimes` maps round number -> Date (from the leaderboard).
 export function golfRounds(ev, { league, teeTimes = new Map() }, cfg) {
   const comp = ev.competitions?.[0];
@@ -78,7 +83,7 @@ export function golfRounds(ev, { league, teeTimes = new Map() }, cfg) {
     }
     out.push(eventOf({
       id: `golf-${ev.id}-r${r}`, sport: 'golf', league, title: ev.name, detail: label,
-      start: tee || new Date(day0.getTime() + (r - 1) * 864e5), timeTbc: !tee,
+      start: tee || dateOnly(day0, r - 1), timeTbc: !tee,
       state, statusText, venue: ev.courses?.[0]?.name || null, links: linksOf(ev), chans: channels(comp),
     }, cfg));
   }
