@@ -18,6 +18,7 @@ import { nextByTeam } from './next.mjs';
 import { cleanStories } from './stories.mjs';
 import { buildIcs } from './ics.mjs';
 import { carryOver, carryNext } from './carry.mjs';
+import { nyDate } from './time.mjs';
 import { teamSources, leagueSources } from '../sources/index.mjs';
 
 export const BASE = 'https://site.api.espn.com/apis/site/v2/sports';
@@ -25,7 +26,6 @@ export const BASE = 'https://site.api.espn.com/apis/site/v2/sports';
 // Stable name of the config entry an event came from (event `origin`), e.g. "team/Arsenal", "league/NBA".
 export const sourceKey = (role, entry) => role === 'team' ? `team/${entry.label || entry.name}` : `league/${entry.league || entry.path}`;
 
-export const nyDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(d);
 
 export async function runBuild({ cfg, now, get, problems = [], failures = [], stats = null, data = {}, previous = null }) {
   const win = makeWindow(now, cfg);

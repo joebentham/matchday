@@ -6,7 +6,7 @@
 // spread the spoiler into logs, alerts and today.json.
 import { join } from 'node:path';
 import { PICK_TIERS } from './editorial.mjs';
-import { nyDate } from './pipeline.mjs';
+import { nyDate } from './time.mjs';
 import { readJsonFile } from './files.mjs';
 
 const MANUAL_TIERS = [1, 2, 'marquee', 'wildcard'];

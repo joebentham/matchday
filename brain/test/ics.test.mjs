@@ -60,6 +60,11 @@ test('a time-to-be-confirmed event is all-day with no alarm and no end', () => {
   assert.ok(l.includes('LOCATION:Where to watch unknown'));
 });
 
+test('a time-to-be-confirmed event falls on its New York date, not the UTC one', () => {
+  const late = boardEvent({ id: 'manual-late', tier: 'wildcard', start: '2026-11-30T04:00:00.000Z', timeTbc: true }); // 23:00 on the 29th in New York
+  assert.ok(lines(buildIcs([late], now).text).includes('DTSTART;VALUE=DATE:20261129'));
+});
+
 test('who is in the calendar: Tier 1 and picks, not Tier 2, candidates or finished games', () => {
   assert.equal(inCalendar(boardEvent({ tier: 1 })), true);
   assert.equal(inCalendar(boardEvent({ tier: 2 })), false);

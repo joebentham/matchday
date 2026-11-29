@@ -14,7 +14,7 @@ import { readFile, mkdir, appendFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { readJsonFile, writeFileAtomic } from './files.mjs';
 import { validateDataDir } from './validate.mjs';
-import { nyDate } from './pipeline.mjs';
+import { nyDate } from './time.mjs';
 import { SITE_URL } from './site.mjs';
 
 export const BRIEF_DUE = { hour: 9, minute: 30 }; // New York; the editor runs at 07:00
