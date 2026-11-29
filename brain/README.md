@@ -21,7 +21,7 @@ Builds the board's data from free feeds. `node brain/build.mjs` writes:
 | `lib/next.mjs` | "My teams": each Tier 1 team's next game. |
 | `lib/stories.mjs` | Cleans `stories.json`. |
 | `lib/ics.mjs` | The calendar file. |
-| `lib/sports.mjs` | Per-sport facts: emoji, label, how long an event runs. |
+| `lib/sports.mjs` | Per-sport facts (how long an event runs). |
 | `sources/*.mjs` | One module per kind of feed. |
 
 ## Sources
