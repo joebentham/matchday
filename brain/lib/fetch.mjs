@@ -46,10 +46,17 @@ export function createFetcher({
     : e?.cause?.code ? `${e.message} (${e.cause.code})` : (e?.message || String(e));
 
   // One try. Resolves to { data } or { error, status, transient, retryAfter }.
+  // The timeout covers reading the body too. An explicit timer rather than AbortSignal.timeout(), whose
+  // timer does not keep Node 22 alive on its own; it is always cleared, so no timers are left behind.
   async function once(url) {
+    const ac = new AbortController();
+    const timer = setTimeout(() => ac.abort(Object.assign(new Error('timeout'), { name: 'TimeoutError' })), timeoutMs);
+    try { return await attempt(url, ac.signal); } finally { clearTimeout(timer); }
+  }
+  async function attempt(url, signal) {
     let r;
     try {
-      r = await fetchImpl(url, { signal: AbortSignal.timeout(timeoutMs) });
+      r = await fetchImpl(url, { signal });
     } catch (e) {
       return { error: describe(e), transient: true };
     }
