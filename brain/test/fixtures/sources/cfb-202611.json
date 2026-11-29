@@ -1,0 +1,340 @@
+{
+ "events": [
+  {
+   "id": "401856757",
+   "date": "2026-11-29T00:30Z",
+   "name": "Auburn Tigers at Alabama Crimson Tide",
+   "shortName": "AUB @ ALA",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 566,
+    "displayClock": "9:26",
+    "period": 4,
+    "type": {
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
+     "state": "in",
+     "completed": false,
+     "description": "In Progress",
+     "detail": "9:26 - 4th Quarter",
+     "shortDetail": "9:26 - 4th"
+    }
+   },
+   "links": [],
+   "competitions": [
+    {
+     "id": "401856757",
+     "date": "2026-11-29T00:30Z",
+     "status": {
+      "clock": 566,
+      "displayClock": "9:26",
+      "period": 4,
+      "type": {
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
+       "state": "in",
+       "completed": false,
+       "description": "In Progress",
+       "detail": "9:26 - 4th Quarter",
+       "shortDetail": "9:26 - 4th"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ABC",
+        "Disney+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "ABC",
+        "logo": "https://a.espncdn.com/guid/2acff74d-269f-36ac-96eb-9c66f8ba52ff/logos/default.png",
+        "darkLogo": "https://a.espncdn.com/guid/2acff74d-269f-36ac-96eb-9c66f8ba52ff/logos/default-dark.png"
+       },
+       "lang": "en",
+       "region": "us"
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Disney+",
+        "logo": "https://a.espncdn.com/guid/2f3d8704-2682-3195-9920-bb3e38d3e845/logos/default.png",
+        "darkLogo": "https://a.espncdn.com/guid/2f3d8704-2682-3195-9920-bb3e38d3e845/logos/default-dark.png"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "venue": {
+      "fullName": "Bryant-Denny Stadium"
+     },
+     "competitors": [
+      {
+       "id": "333",
+       "homeAway": "home",
+       "score": "23",
+       "curatedRank": {
+        "current": 6
+       },
+       "team": {
+        "displayName": "Alabama Crimson Tide",
+        "abbreviation": "ALA"
+       }
+      },
+      {
+       "id": "2",
+       "homeAway": "away",
+       "score": "30",
+       "curatedRank": {
+        "current": 99
+       },
+       "team": {
+        "displayName": "Auburn Tigers",
+        "abbreviation": "AUB"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401856763",
+   "date": "2026-11-28T21:15Z",
+   "name": "Oklahoma Sooners at Missouri Tigers",
+   "shortName": "OU @ MIZ",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "0:00",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/college-football/game/_/gameId/401856763/oklahoma-missouri"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401856763",
+     "date": "2026-11-28T21:15Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "0:00",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "SEC Network"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "SEC Network",
+        "logo": "https://a.espncdn.com/guid/4658b4d2-a8e1-3630-9475-13af31514cfe/logos/default.png",
+        "darkLogo": ""
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "venue": {
+      "fullName": "Memorial Stadium"
+     },
+     "competitors": [
+      {
+       "id": "142",
+       "homeAway": "home",
+       "score": "31",
+       "curatedRank": {
+        "current": 23
+       },
+       "team": {
+        "displayName": "Missouri Tigers",
+        "abbreviation": "MIZ"
+       }
+      },
+      {
+       "id": "201",
+       "homeAway": "away",
+       "score": "34",
+       "curatedRank": {
+        "current": 17
+       },
+       "team": {
+        "displayName": "Oklahoma Sooners",
+        "abbreviation": "OU"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401858315",
+   "date": "2026-11-29T00:30Z",
+   "name": "Pittsburgh Panthers at California Golden Bears",
+   "shortName": "PITT @ CAL",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 65,
+    "displayClock": "1:05",
+    "period": 4,
+    "type": {
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
+     "state": "in",
+     "completed": false,
+     "description": "In Progress",
+     "detail": "1:05 - 4th Quarter",
+     "shortDetail": "1:05 - 4th"
+    }
+   },
+   "links": [],
+   "competitions": [
+    {
+     "id": "401858315",
+     "date": "2026-11-29T00:30Z",
+     "status": {
+      "clock": 65,
+      "displayClock": "1:05",
+      "period": 4,
+      "type": {
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
+       "state": "in",
+       "completed": false,
+       "description": "In Progress",
+       "detail": "1:05 - 4th Quarter",
+       "shortDetail": "1:05 - 4th"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ACC Network"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "ACC Network",
+        "logo": "https://a.espncdn.com/guid/8936b3f6-e2cb-3924-807b-00f236018174/logos/default.png",
+        "darkLogo": "https://a.espncdn.com/guid/8936b3f6-e2cb-3924-807b-00f236018174/logos/default-dark.png"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "notes": [],
+     "venue": {
+      "fullName": "California Memorial Stadium"
+     },
+     "competitors": [
+      {
+       "id": "25",
+       "homeAway": "home",
+       "score": "34",
+       "curatedRank": {
+        "current": 99
+       },
+       "team": {
+        "displayName": "California Golden Bears",
+        "abbreviation": "CAL"
+       }
+      },
+      {
+       "id": "221",
+       "homeAway": "away",
+       "score": "17",
+       "curatedRank": {
+        "current": 99
+       },
+       "team": {
+        "displayName": "Pittsburgh Panthers",
+        "abbreviation": "PITT"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

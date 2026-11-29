@@ -1,0 +1,111 @@
+{
+ "events": [
+  {
+   "id": "401850982",
+   "date": "2026-12-03T05:00Z",
+   "endDate": "2026-12-06T05:00Z",
+   "name": "Hero World Challenge",
+   "shortName": "Hero World Challenge",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/golf/leaderboard?tournamentId=401850982"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401850982",
+     "date": "2026-12-03T05:00Z",
+     "status": {
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Thu, December 2nd at 12:00 AM EST",
+       "shortDetail": "12/3 - 12:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "NBC",
+        "Golf Chnl",
+        "Peacock"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "NBC"
+       },
+       "lang": "en",
+       "region": "us"
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Golf Chnl"
+       },
+       "lang": "en",
+       "region": "us"
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Peacock"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "competitors": []
+    }
+   ]
+  }
+ ]
+}

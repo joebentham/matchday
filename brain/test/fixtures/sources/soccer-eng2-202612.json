@@ -1,0 +1,177 @@
+{
+ "events": [
+  {
+   "id": "401880113",
+   "date": "2026-12-05T15:00Z",
+   "name": "Southampton at Wolverhampton Wanderers",
+   "shortName": "SOU @ WOL",
+   "season": {
+    "year": 2026,
+    "type": 14327,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "0'",
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Sat, December 5th at 10:00 AM EST",
+     "shortDetail": "Scheduled"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880113/southampton-wolverhampton-wanderers"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401880113",
+     "date": "2026-12-05T15:00Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "0'",
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 10:00 AM EST",
+       "shortDetail": "Scheduled"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "STREAMING"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "competitors": [
+      {
+       "id": "380",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Wolverhampton Wanderers",
+        "abbreviation": "WOL"
+       }
+      },
+      {
+       "id": "376",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Southampton",
+        "abbreviation": "SOU"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401880114",
+   "date": "2026-12-05T12:30Z",
+   "name": "Millwall at Watford",
+   "shortName": "MIL @ WAT",
+   "season": {
+    "year": 2026,
+    "type": 14327,
+    "slug": "regular-season"
+   },
+   "status": {
+    "clock": 0,
+    "displayClock": "0'",
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Sat, December 5th at 7:30 AM EST",
+     "shortDetail": "Scheduled"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880114/millwall-watford"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401880114",
+     "date": "2026-12-05T12:30Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "0'",
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 7:30 AM EST",
+       "shortDetail": "Scheduled"
+      }
+     },
+     "broadcasts": [],
+     "geoBroadcasts": [],
+     "competitors": [
+      {
+       "id": "395",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Watford",
+        "abbreviation": "WAT"
+       }
+      },
+      {
+       "id": "391",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Millwall",
+        "abbreviation": "MIL"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

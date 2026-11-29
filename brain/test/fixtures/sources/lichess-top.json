@@ -1,0 +1,44 @@
+{
+ "active": [
+  {
+   "tour": {
+    "id": "qfkdt8mn",
+    "name": "FIDE World Chess Championship 2026",
+    "slug": "fide-world-chess-championship-2026",
+    "tier": 5
+   },
+   "round": {
+    "id": "ueVpeXxW",
+    "name": "Game 5",
+    "startsAt": 1795960800000
+   }
+  },
+  {
+   "tour": {
+    "id": "wCiCBmw1",
+    "name": "London Chess Classic 2026: Masters",
+    "slug": "london-chess-classic-2026-masters",
+    "tier": 5
+   },
+   "round": {
+    "id": "SLS3hf5p",
+    "name": "Round 5",
+    "startsAt": 1795968000000
+   }
+  },
+  {
+   "tour": {
+    "id": "dWMJHLju",
+    "name": "2026 US Masters",
+    "slug": "2026-us-masters",
+    "tier": 4
+   },
+   "round": {
+    "id": "ipaPII67",
+    "name": "Round 8",
+    "startsAt": 1795965300000
+   }
+  }
+ ],
+ "upcoming": []
+}

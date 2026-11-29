@@ -1,0 +1,277 @@
+{
+ "events": [
+  {
+   "id": "600062700",
+   "date": "2026-12-05T15:00Z",
+   "name": "UFC Fight Night: Adesanya vs Magomedov",
+   "shortName": "UFC Fight Night",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "status": {
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Scheduled",
+     "shortDetail": "Scheduled"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc"
+    }
+   ],
+   "venues": [
+    {
+     "fullName": "ANB Arena"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401936473",
+     "date": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T15:00Z",
+     "type": {
+      "id": "986",
+      "abbreviation": "Lightweight"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 10:00 AM EST",
+       "shortDetail": "12/5 - 10:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4689965",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Mateusz Rębecki",
+        "shortName": "M. Rębecki"
+       }
+      },
+      {
+       "id": "5110006",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Elves Brener",
+        "shortName": "E. Brener"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401933596",
+     "date": "2026-12-05T18:00Z",
+     "startDate": "2026-12-05T18:00Z",
+     "type": {
+      "id": "969",
+      "abbreviation": "Welterweight"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 1:00 PM EST",
+       "shortDetail": "12/5 - 1:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4275020",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Yaroslav Amosov",
+        "shortName": "Y. Amosov"
+       }
+      },
+      {
+       "id": "4738092",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Ian Machado Garry",
+        "shortName": "I. Machado Garry"
+       }
+      }
+     ]
+    },
+    {
+     "id": "401933595",
+     "date": "2026-12-05T18:00Z",
+     "startDate": "2026-12-05T18:00Z",
+     "type": {
+      "id": "972",
+      "abbreviation": "Middleweight"
+     },
+     "timeValid": true,
+     "status": {
+      "clock": 0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 1:00 PM EST",
+       "shortDetail": "12/5 - 1:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4285679",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Israel Adesanya",
+        "shortName": "I. Adesanya"
+       }
+      },
+      {
+       "id": "4421784",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Shara Magomedov",
+        "shortName": "S. Magomedov"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

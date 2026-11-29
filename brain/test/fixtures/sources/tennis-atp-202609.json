@@ -1,0 +1,1429 @@
+{
+ "events": [
+  {
+   "id": "189-2026",
+   "date": "2026-08-24T04:00Z",
+   "endDate": "2026-09-14T03:59Z",
+   "name": "US Open",
+   "shortName": "US Open",
+   "season": {
+    "year": 2026,
+    "type": 2
+   },
+   "status": {
+    "period": 2,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/tennis/scoreboard/tournament/_/eventId/189-2026/competitionType/1"
+    }
+   ],
+   "venue": {
+    "displayName": "New York, USA"
+   },
+   "major": true,
+   "groupings": [
+    {
+     "grouping": {
+      "id": "1",
+      "slug": "mens-singles",
+      "displayName": "Men's Singles"
+     },
+     "competitions": [
+      {
+       "id": "184683",
+       "date": "2026-08-27T15:45Z",
+       "startDate": "2026-08-27T15:45Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN+"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN+",
+          "logo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "14",
+        "displayName": "Qualifying Final"
+       },
+       "notes": [
+        {
+         "text": "Chak Lam Coleman Wong (HKG) bt Dusan Lajovic (SER) 6-4 6-3",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Court 7"
+       },
+       "competitors": [
+        {
+         "id": "1769",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Dusan Lajovic",
+          "shortName": "D. Lajovic"
+         }
+        },
+        {
+         "id": "11398",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Chak Lam Coleman Wong",
+          "shortName": "C. Wong"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182656",
+       "date": "2026-08-30T15:05Z",
+       "startDate": "2026-08-30T15:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 4,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN Unlmtd"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN Unlmtd",
+          "logo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "(18) Jiri Lehecka (CZE) bt Pablo Carreno Busta (ESP) 6-1 7-6 (7-5) 4-6 6-2",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Grandstand"
+       },
+       "competitors": [
+        {
+         "id": "1590",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Pablo Carreno Busta",
+          "shortName": "P. Carreno Busta"
+         }
+        },
+        {
+         "id": "3754",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Jiri Lehecka",
+          "shortName": "J. Lehecka"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182663",
+       "date": "2026-08-30T15:05Z",
+       "startDate": "2026-08-30T15:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN Unlmtd"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN Unlmtd",
+          "logo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "Wu Yibing (CHN) bt Adam Walton (AUS) 7-6 (7-2) 6-2 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Court 11"
+       },
+       "competitors": [
+        {
+         "id": "3093",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Adam Walton",
+          "shortName": "A. Walton"
+         }
+        },
+        {
+         "id": "2875",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Wu Yibing",
+          "shortName": "W. Yibing"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182655",
+       "date": "2026-08-31T15:05Z",
+       "startDate": "2026-08-31T15:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 4,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "Stefanos Tsitsipas (GRE) bt (10) Arthur Fils (FRA) 4-6 7-6 (7-3) 6-1 6-4",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Louis Armstrong Stadium"
+       },
+       "competitors": [
+        {
+         "id": "10052",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Arthur Fils",
+          "shortName": "A. Fils"
+         }
+        },
+        {
+         "id": "2869",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Stefanos Tsitsipas",
+          "shortName": "S. Tsitsipas"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182760",
+       "date": "2026-08-31T15:05Z",
+       "startDate": "2026-08-31T15:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN Unlmtd"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN Unlmtd",
+          "logo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "1",
+        "displayName": "Round 1"
+       },
+       "notes": [
+        {
+         "text": "(22) Valentin Vacherot (MON) bt Aleksandar Kovacevic (USA) 6-2 6-3 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Court 11"
+       },
+       "competitors": [
+        {
+         "id": "3849",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Aleksandar Kovacevic",
+          "shortName": "A. Kovacevic"
+         }
+        },
+        {
+         "id": "9376",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Valentin Vacherot",
+          "shortName": "V. Vacherot"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182777",
+       "date": "2026-09-08T18:25Z",
+       "startDate": "2026-09-08T18:25Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 5,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "(11) Frances Tiafoe (USA) bt Alex Michelsen (USA) 5-7 3-6 7-5 6-3 7-6 (10-6)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "11400",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Alex Michelsen",
+          "shortName": "A. Michelsen"
+         }
+        },
+        {
+         "id": "2708",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Frances Tiafoe",
+          "shortName": "F. Tiafoe"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182780",
+       "date": "2026-09-09T03:00Z",
+       "startDate": "2026-09-09T03:00Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 5,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "(8) Ben Shelton (USA) bt (2) Carlos Alcaraz (ESP) 6-7 (5-7) 6-1 6-3 1-6 7-6 (10-7)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "3782",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Carlos Alcaraz",
+          "shortName": "C. Alcaraz"
+         }
+        },
+        {
+         "id": "9250",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182770",
+       "date": "2026-09-09T21:05Z",
+       "startDate": "2026-09-09T21:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "38",
+         "name": "STATUS_RETIRED",
+         "state": "post",
+         "completed": true,
+         "description": "Retired",
+         "detail": "Retired",
+         "shortDetail": "Retired"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "Karen Khachanov (RUS) bt (28) Alexander Blockx (BEL) 6-2 7-5 3-2 ret",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "11757",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Alexander Blockx",
+          "shortName": "A. Blockx"
+         }
+        },
+        {
+         "id": "2367",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Karen Khachanov",
+          "shortName": "K. Khachanov"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182772",
+       "date": "2026-09-10T00:00Z",
+       "startDate": "2026-09-10T00:00Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "5",
+        "displayName": "Quarterfinal"
+       },
+       "notes": [
+        {
+         "text": "(1) Alexander Zverev (GER) bt Botic Van De Zandschulp (NED) 6-2 7-5 6-1",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "3310",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Botic Van De Zandschulp",
+          "shortName": "B. Van De Zandschulp"
+         }
+        },
+        {
+         "id": "2375",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Alexander Zverev",
+          "shortName": "A. Zverev"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182768",
+       "date": "2026-09-11T19:15Z",
+       "startDate": "2026-09-11T19:15Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "6",
+        "displayName": "Semifinal"
+       },
+       "notes": [
+        {
+         "text": "(1) Alexander Zverev (GER) bt Karen Khachanov (RUS) 6-3 7-6 (9-7) 7-6 (8-6)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "2367",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Karen Khachanov",
+          "shortName": "K. Khachanov"
+         }
+        },
+        {
+         "id": "2375",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Alexander Zverev",
+          "shortName": "A. Zverev"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182766",
+       "date": "2026-09-11T23:40Z",
+       "startDate": "2026-09-11T23:40Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 4,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "6",
+        "displayName": "Semifinal"
+       },
+       "notes": [
+        {
+         "text": "(8) Ben Shelton (USA) bt (11) Frances Tiafoe (USA) 4-6 6-3 6-3 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "9250",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        },
+        {
+         "id": "2708",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Frances Tiafoe",
+          "shortName": "F. Tiafoe"
+         }
+        }
+       ]
+      },
+      {
+       "id": "182677",
+       "date": "2026-09-13T18:15Z",
+       "startDate": "2026-09-13T18:15Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 4,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ABC"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ABC",
+          "logo": "https://a.espncdn.com/guid/2acff74d-269f-36ac-96eb-9c66f8ba52ff/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/2acff74d-269f-36ac-96eb-9c66f8ba52ff/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "(1) Alexander Zverev (GER) bt (8) Ben Shelton (USA) 6-3 7-6 (7-2) 5-7 6-2",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "9250",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Ben Shelton",
+          "shortName": "B. Shelton"
+         }
+        },
+        {
+         "id": "2375",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Alexander Zverev",
+          "shortName": "A. Zverev"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grouping": {
+      "id": "2",
+      "slug": "womens-singles",
+      "displayName": "Women's Singles"
+     },
+     "competitions": [
+      {
+       "id": "182589",
+       "date": "2026-09-12T20:15Z",
+       "startDate": "2026-09-12T20:15Z",
+       "type": {
+        "id": "2",
+        "text": "Women's Singles",
+        "slug": "womens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 3,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN",
+          "logo": "https://a.espncdn.com/guid/335fd2d2-97b9-336b-81ee-573eb6bdcffc/logos/default.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "(2) Elena Rybakina (KAZ) bt (1) Aryna Sabalenka (BLR) 6-4 5-7 6-2",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "3126",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Elena Rybakina",
+          "shortName": "E. Rybakina"
+         }
+        },
+        {
+         "id": "3038",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Aryna Sabalenka",
+          "shortName": "A. Sabalenka"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grouping": {
+      "id": "3",
+      "slug": "mens-doubles",
+      "displayName": "Men's Doubles"
+     },
+     "competitions": [
+      {
+       "id": "182906",
+       "date": "2026-09-12T16:10Z",
+       "startDate": "2026-09-12T16:10Z",
+       "type": {
+        "id": "3",
+        "text": "Men's Doubles",
+        "slug": "mens-doubles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [
+        {
+         "market": "national",
+         "names": [
+          "ESPN Unlmtd"
+         ]
+        }
+       ],
+       "geoBroadcasts": [
+        {
+         "type": {
+          "id": "1",
+          "shortName": "TV"
+         },
+         "market": {
+          "id": "1",
+          "type": "National"
+         },
+         "media": {
+          "shortName": "ESPN Unlmtd",
+          "logo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default.png",
+          "darkLogo": "https://a.espncdn.com/guid/54bf758e-5371-31f9-bb3d-8059d58f785c/logos/default-dark.png"
+         },
+         "lang": "en",
+         "region": "us"
+        }
+       ],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "(5) Christian Harrison (USA) & Neal Skupski (GBR) bt (6) Kevin Krawietz (GER) & Tim Puetz (GER) 6-4 7-6 (8-6)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "New York, USA",
+        "court": "Arthur Ashe Stadium"
+       },
+       "competitors": [
+        {
+         "id": "1627-2695",
+         "order": 2,
+         "winner": false,
+         "homeAway": "away"
+        },
+        {
+         "id": "2293-2699",
+         "order": 1,
+         "winner": true,
+         "homeAway": "home"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "441-2026",
+   "date": "2026-09-22T04:00Z",
+   "endDate": "2026-09-30T03:59Z",
+   "name": "Chengdu Open",
+   "shortName": "Chengdu Open",
+   "season": {
+    "year": 2026,
+    "type": 2
+   },
+   "status": {
+    "period": 3,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/tennis/scoreboard/tournament/_/eventId/441-2026/competitionType/1"
+    }
+   ],
+   "venue": {
+    "displayName": "Chengdu, China PR"
+   },
+   "major": false,
+   "groupings": [
+    {
+     "grouping": {
+      "id": "1",
+      "slug": "mens-singles",
+      "displayName": "Men's Singles"
+     },
+     "competitions": [
+      {
+       "id": "183422",
+       "date": "2026-09-29T11:05Z",
+       "startDate": "2026-09-29T11:05Z",
+       "type": {
+        "id": "1",
+        "text": "Men's Singles",
+        "slug": "mens-singles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "(2) Alejandro Davidovich Fokina (ESP) bt (5) Hubert Hurkacz (POL) 6-4 7-6 (9-7)",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Chengdu, China PR",
+        "court": "Center Court"
+       },
+       "competitors": [
+        {
+         "id": "3212",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away",
+         "athlete": {
+          "displayName": "Alejandro Davidovich Fokina",
+          "shortName": "A. Davidovich Fokina"
+         }
+        },
+        {
+         "id": "2726",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home",
+         "athlete": {
+          "displayName": "Hubert Hurkacz",
+          "shortName": "H. Hurkacz"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grouping": {
+      "id": "3",
+      "slug": "mens-doubles",
+      "displayName": "Men's Doubles"
+     },
+     "competitions": [
+      {
+       "id": "183437",
+       "date": "2026-09-29T08:05Z",
+       "startDate": "2026-09-29T08:05Z",
+       "type": {
+        "id": "3",
+        "text": "Men's Doubles",
+        "slug": "mens-doubles"
+       },
+       "timeValid": true,
+       "status": {
+        "period": 2,
+        "type": {
+         "id": "3",
+         "name": "STATUS_FINAL",
+         "state": "post",
+         "completed": true,
+         "description": "Final",
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       },
+       "broadcasts": [],
+       "geoBroadcasts": [],
+       "round": {
+        "id": "7",
+        "displayName": "Final"
+       },
+       "notes": [
+        {
+         "text": "Luke Johnson (GBR) & Jan Zielinski (POL) bt (4) Robert Galloway (USA) & Andre Goransson (SWE) 7-6 (9-7) 7-5",
+         "type": "event"
+        }
+       ],
+       "venue": {
+        "fullName": "Chengdu, China PR",
+        "court": "Center Court"
+       },
+       "competitors": [
+        {
+         "id": "11262-8811",
+         "order": 2,
+         "winner": true,
+         "homeAway": "away"
+        },
+        {
+         "id": "3627-3719",
+         "order": 1,
+         "winner": false,
+         "homeAway": "home"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

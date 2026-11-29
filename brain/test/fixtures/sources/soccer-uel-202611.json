@@ -1,0 +1,197 @@
+{
+ "events": [
+  {
+   "id": "401915504",
+   "date": "2026-11-28T20:00Z",
+   "name": "Real Sociedad at Arsenal",
+   "shortName": "RSO @ CRY",
+   "season": {
+    "year": 2026,
+    "type": 14540,
+    "slug": "league-phase"
+   },
+   "status": {
+    "clock": 5400,
+    "displayClock": "90'+8'",
+    "period": 2,
+    "type": {
+     "id": "28",
+     "name": "STATUS_FULL_TIME",
+     "state": "post",
+     "completed": true,
+     "description": "Full Time",
+     "detail": "FT",
+     "shortDetail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401915504/real-sociedad-crystal-palace"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401915504",
+     "date": "2026-11-28T20:00Z",
+     "status": {
+      "type": {
+       "state": "post",
+       "detail": "FT",
+       "shortDetail": "FT"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "STREAMING"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "competitors": [
+      {
+       "id": "384",
+       "homeAway": "home",
+       "score": "2",
+       "team": {
+        "displayName": "Arsenal",
+        "abbreviation": "ARS"
+       }
+      },
+      {
+       "id": "89",
+       "homeAway": "away",
+       "score": "1",
+       "team": {
+        "displayName": "Real Sociedad",
+        "abbreviation": "RSO"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401915512",
+   "date": "2026-11-28T17:45Z",
+   "name": "Celtic at Torreense",
+   "shortName": "CEL @ TOR",
+   "season": {
+    "year": 2026,
+    "type": 14540,
+    "slug": "league-phase"
+   },
+   "status": {
+    "clock": 5400,
+    "displayClock": "90'+4'",
+    "period": 2,
+    "type": {
+     "id": "28",
+     "name": "STATUS_FULL_TIME",
+     "state": "post",
+     "completed": true,
+     "description": "Full Time",
+     "detail": "FT",
+     "shortDetail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401915512/celtic-torreense"
+    }
+   ],
+   "competitions": [
+    {
+     "id": "401915512",
+     "date": "2026-11-28T17:45Z",
+     "status": {
+      "clock": 5400,
+      "displayClock": "90'+4'",
+      "period": 2,
+      "type": {
+       "id": "28",
+       "name": "STATUS_FULL_TIME",
+       "state": "post",
+       "completed": true,
+       "description": "Full Time",
+       "detail": "FT",
+       "shortDetail": "FT"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "STREAMING"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "competitors": [
+      {
+       "id": "21615",
+       "homeAway": "home",
+       "score": "1",
+       "team": {
+        "displayName": "Torreense",
+        "abbreviation": "TOR"
+       }
+      },
+      {
+       "id": "256",
+       "homeAway": "away",
+       "score": "2",
+       "team": {
+        "displayName": "Celtic",
+        "abbreviation": "CEL"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
