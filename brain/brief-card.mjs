@@ -19,6 +19,15 @@ function wrap(text, size, width) {
   return lines;
 }
 
+// Splits a brief line into its time and the rest: "11:40 AM: …", "11 AM: …", "Tue 10:30 PM: …", "TBC: …", "All day: …".
+// `day` is the weekday when the line has one. Lines without a time come back as { time: '', rest: line }.
+const TIME = /^(?:((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?)\s+)?(\d{1,2}(?::\d{2})?\s*[AP]\.?M\.?|noon|midnight|TBC|TBD|all day)\s*:\s*(.*)$/i;
+export function splitTime(line) {
+  const m = String(line).match(TIME);
+  if (!m) return { time: '', day: '', clock: '', rest: String(line) };
+  return { time: m[1] ? `${m[1]} ${m[2]}` : m[2], day: m[1] || '', clock: m[2], rest: m[3] };
+}
+
 export function cardSvg(b, sportOf = () => null) {
   const out = []; let y = PAD;
   const day = new Date(`${b.date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
@@ -41,15 +50,16 @@ export function cardSvg(b, sportOf = () => null) {
   if (b.today?.length) {
     heading('TODAY');
     for (const line of b.today) {
-      const m = line.match(/^(\d{1,2}:\d{2}\s*[AP]M):\s*(.*)$/i);
-      const time = m ? m[1] : '', rest = m ? m[2] : line;
+      const { day, clock: time, rest } = splitTime(line);
       const top = y + 14, textX = PAD + 210;
       const lines = wrap(rest, 34, W - textX - PAD);
       const sport = SPORT[sportOf(line)] ? sportOf(line) : null;
       const last = top + 62 + (lines.length - 1) * 44;
-      const h = (sport ? last + 58 + 24 : last + 32) - top;
+      // A weekday ("Tue") goes under the time: both on one line would run into the text column.
+      const h = Math.max((sport ? last + 58 + 24 : last + 32) - top, day ? 62 + 34 + 30 : 0);
       out.push(`<rect x="${PAD}" y="${top}" width="${W - PAD * 2}" height="${h}" rx="22" fill="${C.panel}"/>`);
       out.push(`<text x="${PAD + 28}" y="${top + 62}" font-size="34" font-weight="700" fill="${C.accent}">${esc(time)}</text>`);
+      if (day) out.push(`<text x="${PAD + 28}" y="${top + 62 + 34}" font-size="24" font-weight="600" fill="${C.dim}" letter-spacing="1">${esc(day.toUpperCase())}</text>`);
       lines.forEach((l, i) => out.push(`<text x="${textX}" y="${top + 62 + i * 44}" font-size="34" fill="${C.text}">${esc(l)}</text>`));
       if (sport) pill(sport, textX, last + 58);
       y = top + h;
