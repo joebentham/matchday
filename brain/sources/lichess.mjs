@@ -35,12 +35,16 @@ export function chessRounds(t, { now }, cfg) {
   }).filter(Boolean);
 }
 
+// Side events Lichess rates in the same tier as the elite event they run alongside (the London Chess Classic's
+// junior under-18 section, say). Not what the board is for.
+export const SIDE_EVENT = /\b(junior|juniors|youth|under[- ]?\d{1,2}|u-?\d{1,2}|girls|boys|cadet|schools?|amateur|seniors?|open section)\b/i;
+
 export async function collect(l, { get, now, cfg, add }) {
   const minTier = l.minTier ?? 5;
   const top = await get(`${LICHESS}/top`);
   const tours = new Map();
   for (const b of [...(top?.active || []), ...(top?.upcoming || [])]) {
-    if (b?.tour?.id && (b.tour.tier ?? 0) >= minTier) tours.set(b.tour.id, b.tour);
+    if (b?.tour?.id && (b.tour.tier ?? 0) >= minTier && !SIDE_EVENT.test(b.tour.name || '')) tours.set(b.tour.id, b.tour);
   }
   for (const id of tours.keys()) for (const e of chessRounds(await get(`${LICHESS}/${id}`), { now }, cfg)) add(e);
 }

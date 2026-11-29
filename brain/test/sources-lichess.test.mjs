@@ -1,7 +1,7 @@
 // Chess (sources/lichess.mjs): elite broadcasts from Lichess, one entry per round.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { collect, chessRounds, LICHESS } from '../sources/lichess.mjs';
+import { collect, chessRounds, LICHESS, SIDE_EVENT } from '../sources/lichess.mjs';
 import { cfg, fixture, makeCtx, byId, keys } from './sources-ctx.mjs';
 
 const now = new Date('2026-11-28T20:00:00Z');
@@ -41,4 +41,18 @@ test('one tournament failing still leaves the others; the list failing adds noth
   const none = makeCtx({ now });
   await collect(entry, none.ctx);
   assert.equal(none.out.length, 0);
+});
+
+test('junior and other side events in the top tier are skipped', async () => {
+  const top = fixture('lichess-top.json');
+  const lcc = [...top.active, ...top.upcoming].find(b => b.tour.id === 'wCiCBmw1');
+  lcc.tour.name = 'London Chess Classic 2026: CSC Junior Grand Prix Under 18';
+  const { ctx, calls } = makeCtx({ now, routes: [[`${LICHESS}/top`, top], ...ROUTES.slice(1)] });
+  await collect(entry, ctx);
+  assert.ok(!calls.some(u => u.endsWith('/wCiCBmw1')), 'the junior section is not read');
+  assert.ok(calls.some(u => u.endsWith('/qfkdt8mn')), 'the world championship still is');
+  for (const name of ['FIDE World Chess Championship 2026', 'London Chess Classic 2026: Masters', 'Tata Steel Masters 2027', 'Norway Chess 2027'])
+    assert.equal(SIDE_EVENT.test(name), false, name);
+  for (const name of ['World Junior Championship 2026', 'European Youth Championships', 'Girls U-18', 'Under 16 Section', 'World Seniors 2026'])
+    assert.equal(SIDE_EVENT.test(name), true, name);
 });

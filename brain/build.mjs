@@ -1,4 +1,5 @@
-// Matchday: builds data/today.json, data/candidates.json and data/matchday.ics from free ESPN endpoints.
+// Matchday: builds data/today.json, data/candidates.json (and its short form for the editor, candidates-digest.json)
+// and data/matchday.ics from free feeds.
 // Run: node brain/build.mjs
 // The work happens in lib/pipeline.mjs; this file only reads inputs, writes outputs and prints a summary.
 //
@@ -16,6 +17,7 @@ import { createFetcher } from './lib/fetch.mjs';
 import { runBuild } from './lib/pipeline.mjs';
 import { writeFileAtomic, readJsonFile } from './lib/files.mjs';
 import { PUBLISHED_DATA } from './lib/site.mjs';
+import { digestText } from './lib/digest.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -74,6 +76,7 @@ if (!publishable) {
 await mkdir(DATA, { recursive: true });
 await writeFileAtomic(join(DATA, 'today.json'), JSON.stringify(today, null, 1));
 await writeFileAtomic(join(DATA, 'candidates.json'), JSON.stringify(candidates, null, 1));
+await writeFileAtomic(join(DATA, 'candidates-digest.json'), digestText(candidates));
 await writeFileAtomic(join(DATA, 'matchday.ics'), ics.text);
 
 const shown = today.events;

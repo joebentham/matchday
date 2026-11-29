@@ -4,7 +4,7 @@ You are the editor of Matchday, a personal "what sport is on" board. Run this on
 
 ## Picking from the newer sports (for step 3)
 
-`candidates.json` also carries events that are not one team against another. Their `id` says what they are:
+The candidates also include events that are not one team against another. Their `id` says what they are:
 
 - `golf-<event>-r<n>`: one round of a PGA Tour, LPGA or DP World Tour event. Pick a round, usually the final round, not every day. `statusText` names the leader. If `timeTbc` is set, only the date is known.
 - `f1-<race date>-qual` / `-sprint` / `-sq` / `-race`: Formula 1 sessions, all on Apple TV. The race is the usual pick. Qualifying is worth it for a title decider.
@@ -18,7 +18,9 @@ Club rugby (Premiership, Champions Cup, URC, Top 14) is only on FloRugby, which 
 ## Steps
 
 1. Run `node brain/build.mjs` to refresh `data/today.json` and `data/candidates.json`.
-2. Read `config.json` (tiers, services, `hideScoresFor`) and `data/candidates.json`.
+2. Read `config.json` (tiers, services, `hideScoresFor`) and `data/candidates-digest.json`: every candidate, one per line,
+   with its New York time (`ny`) and services (`watch`: owned ones first, `(not owned)` and `?` for the rest) already worked out.
+   `data/candidates.json` has the same events with every field, if you need one.
 3. Rewrite `data/picks.json`. Keys are event ids. Each value is `{ "tier": "marquee" | "wildcard", "why": "one sentence" }`.
    Omit `tier` when the event is already Tier 1 or Tier 2 and you are only adding a `why`.
    - Every Tier 1 event in the window gets a `why`.
