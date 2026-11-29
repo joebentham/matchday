@@ -64,7 +64,7 @@ struct Event: Codable, Identifiable {
         return f
     }()
 
-    var date: Date { Event.iso.date(from: start) ?? .distantFuture }
+    var date: Date { parseISODate(start) ?? .distantFuture }
     var rank: Int { tier.raw == "1" ? 0 : (pick != nil || tier.raw == "marquee" || tier.raw == "wildcard") ? 1 : 2 }
     var isMine: Bool { tier.raw == "1" }
     var emoji: String {
@@ -252,9 +252,21 @@ struct LatestPlay {
     }
 }
 
-struct Payload: Codable {
-    let generatedAt: String
+struct Payload: Decodable {
+    let generatedAt: String?
     let events: [Event]
+    /// Feed requests that failed in the build that wrote this file.
+    let problems: [String]
+
+    private enum Keys: String, CodingKey { case generatedAt, events, problems }
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: Keys.self)
+        generatedAt = try? c.decode(String.self, forKey: .generatedAt)
+        let list = try c.decode(LossyList<Event>.self, forKey: .events)
+        if list.skipped > 0 { NSLog("today.json: skipped \(list.skipped) event(s) that could not be read") }
+        events = list.items
+        problems = (try? c.decode([String].self, forKey: .problems)) ?? []
+    }
 }
 
 let timeFormatter: DateFormatter = {
@@ -319,10 +331,12 @@ final class Store: ObservableObject {
     @Published var loaded = false
     /// The last fetch of today.json failed (offline, or the board not published yet). Cleared by the next good load.
     @Published var loadFailed = false
+    /// How many feed requests failed in the build behind the loaded today.json.
+    @Published var problems = 0
     private var retryPending = false
     /// What to say when there are no games to list: empty schedule, still loading, or the board can't be reached.
     var emptyText: String {
-        if loaded { return "Nothing on the schedule right now." }
+        if loaded { return problems > 0 ? "Nothing listed · some feeds didn't load" : "Nothing on the schedule right now." }
         return loadFailed ? "Can't reach the board · retrying" : "Loading…"
     }
     /// Games whose "on now" alert has been shown this session, so a game is announced once, not on every reload.
@@ -404,7 +418,7 @@ final class Store: ObservableObject {
     var chosen: Event? { active.first { $0.id == selectedId } ?? active.first }
     var live: [Event] { events.filter(isLive).sorted { $0.rank < $1.rank } }
     var upcoming: [Event] {
-        events.filter { !isLive($0) && $0.state != "post" && $0.timeTbc != true && $0.date > now }
+        events.filter { !isLive($0) && $0.state != "post" && $0.timeTbc != true && $0.date > now }.sorted { $0.date < $1.date }
     }
     /// The single answer to "what should I put on?": the best live game, else the next one worth knowing about.
     var top: Event? { live.first ?? upcoming.first { $0.rank < 2 } ?? upcoming.first }
@@ -489,16 +503,19 @@ final class Store: ObservableObject {
             DispatchQueue.main.async {
                 guard let self = self else { return }
                 // today.json is published hourly, so for games already polled from ESPN its state, clock and score
-                // are older than what we have. Keep ours; otherwise every reload flips a live game back to "pre".
+                // are usually older than what we have. Keep ours, or every reload flips a live game back to "pre",
+                // unless today.json has the game further along: after the Mac sleeps through a final whistle the
+                // scoreboard no longer lists the game, and keeping ours would leave it "live" for good.
                 let old = Dictionary(self.events.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
                 var fresh = p.events + (fakeLive ? fakeEvents() : [])
                 for i in fresh.indices where self.polled.contains(fresh[i].id) {
-                    guard let o = old[fresh[i].id] else { continue }
+                    guard let o = old[fresh[i].id], keepsPolledState(o.state, over: fresh[i].state) else { continue }
                     fresh[i].state = o.state
                     fresh[i].statusText = o.statusText
                     fresh[i].score = o.score
                 }
                 self.events = fresh
+                self.problems = p.problems.count
                 let first = !self.loaded
                 self.loaded = true
                 self.loadFailed = false
