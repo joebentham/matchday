@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createFetcher, retryAfterMs } from '../lib/fetch.mjs';
+import { createFetcher, retryAfterMs, familyOf } from '../lib/fetch.mjs';
 
 // A fake fetch that answers each call from a script: a Response, an Error to throw, or a function.
 function scripted(steps) {
@@ -124,26 +124,50 @@ test('one request per URL: concurrent and repeated gets share the result', async
   assert.equal(a, b);
 });
 
-test('circuit breaker: after N URLs in a row fail on one host, the rest are skipped', async () => {
-  const { fetchImpl, calls } = scripted([url => url.includes('other') ? json({ fine: 1 }) : new Response('', { status: 503 })]);
-  const f = createFetcher({ fetchImpl, breakAfter: 2, attempts: 2, ...fast().opts });
-  assert.equal(await f.get('https://down.test/1'), null);
-  assert.equal(await f.get('https://down.test/2'), null);
-  assert.equal(calls.length, 4);
-  assert.equal(await f.get('https://down.test/3'), null);
-  assert.equal(calls.length, 4, 'not sent');
-  assert.deepEqual(await f.get('https://other.test/1'), { fine: 1 }, 'other hosts unaffected');
-  assert.equal(f.failures.at(-1).skipped, true);
-  assert.match(f.problems.at(-1), /^https:\/\/down\.test\/3 -> skipped: down\.test kept failing$/);
+const ESPN = 'https://site.api.espn.com/apis/site/v2/sports';
+
+test('familyOf: host and path up to the sport, or the first segment elsewhere', () => {
+  assert.equal(familyOf(`${ESPN}/cricket/24273/scoreboard?dates=202611`), 'site.api.espn.com/apis/site/v2/sports/cricket');
+  assert.equal(familyOf(`${ESPN}/cricket/scorepanel`), 'site.api.espn.com/apis/site/v2/sports/cricket');
+  assert.equal(familyOf('https://api.example.test/v1/f1/2026.json'), 'api.example.test/v1');
+});
+
+test('circuit breaker: one broken feed family is skipped after 3 failures; the other sports still run', async () => {
+  const { fetchImpl, calls } = scripted([url => url.includes('/cricket/') ? new Response('', { status: 503 }) : json({ ok: 1 })]);
+  const f = createFetcher({ fetchImpl, attempts: 2, ...fast().opts });
+  assert.deepEqual(await f.get(`${ESPN}/soccer/all/teams/359/schedule`), { ok: 1 });
+  for (const m of ['scorepanel', '24273/scoreboard?dates=202611', '24273/scoreboard?dates=202612']) assert.equal(await f.get(`${ESPN}/cricket/${m}`), null);
+  assert.equal(calls.length, 7);
+  assert.equal(await f.get(`${ESPN}/cricket/24273/scoreboard?dates=2026`), null);
+  assert.equal(calls.length, 7, 'rest of cricket not sent');
+  assert.match(f.problems.at(-1), /-> skipped: site\.api\.espn\.com\/apis\/site\/v2\/sports\/cricket kept failing$/);
+  assert.deepEqual(await f.get(`${ESPN}/rugby/17567/scoreboard?dates=202611`), { ok: 1 }, 'rugby unaffected');
+  assert.deepEqual(await f.get(`${ESPN}/football/nfl/teams/20/schedule`), { ok: 1 });
   assert.equal(f.stats.skipped, 1);
 });
 
-test('circuit breaker: a 404 or a success resets the count', async () => {
-  const answers = { '/1': 503, '/2': 404, '/3': 503, '/4': 200, '/5': 503, '/6': 503 };
-  const fetchImpl = async (url) => { const s = answers[new URL(url).pathname]; return s === 200 ? json({}) : new Response('', { status: s }); };
-  const f = createFetcher({ fetchImpl, breakAfter: 2, attempts: 1, ...fast().opts });
-  for (const p of Object.keys(answers)) await f.get(`https://h.test${p}`);
-  assert.equal(f.stats.skipped, 0);
-  await f.get('https://h.test/7');
-  assert.equal(f.stats.skipped, 1, '/5 and /6 failed in a row');
+test('circuit breaker: failures in a row across two families take the whole host out', async () => {
+  const { fetchImpl, calls } = scripted([url => url.includes('espn') ? new Response('', { status: 503 }) : json({ fine: 1 })]);
+  const f = createFetcher({ fetchImpl, attempts: 2, ...fast().opts });
+  for (const u of ['soccer/all/teams/359/schedule', 'soccer/all/teams/359/schedule?fixture=true', 'soccer/all/teams/448/schedule']) await f.get(`${ESPN}/${u}`);
+  await f.get(`${ESPN}/soccer/all/teams/448/schedule?fixture=true`); // soccer family open: skipped
+  await f.get(`${ESPN}/football/nfl/teams/20/schedule`); // 4th failure in a row, 2nd family
+  assert.equal(calls.length, 8);
+  for (const u of ['baseball/mlb/teams/21/schedule', 'cricket/scorepanel', 'rugby/17567/scoreboard?dates=2026']) assert.equal(await f.get(`${ESPN}/${u}`), null);
+  assert.equal(calls.length, 8, 'host open: nothing more sent');
+  assert.match(f.problems.at(-1), /-> skipped: site\.api\.espn\.com kept failing$/);
+  assert.deepEqual(await f.get('https://other.test/x'), { fine: 1 }, 'other hosts unaffected');
+  assert.equal(f.stats.skipped, 4);
+});
+
+test('circuit breaker: a 404 or a success resets the counts', async () => {
+  const answers = { a1: 503, a2: 404, a3: 503, a4: 503, a5: 200, a6: 503, a7: 503 };
+  const fetchImpl = async (url) => { const s = answers[url.split('/').pop()]; return s === 200 ? json({}) : new Response('', { status: s }); };
+  const f = createFetcher({ fetchImpl, attempts: 1, ...fast().opts });
+  for (const k of Object.keys(answers)) await f.get(`${ESPN}/cricket/${k}`);
+  assert.equal(f.stats.skipped, 0, 'never 3 in a row');
+  await f.get(`${ESPN}/cricket/a8`);
+  assert.equal(f.stats.skipped, 0, 'a8 is sent: only a6 and a7 failed in a row');
+  await f.get(`${ESPN}/cricket/a9`);
+  assert.equal(f.stats.skipped, 1);
 });

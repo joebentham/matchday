@@ -108,8 +108,9 @@ whose team's feed failed has `stale: true` and `staleSince` too.
 
 - **Retries.** Each request has a 15 s timeout. Network errors, timeouts, HTTP 408, 429 and 5xx and bodies that are not
   JSON are retried, 3 attempts in all, with exponential backoff and jitter, honouring `Retry-After` (capped at 30 s).
-  Other 4xx answers are final. After 4 URLs in a row fail on one host, the rest of that build's requests to it are
-  skipped, so an outage costs about a minute.
+  Other 4xx answers are final. Circuit breakers keep an outage to about a minute: after 3 failures in a row in one feed
+  family (e.g. `…/sports/cricket`) the rest of that family is skipped this build, and after 4 in a row on one host
+  spanning two or more families the whole host is. A broken cricket feed never takes the other sports with it.
 - **Last-good data.** The build reads the previous `today.json` and `candidates.json`: `data/` if they are there, else
   the published copies (`lib/site.mjs`), as in GitHub Actions where `data/today.json` is not committed.
   `MATCHDAY_PREVIOUS` overrides this: `none`, a directory, or a base URL ending in `/`. When a source fails, its events
