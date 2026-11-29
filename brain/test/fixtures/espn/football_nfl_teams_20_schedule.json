@@ -1,0 +1,276 @@
+{
+ "events": [
+  {
+   "id": "401873074",
+   "date": "2026-11-22T21:05Z",
+   "name": "New York Jets at Los Angeles Chargers",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873074/jets-chargers"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873074"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-22T21:05Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": {
+        "value": 24,
+        "displayValue": "24"
+       },
+       "team": {
+        "displayName": "Los Angeles Chargers",
+        "abbreviation": "LAC"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": {
+        "value": 27,
+        "displayValue": "27"
+       },
+       "team": {
+        "displayName": "New York Jets",
+        "abbreviation": "NYJ"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "SoFi Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "Fox"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401873089",
+   "date": "2026-11-29T18:00Z",
+   "name": "New York Jets at Miami Dolphins",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873089"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T18:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Miami Dolphins",
+        "abbreviation": "MIA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "New York Jets",
+        "abbreviation": "NYJ"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "11/29 - 1:00 PM EST",
+       "detail": "Sun, November 29th at 1:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Hard Rock Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "CBS"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401873112",
+   "date": "2026-12-13T18:00Z",
+   "name": "Denver Broncos at New York Jets",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873112"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-13T18:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "New York Jets",
+        "abbreviation": "NYJ"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Denver Broncos",
+        "abbreviation": "DEN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/13 - 1:00 PM EST",
+       "detail": "Sun, December 13th at 1:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "MetLife Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "CBS"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401873135",
+   "date": "2026-12-20T21:05Z",
+   "name": "New York Jets at Arizona Cardinals",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873135"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-20T21:05Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Arizona Cardinals",
+        "abbreviation": "ARI"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "New York Jets",
+        "abbreviation": "NYJ"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/20 - 4:05 PM EST",
+       "detail": "Sun, December 20th at 4:05 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "State Farm Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "Fox"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

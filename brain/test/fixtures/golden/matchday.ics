@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchday//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Matchday
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:manual-snooker-uk-2026-d1@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261128T130000Z
+DTEND:20261128T153000Z
+SUMMARY:UK Championship\, first day (York)
+DESCRIPTION:The UK Championship opens at the York Barbican\, running to 6
+  December\, with sessions at 1 PM and 7 PM UK time (8 AM and 2 PM New Yor
+ k)\; US broadcaster not confirmed.\nWatch: Where to watch unknown
+LOCATION:Where to watch unknown
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UK Championship\, first day (York)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-chess-wcc-2026-g4@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T163000Z
+SUMMARY:Gukesh v Sindarov\, Game 4
+DESCRIPTION:Game 4 of the world championship match in Geneva follows Frid
+ ay's rest day\, with the match level at 1.5-1.5\; play starts at 9:00 AM 
+ New York time and streams free on YouTube.\nWatch: YouTube\nhttps://www.y
+ outube.com/
+LOCATION:YouTube
+URL:https://www.youtube.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gukesh v Sindarov\, Game 4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-1528709@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261129T081500Z
+DTEND:20261129T161500Z
+SUMMARY:★ Australia v England (4th T20I (N))
+DESCRIPTION:Fourth T20I of the tour at the Sydney Cricket Ground\, 3:15 A
+ M New York time on Sunday 29 November\, with England leading the series 2
+ -1.\nWatch: Willow?\nWillow in the US (confirmed for the ODIs\; T20Is exp
+ ected on Willow too)\nhttps://www.willow.tv/
+LOCATION:Willow?
+URL:https://www.willow.tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Australia v England
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manual-chess-wcc-2026-g5@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261129T140000Z
+DTEND:20261129T163000Z
+SUMMARY:Gukesh v Sindarov\, Game 5
+DESCRIPTION:Game 5 of the world championship match in Geneva\, scheduled 
+ for Sunday 29 November at 9:00 AM New York time\; streams free on YouTube
+ .\nWatch: YouTube\nhttps://www.youtube.com/
+LOCATION:YouTube
+URL:https://www.youtube.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gukesh v Sindarov\, Game 5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401878753@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:★ Manchester City at Arsenal
+DESCRIPTION:Arsenal host Manchester City in the Premier League\, 11:30 AM
+  New York time on Sunday 29 November.\nWatch: Hulu Live\nhttps://www.hulu
+ .com/live
+LOCATION:Hulu Live
+URL:https://www.hulu.com/live
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manchester City at Arsenal
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:football-401873089@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:★ New York Jets at Miami Dolphins
+DESCRIPTION:The Jets visit the Miami Dolphins at 1:00 PM New York time on
+  Sunday 29 November.\nWatch: Paramount+ / Hulu Live\nhttps://www.paramoun
+ tplus.com/live-tv/
+LOCATION:Paramount+ / Hulu Live
+URL:https://www.paramountplus.com/live-tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York Jets at Miami Dolphins
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-1528710@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261202T081500Z
+DTEND:20261202T161500Z
+SUMMARY:★ Australia v England (5th T20I (N))
+DESCRIPTION:Fifth T20I of the tour at Manuka Oval in Canberra\, 3:15 AM N
+ ew York time on Wednesday 2 December.\nWatch: Willow?\nWillow in the US (
+ confirmed for the ODIs\; T20Is expected on Willow too)\nhttps://www.willo
+ w.tv/
+LOCATION:Willow?
+URL:https://www.willow.tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Australia v England
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401878750@matchday
+DTSTAMP:20261129T030000Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:★ Arsenal at Brentford
+DESCRIPTION:Arsenal visit Brentford in the Premier League\, 3:15 PM New Y
+ ork time on Wednesday 2 December.\nWatch: Peacock / Hulu Live\nPeacock\, 
+ or NBC/USA Network on Hulu Live\nhttps://www.peacocktv.com/sports/live-an
+ d-upcoming
+LOCATION:Peacock / Hulu Live
+URL:https://www.peacocktv.com/sports/live-and-upcoming
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arsenal at Brentford
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

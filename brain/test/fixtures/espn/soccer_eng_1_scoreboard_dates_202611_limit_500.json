@@ -1,0 +1,564 @@
+{
+ "leagues": [
+  {
+   "id": "700",
+   "name": "English Premier League"
+  }
+ ],
+ "events": [
+  {
+   "id": "401879225",
+   "date": "2026-11-27T20:00Z",
+   "name": "Chelsea at Nottingham Forest",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingham-forest"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/soccer/video/_/gameId/401879225"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-27T20:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "3",
+       "team": {
+        "displayName": "Nottingham Forest",
+        "abbreviation": "NFO"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "2",
+       "team": {
+        "displayName": "Chelsea",
+        "abbreviation": "CHE"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "The City Ground"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Universo"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Universo"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401879227",
+   "date": "2026-11-28T15:00Z",
+   "name": "Coventry City at Leeds United",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leeds-united"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T15:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "3",
+       "team": {
+        "displayName": "Leeds United",
+        "abbreviation": "LEE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Coventry City",
+        "abbreviation": "COV"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Elland Road"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Universo"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Universo"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401879226",
+   "date": "2026-11-28T15:00Z",
+   "name": "Brentford at Manchester United",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/soccer/video/_/gameId/401879226"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T15:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Manchester United",
+        "abbreviation": "MAN"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "4",
+       "team": {
+        "displayName": "Brentford",
+        "abbreviation": "BRE"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Old Trafford"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "Peacock"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "Peacock"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401878752",
+   "date": "2026-11-28T17:30Z",
+   "name": "Aston Villa at Ipswich Town",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ipswich-town"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T17:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "2",
+       "team": {
+        "displayName": "Ipswich Town",
+        "abbreviation": "IPS"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "2",
+       "team": {
+        "displayName": "Aston Villa",
+        "abbreviation": "AVL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Portman Road"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Tele"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Tele"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401879229",
+   "date": "2026-11-29T12:00Z",
+   "name": "Liverpool at Everton",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Sun, November 29th at 7:00 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T12:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Everton",
+        "abbreviation": "EVE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Liverpool",
+        "abbreviation": "LIV"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Sun, November 29th at 7:00 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Hill Dickinson Stadium"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Universo"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Universo"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401879231",
+   "date": "2026-11-29T14:05Z",
+   "name": "Newcastle United at Brighton & Hove Albion",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Sun, November 29th at 9:05 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united-brighton-hove-albion"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T14:05Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Brighton & Hove Albion",
+        "abbreviation": "BHA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Newcastle United",
+        "abbreviation": "NEW"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Sun, November 29th at 9:05 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "American Express Stadium"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Universo"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Universo"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401878753",
+   "date": "2026-11-29T16:30Z",
+   "name": "Manchester City at Arsenal",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Sun, November 29th at 11:30 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401878753/manchester-city-arsenal"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T16:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Arsenal",
+        "abbreviation": "ARS"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Manchester City",
+        "abbreviation": "MNC"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Sun, November 29th at 11:30 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Emirates Stadium"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "USA Net",
+        "Tele"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "USA Net"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Tele"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,806 @@
+{
+ "generatedAt": "2026-11-29T03:00:00.000Z",
+ "brief": {
+  "date": "2026-11-28",
+  "headline": "England meet New Zealand in the Nations Championship third-place play-off at Twickenham (11:40 AM), with chess Game 4 and the UK Championship snooker also starting today.",
+  "today": [
+   "11:40 AM: England v New Zealand, Nations Championship third-place play-off, RugbyPass TV",
+   "10:00 AM: Reading at Sheffield Wednesday and Oxford United at Luton Town, League One, Paramount+",
+   "9:00 AM: Gukesh v Sindarov, world chess championship Game 4, YouTube",
+   "8:00 AM: UK Championship snooker opens in York (US broadcaster TBC)",
+   "7:00 PM: Calgary Flames at Rangers, NHL Network/MSG Networks (not on your services)"
+  ],
+  "recaps": [
+   {
+    "text": "Stephen Bunting beat Max Hopp 6-5 in round one of the Players Championship Finals, where Gerwyn Price and top seed Wessel Nijman both lost."
+   },
+   {
+    "text": "Rangers lost 2-1 at the Blackhawks and the Knicks lost 108-105 to the Heat at Madison Square Garden."
+   }
+  ],
+  "lookAhead": "Sunday has Manchester City at Arsenal (11:30 AM), the Jets at the Dolphins (1:00 PM) and the fourth T20I from Sydney (3:15 AM); Wednesday brings the fifth T20I and Arsenal at Brentford."
+ },
+ "nextByTeam": [
+  {
+   "team": "Arsenal",
+   "label": "Arsenal",
+   "sport": "soccer",
+   "id": "soccer-401878753",
+   "league": "English Premier League",
+   "opponent": "Manchester City",
+   "opponentAbbr": "MNC",
+   "homeAway": "home",
+   "start": "2026-11-29T16:30:00.000Z",
+   "timeTbc": false,
+   "state": "pre",
+   "feed": "soccer/eng.1",
+   "watch": {
+    "channels": [
+     "USA Net",
+     "Tele"
+    ],
+    "source": "listing",
+    "note": null,
+    "options": [
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "offseason": false,
+   "text": "Arsenal: v Manchester City"
+  },
+  {
+   "team": "New York Jets",
+   "label": "Jets",
+   "sport": "football",
+   "id": "football-401873089",
+   "league": "NFL",
+   "opponent": "Miami Dolphins",
+   "opponentAbbr": "MIA",
+   "homeAway": "away",
+   "start": "2026-11-29T18:00:00.000Z",
+   "timeTbc": false,
+   "state": "pre",
+   "feed": "football/nfl",
+   "watch": {
+    "channels": [
+     "CBS"
+    ],
+    "source": "listing",
+    "note": null,
+    "options": [
+     {
+      "key": "paramount",
+      "name": "Paramount+",
+      "owned": true,
+      "url": "https://www.paramountplus.com/live-tv/"
+     },
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "offseason": false,
+   "text": "Jets: at Miami Dolphins"
+  },
+  {
+   "team": "New York Mets",
+   "label": "Mets",
+   "sport": "baseball",
+   "id": "baseball-401917888",
+   "league": "MLB",
+   "opponent": "Miami Marlins",
+   "opponentAbbr": "MIA",
+   "homeAway": "home",
+   "start": "2027-02-19T18:10:00.000Z",
+   "timeTbc": false,
+   "state": "pre",
+   "feed": "baseball/mlb",
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "SNY (on Hulu Live in the New York area) or the MLB/SNY subscription",
+    "options": [
+     {
+      "key": "mlb",
+      "name": "MLB.tv / SNY",
+      "owned": true,
+      "url": "https://www.mlb.com/tv"
+     },
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "offseason": true,
+   "phase": "Spring training",
+   "note": "Spring training from 19 Feb",
+   "text": "Mets: spring training from 19 Feb"
+  },
+  {
+   "team": "England",
+   "label": "England",
+   "sport": "cricket",
+   "id": "cricket-1528709",
+   "league": "England tour of Australia 2026/27",
+   "opponent": "Australia",
+   "opponentAbbr": "AUS",
+   "homeAway": "away",
+   "start": "2026-11-29T08:15:00.000Z",
+   "timeTbc": false,
+   "state": "pre",
+   "feed": "cricket/24273",
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Willow in the US (confirmed for the ODIs; T20Is expected on Willow too)",
+    "options": [
+     {
+      "key": "willow",
+      "name": "Willow",
+      "owned": null,
+      "url": "https://www.willow.tv/"
+     }
+    ]
+   },
+   "offseason": false,
+   "text": "England: at Australia"
+  },
+  {
+   "team": "England",
+   "label": "England",
+   "sport": "rugby",
+   "offseason": true,
+   "note": "No fixtures listed yet",
+   "text": "England: No fixtures listed yet"
+  }
+ ],
+ "stories": [
+  {
+   "text": "England host New Zealand again in the Nations Championship third-place play-off, a week after their record 37-12 win, with Steve Borthwick making five changes.",
+   "sport": "Rugby",
+   "url": "https://www.skysports.com/rugby-union/news/13616401/england-vs-new-zealand-tommy-freeman-returns-as-steve-borthwick-makes-five-changes-for-all-blacks-rematch-in-nations-championship",
+   "source": "Sky Sports",
+   "kind": "event",
+   "spoiler": false
+  },
+  {
+   "text": "Stephen Bunting beat Max Hopp 6-5 at the Players Championship Finals, where Gerwyn Price and top seed Wessel Nijman both went out in round one.",
+   "sport": "Darts",
+   "url": "https://www.skysports.com/darts/news/13616018/players-championship-finals-2026-schedule-and-order-of-play-as-gerwyn-price-eyes-another-major-title-in-minehead",
+   "source": "Sky Sports",
+   "kind": "story",
+   "spoiler": false
+  },
+  {
+   "text": "Gukesh and Sindarov return for Game 4 of the world championship on Saturday, level at 1.5-1.5 after a 60-move draw in Game 3.",
+   "sport": "Chess",
+   "url": "https://en.chessbase.com/post/world-championship-2026-live",
+   "source": "ChessBase",
+   "kind": "event",
+   "spoiler": false
+  },
+  {
+   "text": "The UK Championship snooker opens at the York Barbican on Saturday and runs to 6 December, with sessions at 1 PM and 7 PM UK time.",
+   "sport": "Snooker",
+   "url": "https://www.yorkbarbican.co.uk/whats-on/snooker-2026/",
+   "source": "York Barbican",
+   "kind": "event",
+   "spoiler": false
+  },
+  {
+   "text": "England beat Australia by seven wickets (DLS) in the third T20I as Jamie Overton took a career-best 5 for 12, and lead the series 2-1.",
+   "sport": "Cricket",
+   "url": "https://www.tapmad.com/blog/aus-vs-eng-3rd-t20i-overtons-five-for-seals-7-wicket-win/9127-5-0",
+   "source": "Tapmad",
+   "kind": "story",
+   "spoiler": false
+  },
+  {
+   "text": "Charley Hull's Atlanta Drive lost 8-3 to Lottie Woad's Boston Common in the WTGL, though Hull won her singles against Celine Boutier.",
+   "sport": "Golf",
+   "url": "https://www.skysports.com/golf/news/12176/13616265/wtgl-charley-hull-has-great-laugh-on-atlanta-drive-debut-despite-defeat-to-lottie-woads-boston-common",
+   "source": "Sky Sports",
+   "kind": "story",
+   "spoiler": false
+  },
+  {
+   "text": "Arthur Rinderknech denies refusing an anti-doping test in June after the ITIA confirmed a charge, and has requested an independent tribunal hearing.",
+   "sport": "Tennis",
+   "url": "https://www.skysports.com/tennis/news/12110/13616314/arthur-rinderknech-denies-refusing-to-take-anti-doping-test-after-charge-confirmed-for-french-tennis-player",
+   "source": "Sky Sports",
+   "kind": "story",
+   "spoiler": false
+  }
+ ],
+ "events": [
+  {
+   "state": "pre",
+   "statusText": "",
+   "score": null,
+   "venue": null,
+   "team": null,
+   "hideScore": false,
+   "detail": null,
+   "id": "manual-snooker-uk-2026-d1",
+   "sport": "snooker",
+   "league": "UK Championship",
+   "title": "UK Championship, first day (York)",
+   "start": "2026-11-28T13:00:00.000Z",
+   "tier": "wildcard",
+   "why": "The UK Championship opens at the York Barbican, running to 6 December, with sessions at 1 PM and 7 PM UK time (8 AM and 2 PM New York); US broadcaster not confirmed.",
+   "watch": {
+    "channels": [],
+    "source": "unknown",
+    "note": null,
+    "options": []
+   }
+  },
+  {
+   "state": "pre",
+   "statusText": "",
+   "score": null,
+   "venue": null,
+   "team": null,
+   "hideScore": false,
+   "detail": null,
+   "id": "manual-chess-wcc-2026-g4",
+   "sport": "chess",
+   "league": "FIDE World Championship",
+   "title": "Gukesh v Sindarov, Game 4",
+   "start": "2026-11-28T14:00:00.000Z",
+   "tier": "wildcard",
+   "why": "Game 4 of the world championship match in Geneva follows Friday's rest day, with the match level at 1.5-1.5; play starts at 9:00 AM New York time and streams free on YouTube.",
+   "watchKeys": [
+    "youtube"
+   ],
+   "watch": {
+    "channels": [],
+    "source": "editor",
+    "note": null,
+    "options": [
+     {
+      "key": "youtube",
+      "name": "YouTube",
+      "owned": true,
+      "free": true,
+      "url": "https://www.youtube.com/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "soccer-401880726",
+   "sport": "soccer",
+   "league": "English League One",
+   "title": "Oxford United at Luton Town",
+   "detail": null,
+   "home": "Luton Town",
+   "away": "Oxford United",
+   "homeAbbr": "LTN",
+   "awayAbbr": "OXF",
+   "feed": "soccer/eng.3",
+   "start": "2026-11-28T15:00:00.000Z",
+   "state": "post",
+   "statusText": "FT",
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "venue": "Kenilworth Road",
+   "links": {
+    "gamecast": "https://www.espn.com/soccer/match/_/gameId/401880726/oxford-united-luton-town",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 2,
+   "team": "Luton Town",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Only selected League One games are shown in the US (Paramount+); check its schedule",
+    "options": [
+     {
+      "key": "paramount",
+      "name": "Paramount+",
+      "owned": true,
+      "url": "https://www.paramountplus.com/live-tv/"
+     }
+    ]
+   },
+   "origin": "team/Luton Town"
+  },
+  {
+   "id": "rugby-604014",
+   "sport": "rugby",
+   "league": "Nations Championship",
+   "title": "England vs New Zealand",
+   "detail": null,
+   "home": "England",
+   "away": "New Zealand",
+   "homeAbbr": "ENG",
+   "awayAbbr": "NZL",
+   "feed": "rugby/17567",
+   "start": "2026-11-28T16:40:00.000Z",
+   "state": "post",
+   "statusText": "FT",
+   "score": {
+    "home": "8",
+    "away": "26"
+   },
+   "venue": "Allianz Stadium",
+   "links": {
+    "gamecast": "https://www.espn.com/rugby/match/_/gameId/604014/league/17567",
+    "highlights": null
+   },
+   "preseason": true,
+   "tier": 1,
+   "team": "England",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Free with registration",
+    "options": [
+     {
+      "key": "rugbypass",
+      "name": "RugbyPass TV",
+      "owned": true,
+      "free": true,
+      "url": "https://rugbypass.tv/"
+     }
+    ]
+   },
+   "origin": "team/England (rugby)",
+   "why": "England face New Zealand in the Nations Championship third-place play-off at Twickenham, 11:40 AM New York time, a week after beating them 37-12, their record margin over the All Blacks."
+  },
+  {
+   "id": "cricket-1528709",
+   "sport": "cricket",
+   "league": "England tour of Australia 2026/27",
+   "title": "Australia v England",
+   "detail": "4th T20I (N)",
+   "home": "Australia",
+   "away": "England",
+   "homeAbbr": "AUS",
+   "awayAbbr": "ENG",
+   "feed": "cricket/24273",
+   "start": "2026-11-29T08:15:00.000Z",
+   "state": "pre",
+   "statusText": "Starts at 19:15 local time",
+   "score": null,
+   "venue": "Sydney Cricket Ground",
+   "links": {
+    "gamecast": "https://www.espn.in/cricket/series/24273/game/1528709/australia-vs-england-4th-t20i-24273",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 1,
+   "team": "England",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Willow in the US (confirmed for the ODIs; T20Is expected on Willow too)",
+    "options": [
+     {
+      "key": "willow",
+      "name": "Willow",
+      "owned": null,
+      "url": "https://www.willow.tv/"
+     }
+    ]
+   },
+   "origin": "team/England (cricket)",
+   "why": "Fourth T20I of the tour at the Sydney Cricket Ground, 3:15 AM New York time on Sunday 29 November, with England leading the series 2-1."
+  },
+  {
+   "state": "pre",
+   "statusText": "",
+   "score": null,
+   "venue": null,
+   "team": null,
+   "hideScore": false,
+   "detail": null,
+   "id": "manual-chess-wcc-2026-g5",
+   "sport": "chess",
+   "league": "FIDE World Championship",
+   "title": "Gukesh v Sindarov, Game 5",
+   "start": "2026-11-29T14:00:00.000Z",
+   "tier": "wildcard",
+   "why": "Game 5 of the world championship match in Geneva, scheduled for Sunday 29 November at 9:00 AM New York time; streams free on YouTube.",
+   "watchKeys": [
+    "youtube"
+   ],
+   "watch": {
+    "channels": [],
+    "source": "editor",
+    "note": null,
+    "options": [
+     {
+      "key": "youtube",
+      "name": "YouTube",
+      "owned": true,
+      "free": true,
+      "url": "https://www.youtube.com/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "soccer-401878753",
+   "sport": "soccer",
+   "league": "English Premier League",
+   "title": "Manchester City at Arsenal",
+   "detail": null,
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "homeAbbr": "ARS",
+   "awayAbbr": "MNC",
+   "feed": "soccer/eng.1",
+   "start": "2026-11-29T16:30:00.000Z",
+   "state": "pre",
+   "statusText": "11/29 - 11:30 AM EST",
+   "score": null,
+   "venue": "Emirates Stadium",
+   "links": {
+    "gamecast": "https://www.espn.com/soccer/match/_/gameId/401878753/manchester-city-arsenal",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 1,
+   "team": "Arsenal",
+   "hideScore": true,
+   "watch": {
+    "channels": [
+     "USA Net",
+     "Tele"
+    ],
+    "source": "listing",
+    "note": null,
+    "options": [
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "origin": "team/Arsenal",
+   "why": "Arsenal host Manchester City in the Premier League, 11:30 AM New York time on Sunday 29 November."
+  },
+  {
+   "id": "football-401873089",
+   "sport": "football",
+   "league": "NFL",
+   "title": "New York Jets at Miami Dolphins",
+   "detail": null,
+   "home": "Miami Dolphins",
+   "away": "New York Jets",
+   "homeAbbr": "MIA",
+   "awayAbbr": "NYJ",
+   "feed": "football/nfl",
+   "start": "2026-11-29T18:00:00.000Z",
+   "state": "pre",
+   "statusText": "11/29 - 1:00 PM EST",
+   "score": null,
+   "venue": "Hard Rock Stadium",
+   "links": {
+    "gamecast": "https://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 1,
+   "team": "New York Jets",
+   "hideScore": false,
+   "watch": {
+    "channels": [
+     "CBS"
+    ],
+    "source": "listing",
+    "note": null,
+    "options": [
+     {
+      "key": "paramount",
+      "name": "Paramount+",
+      "owned": true,
+      "url": "https://www.paramountplus.com/live-tv/"
+     },
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "origin": "team/New York Jets",
+   "why": "The Jets visit the Miami Dolphins at 1:00 PM New York time on Sunday 29 November."
+  },
+  {
+   "id": "basketball-401910056",
+   "sport": "basketball",
+   "league": "NBA",
+   "title": "Atlanta Hawks at New York Knicks",
+   "detail": null,
+   "home": "New York Knicks",
+   "away": "Atlanta Hawks",
+   "homeAbbr": "NY",
+   "awayAbbr": "ATL",
+   "feed": "basketball/nba",
+   "start": "2026-11-29T23:00:00.000Z",
+   "state": "pre",
+   "statusText": "11/29 - 6:00 PM EST",
+   "score": null,
+   "venue": "Madison Square Garden",
+   "links": {
+    "gamecast": "https://www.espn.com/nba/game/_/gameId/401910056/hawks-knicks",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 2,
+   "team": "New York Knicks",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "No national broadcast listed; Knicks games without one are on MSG, which Hulu Live does not carry (DAZN, Fubo or DirecTV)",
+    "options": [
+     {
+      "key": "msg",
+      "name": "MSG Networks",
+      "owned": false,
+      "url": "https://www.dazn.com/"
+     }
+    ]
+   },
+   "origin": "team/New York Knicks"
+  },
+  {
+   "id": "soccer-401880717",
+   "sport": "soccer",
+   "league": "English League One",
+   "title": "Luton Town at Blackpool",
+   "detail": null,
+   "home": "Blackpool",
+   "away": "Luton Town",
+   "homeAbbr": "BLP",
+   "awayAbbr": "LTN",
+   "feed": "soccer/eng.3",
+   "start": "2026-12-01T19:45:00.000Z",
+   "state": "pre",
+   "statusText": "12/1 - 2:45 PM EST",
+   "score": null,
+   "venue": "Bloomfield Road",
+   "links": {
+    "gamecast": "https://www.espn.com/soccer/match/_/gameId/401880717/luton-town-blackpool",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 2,
+   "team": "Luton Town",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Only selected League One games are shown in the US (Paramount+); check its schedule",
+    "options": [
+     {
+      "key": "paramount",
+      "name": "Paramount+",
+      "owned": true,
+      "url": "https://www.paramountplus.com/live-tv/"
+     }
+    ]
+   },
+   "origin": "team/Luton Town"
+  },
+  {
+   "id": "basketball-401910071",
+   "sport": "basketball",
+   "league": "NBA",
+   "title": "New York Knicks at Chicago Bulls",
+   "detail": null,
+   "home": "Chicago Bulls",
+   "away": "New York Knicks",
+   "homeAbbr": "CHI",
+   "awayAbbr": "NY",
+   "feed": "basketball/nba",
+   "start": "2026-12-02T01:00:00.000Z",
+   "state": "pre",
+   "statusText": "12/1 - 8:00 PM EST",
+   "score": null,
+   "venue": "United Center",
+   "links": {
+    "gamecast": "https://www.espn.com/nba/game/_/gameId/401910071/knicks-bulls",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 2,
+   "team": "New York Knicks",
+   "hideScore": false,
+   "watch": {
+    "channels": [
+     "NBC"
+    ],
+    "source": "listing",
+    "note": null,
+    "options": [
+     {
+      "key": "peacock",
+      "name": "Peacock",
+      "owned": true,
+      "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+     },
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "origin": "team/New York Knicks"
+  },
+  {
+   "id": "cricket-1528710",
+   "sport": "cricket",
+   "league": "England tour of Australia 2026/27",
+   "title": "Australia v England",
+   "detail": "5th T20I (N)",
+   "home": "Australia",
+   "away": "England",
+   "homeAbbr": "AUS",
+   "awayAbbr": "ENG",
+   "feed": "cricket/24273",
+   "start": "2026-12-02T08:15:00.000Z",
+   "state": "pre",
+   "statusText": "Starts at 19:15 local time",
+   "score": null,
+   "venue": "Manuka Oval, Canberra",
+   "links": {
+    "gamecast": "https://www.espn.in/cricket/series/24273/game/1528710/australia-vs-england-5th-t20i-24273",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 1,
+   "team": "England",
+   "hideScore": false,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Willow in the US (confirmed for the ODIs; T20Is expected on Willow too)",
+    "options": [
+     {
+      "key": "willow",
+      "name": "Willow",
+      "owned": null,
+      "url": "https://www.willow.tv/"
+     }
+    ]
+   },
+   "origin": "team/England (cricket)",
+   "why": "Fifth T20I of the tour at Manuka Oval in Canberra, 3:15 AM New York time on Wednesday 2 December."
+  },
+  {
+   "id": "soccer-401878750",
+   "sport": "soccer",
+   "league": "English Premier League",
+   "title": "Arsenal at Brentford",
+   "detail": null,
+   "home": "Brentford",
+   "away": "Arsenal",
+   "homeAbbr": "BRE",
+   "awayAbbr": "ARS",
+   "feed": "soccer/eng.1",
+   "start": "2026-12-02T20:15:00.000Z",
+   "state": "pre",
+   "statusText": "12/2 - 3:15 PM EST",
+   "score": null,
+   "venue": "Gtech Community Stadium",
+   "links": {
+    "gamecast": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 1,
+   "team": "Arsenal",
+   "hideScore": true,
+   "watch": {
+    "channels": [],
+    "source": "league-default",
+    "note": "Peacock, or NBC/USA Network on Hulu Live",
+    "options": [
+     {
+      "key": "peacock",
+      "name": "Peacock",
+      "owned": true,
+      "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+     },
+     {
+      "key": "hulu",
+      "name": "Hulu Live",
+      "owned": true,
+      "url": "https://www.hulu.com/live"
+     }
+    ]
+   },
+   "origin": "team/Arsenal",
+   "why": "Arsenal visit Brentford in the Premier League, 3:15 PM New York time on Wednesday 2 December."
+  },
+  {
+   "id": "basketball-401910080",
+   "sport": "basketball",
+   "league": "NBA",
+   "title": "New York Knicks at Milwaukee Bucks",
+   "detail": null,
+   "home": "Milwaukee Bucks",
+   "away": "New York Knicks",
+   "homeAbbr": "MIL",
+   "awayAbbr": "NY",
+   "feed": "basketball/nba",
+   "start": "2026-12-03T01:00:00.000Z",
+   "state": "pre",
+   "statusText": "12/2 - 8:00 PM EST",
+   "score": null,
+   "venue": "Fiserv Forum",
+   "links": {
+    "gamecast": "https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks",
+    "highlights": null
+   },
+   "preseason": false,
+   "tier": 2,
+   "team": "New York Knicks",
+   "hideScore": false,
+   "watch": {
+    "channels": [
+     "MyMi",
+     "Bucks App"
+    ],
+    "source": "league-default",
+    "note": "No national broadcast listed; Knicks games without one are on MSG, which Hulu Live does not carry (DAZN, Fubo or DirecTV)",
+    "options": [
+     {
+      "key": "msg",
+      "name": "MSG Networks",
+      "owned": false,
+      "url": "https://www.dazn.com/"
+     }
+    ]
+   },
+   "origin": "team/New York Knicks"
+  }
+ ],
+ "problems": [],
+ "health": {
+  "status": "ok",
+  "summary": "All 9 sources ok",
+  "sources": 9,
+  "failed": [],
+  "carried": 0,
+  "previous": null,
+  "fetch": {
+   "requests": 28,
+   "retried": 0,
+   "failed": 0,
+   "skipped": 0
+  },
+  "brief": {
+   "date": "2026-11-28",
+   "ageDays": 0
+  },
+  "editor": []
+ }
+}

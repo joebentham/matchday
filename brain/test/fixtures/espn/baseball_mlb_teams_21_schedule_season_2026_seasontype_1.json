@@ -1,0 +1,83 @@
+{
+ "events": [
+  {
+   "id": "401833313",
+   "date": "2026-03-22T17:10Z",
+   "name": "New York Mets at Miami Marlins",
+   "season": {},
+   "seasonType": {
+    "type": 1
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mlb/game/_/gameId/401833313/mets-marlins"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=baseball&leagueAbbrev=mlb&gameId=401833313"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-03-22T17:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": {
+        "value": 4,
+        "displayValue": "4"
+       },
+       "team": {
+        "displayName": "Miami Marlins",
+        "abbreviation": "MIA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": {
+        "value": 3,
+        "displayValue": "3"
+       },
+       "team": {
+        "displayName": "New York Mets",
+        "abbreviation": "NYM"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Roger Dean Chevrolet Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "MLB.TV"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Marlins.TV"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

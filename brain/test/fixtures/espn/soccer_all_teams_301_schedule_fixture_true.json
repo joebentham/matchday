@@ -1,0 +1,259 @@
+{
+ "events": [
+  {
+   "id": "401880717",
+   "date": "2026-12-01T19:45Z",
+   "name": "Luton Town at Blackpool",
+   "league": {
+    "name": "English League One",
+    "slug": "eng.3"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14336
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880717/luton-town-blackpool"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401880717&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-01T19:45Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Blackpool",
+        "abbreviation": "BLP"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 2:45 PM EST",
+       "detail": "Tue, December 1st at 2:45 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Bloomfield Road"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401933792",
+   "date": "2026-12-06T14:30Z",
+   "name": "Luton Town at AFC Fylde",
+   "league": {
+    "name": "English FA Cup",
+    "slug": "eng.fa"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14601
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401933792/luton-town-afc-fylde"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401933792&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-06T14:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "AFC Fylde",
+        "abbreviation": "FYL"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/6 - 9:30 AM EST",
+       "detail": "Sun, December 6th at 9:30 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Mill Farm Sports Village"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "ESPN+"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401936573",
+   "date": "2026-12-08T20:00Z",
+   "name": "Crystal Palace U21 at Luton Town",
+   "league": {
+    "name": "English EFL Trophy",
+    "slug": "eng.trophy"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14471
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401936573/crystal-palace-u21-luton-town"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401936573&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-08T20:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Crystal Palace U21",
+        "abbreviation": "PAL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "TBD",
+       "detail": "12/8 - TBD"
+      }
+     },
+     "venue": {
+      "fullName": "Kenilworth Road"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401880068",
+   "date": "2026-12-12T15:00Z",
+   "name": "Wigan Athletic at Luton Town",
+   "league": {
+    "name": "English League One",
+    "slug": "eng.3"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14336
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880068/wigan-athletic-luton-town"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401880068&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-12T15:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Wigan Athletic",
+        "abbreviation": "WGA"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/12 - 10:00 AM EST",
+       "detail": "Sat, December 12th at 10:00 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Kenilworth Road"
+     }
+    }
+   ]
+  }
+ ]
+}
