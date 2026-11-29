@@ -1,0 +1,136 @@
+{
+ "events": [
+  {
+   "id": "401893775",
+   "date": "2027-03-25T04:00Z",
+   "name": "New York Mets at Miami Marlins",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mlb/game/_/gameId/401893775/mets-marlins"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=baseball&leagueAbbrev=mlb&gameId=401893775"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2027-03-25T04:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Miami Marlins",
+        "abbreviation": "MIA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "New York Mets",
+        "abbreviation": "NYM"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "TBD",
+       "detail": "Scheduled"
+      }
+     },
+     "venue": {
+      "fullName": "loanDepot park"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "MLB.TV"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401893795",
+   "date": "2027-03-27T04:00Z",
+   "name": "New York Mets at Miami Marlins",
+   "season": {},
+   "seasonType": {
+    "type": 2
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mlb/game/_/gameId/401893795/mets-marlins"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=baseball&leagueAbbrev=mlb&gameId=401893795"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2027-03-27T04:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "Miami Marlins",
+        "abbreviation": "MIA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "New York Mets",
+        "abbreviation": "NYM"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "TBD",
+       "detail": "Scheduled"
+      }
+     },
+     "venue": {
+      "fullName": "loanDepot park"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "MLB.TV"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

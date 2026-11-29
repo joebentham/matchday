@@ -36,4 +36,21 @@ You are the editor of Matchday, a personal "what sport is on" board. Run this on
    - Drop stories older than about three days. Do not repeat yesterday's item unless something new happened.
    - Spoiler rule applies: a story that reveals a `hideScoresFor` team's result must set `"spoiler": true`.
 7. Run `node brain/build.mjs` again so the picks, manual events and brief are merged into `today.json` and the calendar file.
-8. Check the output lists no fetch problems. If a feed has broken, say so in `brief.headline` rather than hiding it.
+8. Check the build output. It ends with a `health:` line and lists any fetch problems.
+   - `ok`: nothing to do.
+   - `degraded` or `broken`: some feeds failed even after retries. Their games are kept from the last good build and
+     marked `(stale)`, so times may be out of date. Say which feed is failing in `brief.headline` rather than hiding it.
+   - `NOT WRITTEN` (exit code 2): most feeds failed and there was no earlier build to fall back on. Say so in the headline.
+9. Before committing, run both checks and fix what they report:
+   - `node brain/validate.mjs` checks your four files against these instructions (shapes, ids, ISO times, service keys,
+     at most 3 promotions a day, the spoiler rule). Fix every `✗` error, then run it again until it reports 0 errors.
+     Fix `!` warnings too when they are right (a Tier 1 event with no `why`, a manual event that has finished).
+     The spoiler check is strict on purpose: if it flags a sentence that names a `hideScoresFor` team, rephrase the
+     sentence (or mark the recap or story as a spoiler); never work around it.
+   - `npm test` checks the code and `config.json`, which you do not edit. If it fails, do not change any code or
+     `config.json`: commit your files anyway and add a line to the commit message saying `npm test` failed and which test.
+10. Commit only your files: `data/picks.json`, `data/manual.json`, `data/brief.json` and `data/stories.json`.
+    (`today.json`, `candidates.json` and `matchday.ics` are rebuilt by the publish workflow and are not committed.)
+
+The publish workflow rebuilds every hour and runs `node brain/health.mjs`, which pushes an alert to the owner's phone
+if most feeds are failing, if the brief is not dated today by 09:30 New York time, or if these files fail validation.

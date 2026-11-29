@@ -1,0 +1,122 @@
+{
+ "events": [
+  {
+   "id": "401917888",
+   "date": "2027-02-19T18:10Z",
+   "name": "Miami Marlins at New York Mets",
+   "season": {},
+   "seasonType": {
+    "type": 1
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mlb/game/_/gameId/401917888/marlins-mets"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=baseball&leagueAbbrev=mlb&gameId=401917888"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2027-02-19T18:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "New York Mets",
+        "abbreviation": "NYM"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Miami Marlins",
+        "abbreviation": "MIA"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "2/19 - 1:10 PM EST",
+       "detail": "Scheduled"
+      }
+     },
+     "venue": {
+      "fullName": "Clover Park"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401916468",
+   "date": "2027-02-20T18:10Z",
+   "name": "Washington Nationals at New York Mets",
+   "season": {},
+   "seasonType": {
+    "type": 1
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mlb/game/_/gameId/401916468/nationals-mets"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=baseball&leagueAbbrev=mlb&gameId=401916468"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2027-02-20T18:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "displayName": "New York Mets",
+        "abbreviation": "NYM"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "displayName": "Washington Nationals",
+        "abbreviation": "WSH"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "2/20 - 1:10 PM EST",
+       "detail": "Scheduled"
+      }
+     },
+     "venue": {
+      "fullName": "Clover Park"
+     }
+    }
+   ]
+  }
+ ]
+}

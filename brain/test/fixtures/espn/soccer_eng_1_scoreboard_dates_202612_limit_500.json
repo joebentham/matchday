@@ -1,0 +1,474 @@
+{
+ "leagues": [
+  {
+   "id": "700",
+   "name": "English Premier League"
+  }
+ ],
+ "events": [
+  {
+   "id": "401879221",
+   "date": "2026-12-01T20:00Z",
+   "name": "Ipswich Town at Coventry City",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Tue, December 1st at 3:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-01T20:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Coventry City",
+        "abbreviation": "COV"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Ipswich Town",
+        "abbreviation": "IPS"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Tue, December 1st at 3:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Coventry Building Society Arena"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879222",
+   "date": "2026-12-02T19:30Z",
+   "name": "Crystal Palace at Chelsea",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 2:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T19:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Chelsea",
+        "abbreviation": "CHE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Crystal Palace",
+        "abbreviation": "CRY"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 2:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Stamford Bridge"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879220",
+   "date": "2026-12-02T19:30Z",
+   "name": "Nottingham Forest at Hull City",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 2:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T19:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Hull City",
+        "abbreviation": "HUL"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Nottingham Forest",
+        "abbreviation": "NFO"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 2:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "The MKM Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879219",
+   "date": "2026-12-02T19:30Z",
+   "name": "Sunderland at Liverpool",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 2:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T19:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Liverpool",
+        "abbreviation": "LIV"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Sunderland",
+        "abbreviation": "SUN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 2:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Anfield"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879218",
+   "date": "2026-12-02T19:30Z",
+   "name": "Leeds United at Manchester City",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 2:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T19:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Manchester City",
+        "abbreviation": "MNC"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Leeds United",
+        "abbreviation": "LEE"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 2:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Etihad Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879223",
+   "date": "2026-12-02T20:15Z",
+   "name": "Brighton & Hove Albion at AFC Bournemouth",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 3:15 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T20:15Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "AFC Bournemouth",
+        "abbreviation": "BOU"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Brighton & Hove Albion",
+        "abbreviation": "BHA"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 3:15 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Vitality Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401878750",
+   "date": "2026-12-02T20:15Z",
+   "name": "Arsenal at Brentford",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Wed, December 2nd at 3:15 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T20:15Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Brentford",
+        "abbreviation": "BRE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Arsenal",
+        "abbreviation": "ARS"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Wed, December 2nd at 3:15 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Gtech Community Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879209",
+   "date": "2026-12-06T16:30Z",
+   "name": "Arsenal at Tottenham Hotspur",
+   "season": {
+    "type": 14308
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Sun, December 6th at 11:30 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-hotspur"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-06T16:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Tottenham Hotspur",
+        "abbreviation": "TOT"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Arsenal",
+        "abbreviation": "ARS"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Sun, December 6th at 11:30 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Tottenham Hotspur Stadium"
+     }
+    }
+   ]
+  }
+ ]
+}

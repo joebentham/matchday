@@ -1,0 +1,14 @@
+{
+  "name": "matchday",
+  "private": true,
+  "description": "A personal \"what sport is on\" board. No dependencies: Node 22 or later.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-timeout=30000 \"brain/test/*.test.mjs\" \"widget/test/*.test.mjs\"",
+    "build": "node brain/build.mjs",
+    "validate": "node brain/validate.mjs",
+    "health": "node brain/health.mjs"
+  }
+}

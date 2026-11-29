@@ -1,0 +1,416 @@
+{
+ "leagues": [
+  {
+   "id": "24400",
+   "name": "Nations Championship"
+  }
+ ],
+ "events": [
+  {
+   "id": "604010",
+   "date": "2026-11-21T20:10Z",
+   "name": "Wales vs Australia",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604010/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-21T20:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "26",
+       "team": {
+        "displayName": "Wales",
+        "abbreviation": "WAL"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "29",
+       "team": {
+        "displayName": "Australia",
+        "abbreviation": "AUS"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Principality Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604011",
+   "date": "2026-11-27T16:40Z",
+   "name": "Italy vs Fiji",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604011/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-27T16:40Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "23",
+       "team": {
+        "displayName": "Italy",
+        "abbreviation": "ITA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "21",
+       "team": {
+        "displayName": "Fiji",
+        "abbreviation": "FIJ"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604012",
+   "date": "2026-11-27T20:10Z",
+   "name": "Ireland vs Australia",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604012/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-27T20:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "38",
+       "team": {
+        "displayName": "Ireland",
+        "abbreviation": "IRE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "14",
+       "team": {
+        "displayName": "Australia",
+        "abbreviation": "AUS"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604013",
+   "date": "2026-11-28T13:10Z",
+   "name": "Wales vs Japan",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604013/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T13:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "40",
+       "team": {
+        "displayName": "Wales",
+        "abbreviation": "WAL"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "10",
+       "team": {
+        "displayName": "Japan",
+        "abbreviation": "JPN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604014",
+   "date": "2026-11-28T16:40Z",
+   "name": "England vs New Zealand",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604014/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T16:40Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "8",
+       "team": {
+        "displayName": "England",
+        "abbreviation": "ENG"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "26",
+       "team": {
+        "displayName": "New Zealand",
+        "abbreviation": "NZL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604015",
+   "date": "2026-11-29T13:10Z",
+   "name": "Scotland vs Argentina",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "11/29 - 8:10 AM EST",
+     "detail": "Sun, November 29th at 8:10 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604015/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T13:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Scotland",
+        "abbreviation": "SCO"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Argentina",
+        "abbreviation": "ARG"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "11/29 - 8:10 AM EST",
+       "detail": "Sun, November 29th at 8:10 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "604016",
+   "date": "2026-11-29T16:40Z",
+   "name": "France vs South Africa",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "11/29 - 11:40 AM EST",
+     "detail": "Sun, November 29th at 11:40 AM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/604016/league/17567"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T16:40Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "France",
+        "abbreviation": "FRA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "South Africa",
+        "abbreviation": "SOU"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "11/29 - 11:40 AM EST",
+       "detail": "Sun, November 29th at 11:40 AM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Allianz Stadium"
+     }
+    }
+   ]
+  }
+ ]
+}

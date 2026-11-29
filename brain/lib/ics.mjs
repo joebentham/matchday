@@ -1,9 +1,25 @@
 // Calendar feed: Tier 1 plus the editor's picks. Tier 2 stays on the board only.
 import { hoursFor } from './sports.mjs';
+import { nyDate } from './time.mjs';
 
-const icsEsc = (s) => String(s ?? '').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/([,;])/g, '\\$1');
+export const icsEsc = (s) => String(s ?? '').replace(/\r\n?/g, '\n').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/([,;])/g, '\\$1');
 const stamp = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-const fold = (line) => line.match(/.{1,73}/gu).join('\r\n ');
+
+// RFC 5545 3.1: lines are at most 75 octets (UTF-8 bytes, not characters), continued on lines that start
+// with a space. Chunks here are at most 73 octets, so a continuation line (space + chunk) stays under the
+// limit, and a multi-byte character (★, emoji, accents) is never split.
+const enc = new TextEncoder();
+export function fold(line, max = 73) {
+  const chunks = [];
+  let cur = '', size = 0;
+  for (const ch of line) {
+    const n = enc.encode(ch).length;
+    if (size + n > max && cur) { chunks.push(cur); cur = ''; size = 0; }
+    cur += ch; size += n;
+  }
+  chunks.push(cur);
+  return chunks.join('\r\n ');
+}
 
 export const inCalendar = (e) => (e.tier === 1 || e.pick || e.tier === 'marquee' || e.tier === 'wildcard') && e.state !== 'post';
 
@@ -18,7 +34,8 @@ export function buildIcs(shown, now) {
       : e.watch.options.length ? `Not on your services (${e.watch.options.map(o => o.name).join(', ')})` : 'Where to watch unknown';
     const desc = [e.why, `Watch: ${where}`, e.watch.note, owned[0]?.url].filter(Boolean).join('\n');
     cal.push('BEGIN:VEVENT', `UID:${e.id}@matchday`, `DTSTAMP:${stamp(now)}`);
-    if (e.timeTbc) cal.push(`DTSTART;VALUE=DATE:${e.start.slice(0, 10).replace(/-/g, '')}`);
+    // All-day on the New York date, as the clients show it (the UTC date is a day late for evening events).
+    if (e.timeTbc) cal.push(`DTSTART;VALUE=DATE:${nyDate(start).replace(/-/g, '')}`);
     else cal.push(`DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`);
     cal.push(fold(`SUMMARY:${icsEsc((e.tier === 1 ? '★ ' : '') + e.title + (e.detail ? ` (${e.detail})` : ''))}`),
       fold(`DESCRIPTION:${icsEsc(desc)}`), fold(`LOCATION:${icsEsc(where)}`));

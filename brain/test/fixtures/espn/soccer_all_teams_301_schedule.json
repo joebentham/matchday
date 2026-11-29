@@ -1,0 +1,168 @@
+{
+ "events": [
+  {
+   "id": "401880739",
+   "date": "2026-11-21T15:00Z",
+   "name": "Luton Town at Burton Albion",
+   "league": {
+    "name": "English League One",
+    "slug": "eng.3"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14336
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880739/luton-town-burton-albion"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401880739&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-21T15:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.3/events/401880739/competitions/401880739/competitors/2567/scores/38?lang=en&region=us",
+        "value": 1,
+        "displayValue": "1",
+        "winner": false,
+        "source": {
+         "id": "38",
+         "description": "SA.ENVOY"
+        }
+       },
+       "team": {
+        "displayName": "Burton Albion",
+        "abbreviation": "BRT"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.3/events/401880739/competitions/401880739/competitors/301/scores/38?lang=en&region=us",
+        "value": 2,
+        "displayValue": "2",
+        "winner": true,
+        "source": {
+         "id": "38",
+         "description": "SA.ENVOY"
+        }
+       },
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Pirelli Stadium"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401880726",
+   "date": "2026-11-28T15:00Z",
+   "name": "Oxford United at Luton Town",
+   "league": {
+    "name": "English League One",
+    "slug": "eng.3"
+   },
+   "season": {},
+   "seasonType": {
+    "type": 14336
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/soccer/match/_/gameId/401880726/oxford-united-luton-town"
+    },
+    {
+     "rel": [
+      "summary",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/soccer/match?gameId=401880726&action=summary"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T15:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.3/events/401880726/competitions/401880726/competitors/301/scores/38?lang=en&region=us",
+        "value": 2,
+        "displayValue": "2",
+        "winner": false,
+        "source": {
+         "id": "38",
+         "description": "SA.ENVOY"
+        }
+       },
+       "team": {
+        "displayName": "Luton Town",
+        "abbreviation": "LTN"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.3/events/401880726/competitions/401880726/competitors/311/scores/38?lang=en&region=us",
+        "value": 2,
+        "displayValue": "2",
+        "winner": false,
+        "source": {
+         "id": "38",
+         "description": "SA.ENVOY"
+        }
+       },
+       "team": {
+        "displayName": "Oxford United",
+        "abbreviation": "OXF"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Kenilworth Road"
+     }
+    }
+   ]
+  }
+ ]
+}

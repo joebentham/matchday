@@ -1,5 +1,5 @@
 // The set of events collected so far, de-duplicated by id, plus every event found for each Tier 1 team.
-const rankOf = (t) => t === 1 ? 0 : t === 2 ? 1 : 2;
+export const rankOf = (t) => t === 1 ? 0 : t === 2 ? 1 : 2;
 
 export function createBoard(inWindow) {
   const events = new Map();

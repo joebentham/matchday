@@ -1,0 +1,78 @@
+{
+ "events": [
+  {
+   "id": "401873303",
+   "date": "2026-08-28T23:30Z",
+   "name": "New York Giants at New York Jets",
+   "season": {},
+   "seasonType": {
+    "type": 1
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873303/giants-jets"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873303"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-08-28T23:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": {
+        "value": 6,
+        "displayValue": "6"
+       },
+       "team": {
+        "displayName": "New York Jets",
+        "abbreviation": "NYJ"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": {
+        "value": 23,
+        "displayValue": "23"
+       },
+       "team": {
+        "displayName": "New York Giants",
+        "abbreviation": "NYG"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "MetLife Stadium"
+     },
+     "broadcasts": [
+      {
+       "media": {
+        "shortName": "WCBS"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

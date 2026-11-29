@@ -1,0 +1,668 @@
+{
+ "leagues": [
+  {
+   "id": "46",
+   "name": "National Basketball Association"
+  }
+ ],
+ "events": [
+  {
+   "id": "401910068",
+   "date": "2026-12-02T00:00Z",
+   "name": "Indiana Pacers at Cleveland Cavaliers",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 7:00 PM EST",
+     "detail": "Tue, December 1st at 7:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910068/pacers-cavaliers"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T00:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Cleveland Cavaliers",
+        "abbreviation": "CLE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Indiana Pacers",
+        "abbreviation": "IND"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 7:00 PM EST",
+       "detail": "Tue, December 1st at 7:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Rocket Arena"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "DAZN CLE"
+       ]
+      },
+      {
+       "names": [
+        "DAZN IND"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "DAZN CLE"
+       }
+      },
+      {
+       "media": {
+        "shortName": "DAZN IND"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910069",
+   "date": "2026-12-02T00:00Z",
+   "name": "Memphis Grizzlies at Philadelphia 76ers",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 7:00 PM EST",
+     "detail": "Tue, December 1st at 7:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910069/grizzlies-76ers"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T00:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Philadelphia 76ers",
+        "abbreviation": "PHI"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Memphis Grizzlies",
+        "abbreviation": "MEM"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 7:00 PM EST",
+       "detail": "Tue, December 1st at 7:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Xfinity Mobile Arena"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "DAZN MEM"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "DAZN MEM"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910070",
+   "date": "2026-12-02T00:30Z",
+   "name": "Atlanta Hawks at Miami Heat",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 7:30 PM EST",
+     "detail": "Tue, December 1st at 7:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910070/hawks-heat"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T00:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Miami Heat",
+        "abbreviation": "MIA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Atlanta Hawks",
+        "abbreviation": "ATL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 7:30 PM EST",
+       "detail": "Tue, December 1st at 7:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Kaseya Center"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401910071",
+   "date": "2026-12-02T01:00Z",
+   "name": "New York Knicks at Chicago Bulls",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 8:00 PM EST",
+     "detail": "Tue, December 1st at 8:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910071/knicks-bulls"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T01:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Chicago Bulls",
+        "abbreviation": "CHI"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "New York Knicks",
+        "abbreviation": "NY"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 8:00 PM EST",
+       "detail": "Tue, December 1st at 8:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "United Center"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "NBC"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "NBC"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910072",
+   "date": "2026-12-02T01:30Z",
+   "name": "Toronto Raptors at Houston Rockets",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 8:30 PM EST",
+     "detail": "Tue, December 1st at 8:30 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T01:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Houston Rockets",
+        "abbreviation": "HOU"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Toronto Raptors",
+        "abbreviation": "TOR"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 8:30 PM EST",
+       "detail": "Tue, December 1st at 8:30 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Toyota Center (Houston)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401910073",
+   "date": "2026-12-02T02:00Z",
+   "name": "LA Clippers at Phoenix Suns",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 9:00 PM EST",
+     "detail": "Tue, December 1st at 9:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910073/clippers-suns"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T02:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Phoenix Suns",
+        "abbreviation": "PHX"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "LA Clippers",
+        "abbreviation": "LAC"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 9:00 PM EST",
+       "detail": "Tue, December 1st at 9:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Mortgage Matchup Center"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "Suns Live",
+        "Arizona's Family 3TV"
+       ]
+      },
+      {
+       "names": [
+        "ClipperVision"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "Suns Live"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Arizona's Family 3TV"
+       }
+      },
+      {
+       "media": {
+        "shortName": "ClipperVision"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910075",
+   "date": "2026-12-02T03:00Z",
+   "name": "Utah Jazz at Golden State Warriors",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/1 - 10:00 PM EST",
+     "detail": "Tue, December 1st at 10:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T03:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Golden State Warriors",
+        "abbreviation": "GS"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Utah Jazz",
+        "abbreviation": "UTAH"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/1 - 10:00 PM EST",
+       "detail": "Tue, December 1st at 10:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Chase Center"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "KJZZ-TV",
+        "Jazz+"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "KJZZ-TV"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Jazz+"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910080",
+   "date": "2026-12-03T01:00Z",
+   "name": "New York Knicks at Milwaukee Bucks",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/2 - 8:00 PM EST",
+     "detail": "Wed, December 2nd at 8:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-03T01:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "Milwaukee Bucks",
+        "abbreviation": "MIL"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "New York Knicks",
+        "abbreviation": "NY"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/2 - 8:00 PM EST",
+       "detail": "Wed, December 2nd at 8:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Fiserv Forum"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "MyMi",
+        "Bucks App"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "MyMi"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Bucks App"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401937099",
+   "date": "2026-12-06T23:00Z",
+   "name": "Washington Wizards at New York Knicks",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "12/6 - 6:00 PM EST",
+     "detail": "Sun, December 6th at 6:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-06T23:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "New York Knicks",
+        "abbreviation": "NY"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Washington Wizards",
+        "abbreviation": "WSH"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "12/6 - 6:00 PM EST",
+       "detail": "Sun, December 6th at 6:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Madison Square Garden"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "MNMT"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "MNMT"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

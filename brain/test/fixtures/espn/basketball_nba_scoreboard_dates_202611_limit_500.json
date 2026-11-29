@@ -1,0 +1,631 @@
+{
+ "leagues": [
+  {
+   "id": "46",
+   "name": "National Basketball Association"
+  }
+ ],
+ "events": [
+  {
+   "id": "401909326",
+   "date": "2026-11-28T00:00Z",
+   "name": "Miami Heat at New York Knicks",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909326/heat-knicks"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909326"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T00:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "105",
+       "team": {
+        "displayName": "New York Knicks",
+        "abbreviation": "NY"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "108",
+       "team": {
+        "displayName": "Miami Heat",
+        "abbreviation": "MIA"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Madison Square Garden"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "Prime Video"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "Prime Video"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401909327",
+   "date": "2026-11-28T00:30Z",
+   "name": "Milwaukee Bucks at Detroit Pistons",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909327/bucks-pistons"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909327"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T00:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "113",
+       "team": {
+        "displayName": "Detroit Pistons",
+        "abbreviation": "DET"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "98",
+       "team": {
+        "displayName": "Milwaukee Bucks",
+        "abbreviation": "MIL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Little Caesars Arena"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "MyMi",
+        "Bucks App"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "MyMi"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Bucks App"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401909328",
+   "date": "2026-11-28T00:30Z",
+   "name": "Philadelphia 76ers at Indiana Pacers",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909328/76ers-pacers"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909328"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T00:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "87",
+       "team": {
+        "displayName": "Indiana Pacers",
+        "abbreviation": "IND"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "111",
+       "team": {
+        "displayName": "Philadelphia 76ers",
+        "abbreviation": "PHI"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Gainbridge Fieldhouse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401909329",
+   "date": "2026-11-28T00:30Z",
+   "name": "Brooklyn Nets at Toronto Raptors",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909329/nets-raptors"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909329"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T00:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "124",
+       "team": {
+        "displayName": "Toronto Raptors",
+        "abbreviation": "TOR"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "100",
+       "team": {
+        "displayName": "Brooklyn Nets",
+        "abbreviation": "BKN"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Scotiabank Arena"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "DAZN (YES)"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "DAZN (YES)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401909330",
+   "date": "2026-11-28T01:00Z",
+   "name": "Atlanta Hawks at Boston Celtics",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909330/hawks-celtics"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909330"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T01:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "86",
+       "team": {
+        "displayName": "Boston Celtics",
+        "abbreviation": "BOS"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "87",
+       "team": {
+        "displayName": "Atlanta Hawks",
+        "abbreviation": "ATL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "TD Garden"
+     }
+    }
+   ]
+  },
+  {
+   "id": "401909331",
+   "date": "2026-11-28T01:30Z",
+   "name": "Memphis Grizzlies at Minnesota Timberwolves",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909331/grizzlies-timberwolves"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909331"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T01:30Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "109",
+       "team": {
+        "displayName": "Minnesota Timberwolves",
+        "abbreviation": "MIN"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "114",
+       "team": {
+        "displayName": "Memphis Grizzlies",
+        "abbreviation": "MEM"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Target Center"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "DAZN MIN"
+       ]
+      },
+      {
+       "names": [
+        "DAZN MEM"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "DAZN MIN"
+       }
+      },
+      {
+       "media": {
+        "shortName": "DAZN MEM"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401909332",
+   "date": "2026-11-28T02:00Z",
+   "name": "Dallas Mavericks at Phoenix Suns",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final",
+     "detail": "Final"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401909332/mavericks-suns"
+    },
+    {
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401909332"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-28T02:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "109",
+       "team": {
+        "displayName": "Phoenix Suns",
+        "abbreviation": "PHX"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "113",
+       "team": {
+        "displayName": "Dallas Mavericks",
+        "abbreviation": "DAL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "Final",
+       "detail": "Final"
+      }
+     },
+     "venue": {
+      "fullName": "Mortgage Matchup Center"
+     },
+     "broadcasts": [
+      {
+       "names": [
+        "Suns Live",
+        "Arizona's Family 3TV"
+       ]
+      },
+      {
+       "names": [
+        "KFAA-TV",
+        "MavsTV"
+       ]
+      }
+     ],
+     "geoBroadcasts": [
+      {
+       "media": {
+        "shortName": "Suns Live"
+       }
+      },
+      {
+       "media": {
+        "shortName": "Arizona's Family 3TV"
+       }
+      },
+      {
+       "media": {
+        "shortName": "KFAA-TV"
+       }
+      },
+      {
+       "media": {
+        "shortName": "MavsTV"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910056",
+   "date": "2026-11-29T23:00Z",
+   "name": "Atlanta Hawks at New York Knicks",
+   "season": {
+    "type": 2
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "11/29 - 6:00 PM EST",
+     "detail": "Sun, November 29th at 6:00 PM EST"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910056/hawks-knicks"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-11-29T23:00Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "displayName": "New York Knicks",
+        "abbreviation": "NY"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "displayName": "Atlanta Hawks",
+        "abbreviation": "ATL"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "pre",
+       "shortDetail": "11/29 - 6:00 PM EST",
+       "detail": "Sun, November 29th at 6:00 PM EST"
+      }
+     },
+     "venue": {
+      "fullName": "Madison Square Garden"
+     }
+    }
+   ]
+  }
+ ]
+}

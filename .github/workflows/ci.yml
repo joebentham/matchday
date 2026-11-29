@@ -1,0 +1,28 @@
+name: Test
+# Every push (the daily editor's included) and pull request: the offline test suite and the editor's files.
+# Takes seconds and never touches the network. A red run here emails whoever pushed.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: Check the editor's files (brain/EDITOR.md)
+        run: node brain/validate.mjs

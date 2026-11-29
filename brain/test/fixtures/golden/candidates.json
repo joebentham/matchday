@@ -1,0 +1,736 @@
+[
+ {
+  "id": "soccer-401879227",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Coventry City at Leeds United",
+  "detail": null,
+  "home": "Leeds United",
+  "away": "Coventry City",
+  "homeAbbr": "LEE",
+  "awayAbbr": "COV",
+  "feed": "soccer/eng.1",
+  "start": "2026-11-28T15:00:00.000Z",
+  "state": "post",
+  "statusText": "FT",
+  "score": {
+   "home": "3",
+   "away": "0"
+  },
+  "venue": "Elland Road",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leeds-united",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "USA Net",
+    "Universo"
+   ],
+   "source": "listing",
+   "note": null,
+   "options": [
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879226",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Brentford at Manchester United",
+  "detail": null,
+  "home": "Manchester United",
+  "away": "Brentford",
+  "homeAbbr": "MAN",
+  "awayAbbr": "BRE",
+  "feed": "soccer/eng.1",
+  "start": "2026-11-28T15:00:00.000Z",
+  "state": "post",
+  "statusText": "FT",
+  "score": {
+   "home": "0",
+   "away": "4"
+  },
+  "venue": "Old Trafford",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united",
+   "highlights": "https://www.espn.com/soccer/video/_/gameId/401879226"
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "Peacock"
+   ],
+   "source": "listing",
+   "note": null,
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401878752",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Aston Villa at Ipswich Town",
+  "detail": null,
+  "home": "Ipswich Town",
+  "away": "Aston Villa",
+  "homeAbbr": "IPS",
+  "awayAbbr": "AVL",
+  "feed": "soccer/eng.1",
+  "start": "2026-11-28T17:30:00.000Z",
+  "state": "post",
+  "statusText": "FT",
+  "score": {
+   "home": "2",
+   "away": "2"
+  },
+  "venue": "Portman Road",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ipswich-town",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "USA Net",
+    "Tele"
+   ],
+   "source": "listing",
+   "note": null,
+   "options": [
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879229",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Liverpool at Everton",
+  "detail": null,
+  "home": "Everton",
+  "away": "Liverpool",
+  "homeAbbr": "EVE",
+  "awayAbbr": "LIV",
+  "feed": "soccer/eng.1",
+  "start": "2026-11-29T12:00:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Hill Dickinson Stadium",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "USA Net",
+    "Universo"
+   ],
+   "source": "listing",
+   "note": null,
+   "options": [
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879231",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Newcastle United at Brighton & Hove Albion",
+  "detail": null,
+  "home": "Brighton & Hove Albion",
+  "away": "Newcastle United",
+  "homeAbbr": "BHA",
+  "awayAbbr": "NEW",
+  "feed": "soccer/eng.1",
+  "start": "2026-11-29T14:05:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "American Express Stadium",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united-brighton-hove-albion",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "USA Net",
+    "Universo"
+   ],
+   "source": "listing",
+   "note": null,
+   "options": [
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879221",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Ipswich Town at Coventry City",
+  "detail": null,
+  "home": "Coventry City",
+  "away": "Ipswich Town",
+  "homeAbbr": "COV",
+  "awayAbbr": "IPS",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-01T20:00:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Coventry Building Society Arena",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "basketball-401910068",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "Indiana Pacers at Cleveland Cavaliers",
+  "detail": null,
+  "home": "Cleveland Cavaliers",
+  "away": "Indiana Pacers",
+  "homeAbbr": "CLE",
+  "awayAbbr": "IND",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T00:00:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 7:00 PM EST",
+  "score": null,
+  "venue": "Rocket Arena",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910068/pacers-cavaliers",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "DAZN CLE",
+    "DAZN IND"
+   ],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "basketball-401910069",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "Memphis Grizzlies at Philadelphia 76ers",
+  "detail": null,
+  "home": "Philadelphia 76ers",
+  "away": "Memphis Grizzlies",
+  "homeAbbr": "PHI",
+  "awayAbbr": "MEM",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T00:00:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 7:00 PM EST",
+  "score": null,
+  "venue": "Xfinity Mobile Arena",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910069/grizzlies-76ers",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "DAZN MEM"
+   ],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "basketball-401910070",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "Atlanta Hawks at Miami Heat",
+  "detail": null,
+  "home": "Miami Heat",
+  "away": "Atlanta Hawks",
+  "homeAbbr": "MIA",
+  "awayAbbr": "ATL",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T00:30:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 7:30 PM EST",
+  "score": null,
+  "venue": "Kaseya Center",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910070/hawks-heat",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "basketball-401910072",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "Toronto Raptors at Houston Rockets",
+  "detail": null,
+  "home": "Houston Rockets",
+  "away": "Toronto Raptors",
+  "homeAbbr": "HOU",
+  "awayAbbr": "TOR",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T01:30:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 8:30 PM EST",
+  "score": null,
+  "venue": "Toyota Center (Houston)",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "basketball-401910073",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "LA Clippers at Phoenix Suns",
+  "detail": null,
+  "home": "Phoenix Suns",
+  "away": "LA Clippers",
+  "homeAbbr": "PHX",
+  "awayAbbr": "LAC",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T02:00:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 9:00 PM EST",
+  "score": null,
+  "venue": "Mortgage Matchup Center",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910073/clippers-suns",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "Suns Live",
+    "Arizona's Family 3TV",
+    "ClipperVision"
+   ],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "basketball-401910075",
+  "sport": "basketball",
+  "league": "NBA",
+  "title": "Utah Jazz at Golden State Warriors",
+  "detail": null,
+  "home": "Golden State Warriors",
+  "away": "Utah Jazz",
+  "homeAbbr": "GS",
+  "awayAbbr": "UTAH",
+  "feed": "basketball/nba",
+  "start": "2026-12-02T03:00:00.000Z",
+  "state": "pre",
+  "statusText": "12/1 - 10:00 PM EST",
+  "score": null,
+  "venue": "Chase Center",
+  "links": {
+   "gamecast": "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [
+    "KJZZ-TV",
+    "Jazz+"
+   ],
+   "source": "league-default",
+   "note": "Out-of-market local broadcast: NBA League Pass",
+   "options": [
+    {
+     "key": "leaguepass",
+     "name": "NBA League Pass",
+     "owned": false,
+     "url": "https://www.nba.com/watch/league-pass-stream"
+    }
+   ]
+  },
+  "origin": "league/NBA"
+ },
+ {
+  "id": "soccer-401879222",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Crystal Palace at Chelsea",
+  "detail": null,
+  "home": "Chelsea",
+  "away": "Crystal Palace",
+  "homeAbbr": "CHE",
+  "awayAbbr": "CRY",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-02T19:30:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Stamford Bridge",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879220",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Nottingham Forest at Hull City",
+  "detail": null,
+  "home": "Hull City",
+  "away": "Nottingham Forest",
+  "homeAbbr": "HUL",
+  "awayAbbr": "NFO",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-02T19:30:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "The MKM Stadium",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879219",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Sunderland at Liverpool",
+  "detail": null,
+  "home": "Liverpool",
+  "away": "Sunderland",
+  "homeAbbr": "LIV",
+  "awayAbbr": "SUN",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-02T19:30:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Anfield",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879218",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Leeds United at Manchester City",
+  "detail": null,
+  "home": "Manchester City",
+  "away": "Leeds United",
+  "homeAbbr": "MNC",
+  "awayAbbr": "LEE",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-02T19:30:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Etihad Stadium",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ },
+ {
+  "id": "soccer-401879223",
+  "sport": "soccer",
+  "league": "Premier League",
+  "title": "Brighton & Hove Albion at AFC Bournemouth",
+  "detail": null,
+  "home": "AFC Bournemouth",
+  "away": "Brighton & Hove Albion",
+  "homeAbbr": "BOU",
+  "awayAbbr": "BHA",
+  "feed": "soccer/eng.1",
+  "start": "2026-12-02T20:15:00.000Z",
+  "state": "pre",
+  "statusText": "Scheduled",
+  "score": null,
+  "venue": "Vitality Stadium",
+  "links": {
+   "gamecast": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth",
+   "highlights": null
+  },
+  "preseason": false,
+  "tier": "candidate",
+  "team": null,
+  "hideScore": false,
+  "watch": {
+   "channels": [],
+   "source": "league-default",
+   "note": "Peacock, or NBC/USA Network on Hulu Live",
+   "options": [
+    {
+     "key": "peacock",
+     "name": "Peacock",
+     "owned": true,
+     "url": "https://www.peacocktv.com/sports/live-and-upcoming"
+    },
+    {
+     "key": "hulu",
+     "name": "Hulu Live",
+     "owned": true,
+     "url": "https://www.hulu.com/live"
+    }
+   ]
+  },
+  "origin": "league/Premier League"
+ }
+]

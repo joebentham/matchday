@@ -1,0 +1,73 @@
+{
+ "leagues": [
+  {
+   "id": "24273",
+   "name": "England tour of Australia 2026/27"
+  }
+ ],
+ "events": [
+  {
+   "id": "1528710",
+   "date": "2026-12-02T08:15Z",
+   "name": "Australia v England",
+   "description": "5th T20I (N), England tour of Australia at Canberra, Dec 2 2026",
+   "season": {
+    "type": 24273
+   },
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "Scheduled",
+     "detail": "Scheduled"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "event",
+      "boxscore",
+      "match",
+      "live",
+      "summary",
+      "desktop"
+     ],
+     "href": "https://www.espn.in/cricket/series/24273/game/1528710/australia-vs-england-5th-t20i-24273"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-12-02T08:15Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "",
+       "team": {
+        "displayName": "Australia",
+        "abbreviation": "AUS"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "",
+       "team": {
+        "displayName": "England",
+        "abbreviation": "ENG"
+       }
+      }
+     ],
+     "status": {
+      "summary": "Starts at 19:15 local time",
+      "type": {
+       "state": "pre",
+       "shortDetail": "Scheduled",
+       "detail": "Scheduled"
+      }
+     },
+     "venue": {
+      "fullName": "Manuka Oval, Canberra"
+     }
+    }
+   ]
+  }
+ ]
+}

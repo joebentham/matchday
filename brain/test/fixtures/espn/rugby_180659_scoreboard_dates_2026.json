@@ -1,0 +1,68 @@
+{
+ "leagues": [
+  {
+   "id": "8323",
+   "name": "Six Nations"
+  }
+ ],
+ "events": [
+  {
+   "id": "602516",
+   "date": "2026-03-14T20:10Z",
+   "name": "France vs England",
+   "season": {
+    "type": 1
+   },
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "FT",
+     "detail": "FT"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/rugby/match/_/gameId/602516/league/180659"
+    }
+   ],
+   "competitions": [
+    {
+     "date": "2026-03-14T20:10Z",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "48",
+       "team": {
+        "displayName": "France",
+        "abbreviation": "FRA"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "46",
+       "team": {
+        "displayName": "England",
+        "abbreviation": "ENG"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "state": "post",
+       "shortDetail": "FT",
+       "detail": "FT"
+      }
+     },
+     "venue": {
+      "fullName": "Stade de France"
+     }
+    }
+   ]
+  }
+ ]
+}
