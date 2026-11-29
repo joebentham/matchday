@@ -4,8 +4,10 @@
 //
 // Messages never quote the editor's text: a spoiler check that quoted the offending sentence would
 // spread the spoiler into logs, alerts and today.json.
+import { join } from 'node:path';
 import { PICK_TIERS } from './editorial.mjs';
 import { nyDate } from './pipeline.mjs';
+import { readJsonFile } from './files.mjs';
 
 const MANUAL_TIERS = [1, 2, 'marquee', 'wildcard'];
 const ISO_UTC = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d{1,3})?)?(Z|[+-]\d{2}:\d{2})$/;
@@ -165,4 +167,17 @@ export function validateEditorFiles({ cfg, files, fileErrors = {}, events = null
   }
 
   return { errors, warnings };
+}
+
+// Reads the editor's files (and today.json / candidates.json, when present) from a data directory and checks them.
+export async function validateDataDir(dir, cfg, now = new Date()) {
+  const files = {}, fileErrors = {};
+  for (const f of ['picks', 'manual', 'brief', 'stories']) {
+    const r = await readJsonFile(join(dir, `${f}.json`));
+    if (r.error) fileErrors[f] = r.error; else if ('value' in r) files[f] = r.value;
+  }
+  const today = (await readJsonFile(join(dir, 'today.json'))).value;
+  const candidates = (await readJsonFile(join(dir, 'candidates.json'))).value;
+  const events = Array.isArray(today?.events) ? [...today.events, ...(Array.isArray(candidates) ? candidates : [])] : null;
+  return { ...validateEditorFiles({ cfg, files, fileErrors, events, now }), checkedAgainstBoard: !!events };
 }
