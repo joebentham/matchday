@@ -1,22 +1,19 @@
 {
-  "date": "2026-11-29",
-  "headline": "Arsenal host Manchester City at 11:30 AM and the Jets visit the Dolphins at 1:00 PM, with Game 5 of the world chess championship at 9:00 AM.",
+  "date": "2026-12-01",
+  "headline": "No Tier 1 games today; the big ones come Wednesday with England's T20I finale in Canberra at 3:15 AM and Arsenal at Brentford at 3:15 PM.",
   "today": [
-    "11:30 AM: Manchester City at Arsenal, Premier League, Hulu Live (USA Network)",
-    "1:00 PM: Jets at Dolphins, NFL, Paramount+/Hulu Live (CBS)",
-    "9:00 AM: Gukesh v Sindarov, world chess championship Game 5, YouTube",
-    "6:00 PM: Hawks at Knicks, NBA, MSG Networks (not on your services)"
+    "11:00 AM: London Chess Classic, Round 6, Lichess",
+    "3:00 PM: Ipswich Town at Coventry City, English football, Hulu Live",
+    "7:30 PM: Sharks at Devils, NHL, ESPN+/Hulu Live",
+    "8:00 PM: Avalanche at Bruins, NHL, Hulu Live"
   ],
   "recaps": [
     {
-      "text": "England lost 26-8 to New Zealand in the Nations Championship third-place play-off at Twickenham, a week after beating them 37-12."
+      "text": "Sindarov beat Gukesh in 25 moves in Game 6 of the world chess championship, winning Games 5 and 6 to lead 4-2; today is a rest day."
     },
     {
-      "text": "England won the fourth T20I at the SCG by seven runs, 181/7 to 174/7, to take an unassailable 3-1 lead with one match left."
-    },
-    {
-      "text": "Game 4 of the world chess championship was a 34-move draw."
+      "text": "At the UK Championship in York, Ronnie O'Sullivan beat Jack Lisowski 6-4 and Ding Junhui edged Ali Carter 6-5 in the last 32."
     }
   ],
-  "lookAhead": "Wednesday brings the fifth T20I (3:15 AM) and Arsenal at Brentford (3:15 PM); England host Ukraine on Saturday at 12:30 PM."
+  "lookAhead": "Wednesday has England's fifth T20I (3:15 AM) and Arsenal at Brentford (3:15 PM); Saturday brings Liverpool v Chelsea (7:30 AM) and England v Ukraine (12:30 PM); Sunday has Arsenal at Tottenham (11:30 AM) and the Abu Dhabi GP (8:00 AM)."
 }

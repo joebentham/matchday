@@ -1,58 +1,50 @@
 [
   {
-    "text": "New Zealand beat England 26-8 in the Nations Championship third-place play-off at Twickenham, avenging last week's 37-12 defeat, with England's only try from Jamie George.",
-    "sport": "Rugby",
-    "url": "https://www.rnz.co.nz/news/sport/2866757/revenge-for-ruthless-all-blacks-as-they-demolish-england",
-    "source": "RNZ",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "England won the fourth T20I in Sydney by seven runs, with Sam Curran making an unbeaten 50 off 28 balls, to take the series 3-1 with one match to play.",
-    "sport": "Cricket",
-    "url": "https://www.vavel.com/en/cricket/2026/11/29/1281181-australia-vs-england-4th-t20-cricket-live-latest-score-wickets-and-updates.html",
-    "source": "VAVEL",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Gukesh and Sindarov drew Game 4 of the world championship in 34 moves; Game 5 starts Sunday at 9:00 AM New York time.",
+    "text": "Javokhir Sindarov leads Gukesh 4-2 in the world chess championship after winning Games 5 and 6, with Game 7 on Wednesday at 9:00 AM New York time.",
     "sport": "Chess",
-    "url": "https://en.chessbase.com/post/world-championship-2026-live",
-    "source": "ChessBase",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+    "source": "Wikipedia",
     "kind": "event",
     "spoiler": false
   },
   {
-    "text": "The UK Championship snooker is under way at the York Barbican and runs to 6 December, with sessions at 1 PM and 7 PM UK time.",
+    "text": "Tom Banton captains England in the final T20I against Australia on Wednesday, with 19-year-old Thomas Rew set to make his debut after England clinched the series.",
+    "sport": "Cricket",
+    "url": "https://www.skysports.com/cricket",
+    "source": "Sky Sports",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Qualifiers Matthew Selt, Tom Ford and Michael Holt all lost in the UK Championship last 32, with Barry Hawkins whitewashing Ford 6-0 at York Barbican.",
     "sport": "Snooker",
-    "url": "https://www.yorkbarbican.co.uk/whats-on/snooker-2026/",
-    "source": "York Barbican",
+    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
+    "source": "Wikipedia",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Jannik Sinner will miss the 2027 Australian Open after knee surgery, while Italy beat Spain in the Davis Cup final in Bologna.",
+    "sport": "Tennis",
+    "url": "https://www.skysports.com/tennis",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Mark Selby, Mark Williams, Kyren Wilson and Chang Bingyu are into round two of the UK Championship, which starts Wednesday at 1 PM UK time in York.",
+    "sport": "Snooker",
+    "url": "https://www.skysports.com/more-sports/snooker/news/13617423/uk-championship-snooker-2026-draw-and-results-ronnie-osullivan-mark-allen-judd-trump-and-mark-williams-among-players-at-york-barbican",
+    "source": "Sky Sports",
     "kind": "event",
     "spoiler": false
   },
   {
-    "text": "Charley Hull's Atlanta Drive lost 8-3 to Lottie Woad's Boston Common in the WTGL, though Hull won her singles against Celine Boutier.",
-    "sport": "Golf",
-    "url": "https://www.skysports.com/golf/news/12176/13616265/wtgl-charley-hull-has-great-laugh-on-atlanta-drive-debut-despite-defeat-to-lottie-woads-boston-common",
+    "text": "The F1 season ends with the Abu Dhabi Grand Prix on Sunday, with Kimi Antonelli already world champion and Mercedes already constructors' champions.",
+    "sport": "Formula 1",
+    "url": "https://www.skysports.com/f1",
     "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Arthur Rinderknech denies refusing an anti-doping test in June after the ITIA confirmed a charge, and has requested an independent tribunal hearing.",
-    "sport": "Tennis",
-    "url": "https://www.skysports.com/tennis/news/12110/13616314/arthur-rinderknech-denies-refusing-to-take-anti-doping-test-after-charge-confirmed-for-french-tennis-player",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Stephen Bunting beat Max Hopp 6-5 at the Players Championship Finals, where Gerwyn Price and top seed Wessel Nijman both went out in round one.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13616018/players-championship-finals-2026-schedule-and-order-of-play-as-gerwyn-price-eyes-another-major-title-in-minehead",
-    "source": "Sky Sports",
-    "kind": "story",
+    "kind": "event",
     "spoiler": false
   }
 ]

@@ -1,35 +1,11 @@
 [
   {
-    "id": "manual-chess-wcc-2026-g4",
-    "sport": "chess",
-    "league": "FIDE World Championship",
-    "title": "Gukesh v Sindarov, Game 4",
-    "start": "2026-11-28T14:00:00Z",
-    "tier": "wildcard",
-    "why": "Game 4 of the world championship match in Geneva, drawn in 34 moves; play started at 9:00 AM New York time and streamed free on YouTube.",
-    "watchKeys": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "manual-snooker-uk-2026-d1",
+    "id": "manual-snooker-uk-2026-r2",
     "sport": "snooker",
     "league": "UK Championship",
-    "title": "UK Championship, first day (York)",
-    "start": "2026-11-28T13:00:00Z",
+    "title": "UK Championship, round two (York)",
+    "start": "2026-12-02T13:00:00Z",
     "tier": "wildcard",
-    "why": "The UK Championship opens at the York Barbican, running to 6 December, with sessions at 1 PM and 7 PM UK time (8 AM and 2 PM New York); US broadcaster not confirmed."
-  },
-  {
-    "id": "manual-chess-wcc-2026-g5",
-    "sport": "chess",
-    "league": "FIDE World Championship",
-    "title": "Gukesh v Sindarov, Game 5",
-    "start": "2026-11-29T14:00:00Z",
-    "tier": "wildcard",
-    "why": "Game 5 of the world championship match in Geneva, scheduled for Sunday 29 November at 9:00 AM New York time; streams free on YouTube.",
-    "watchKeys": [
-      "youtube"
-    ]
+    "why": "Round two starts at the York Barbican at 1 PM UK time (8 AM New York), including Mark Selby v Chang Bingyu and Mark Williams v Kyren Wilson; US broadcaster not confirmed."
   }
 ]
