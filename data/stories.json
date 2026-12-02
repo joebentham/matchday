@@ -8,43 +8,35 @@
     "spoiler": false
   },
   {
-    "text": "Tom Banton captains England in the final T20I against Australia on Wednesday, with 19-year-old Thomas Rew set to make his debut after England clinched the series.",
+    "text": "England lost the fifth T20I in Canberra by 33 runs, but had already won the five-match series 3-2; Thomas Rew made his debut.",
     "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket",
-    "source": "Sky Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Qualifiers Matthew Selt, Tom Ford and Michael Holt all lost in the UK Championship last 32, with Barry Hawkins whitewashing Ford 6-0 at York Barbican.",
-    "sport": "Snooker",
-    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
+    "url": "https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_2026–27",
     "source": "Wikipedia",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Jannik Sinner will miss the 2027 Australian Open after knee surgery, while Italy beat Spain in the Davis Cup final in Bologna.",
+    "text": "Kimi Antonelli and Mercedes are already world champions, so the Abu Dhabi Grand Prix on Sunday at 8:00 AM New York time closes the season.",
+    "sport": "Formula 1",
+    "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
+    "source": "Wikipedia",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Italy beat Spain 2-1 in the Davis Cup final in Bologna, becoming the first nation since the United States in 1968-1972 to win four straight titles.",
     "sport": "Tennis",
-    "url": "https://www.skysports.com/tennis",
-    "source": "Sky Sports",
+    "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals",
+    "source": "Wikipedia",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Mark Selby, Mark Williams, Kyren Wilson and Chang Bingyu are into round two of the UK Championship, which starts Wednesday at 1 PM UK time in York.",
+    "text": "At the UK Championship in York, Ding Junhui and Wu Yize both won last-32 matches 6-5, and Barry Hawkins whitewashed Tom Ford.",
     "sport": "Snooker",
-    "url": "https://www.skysports.com/more-sports/snooker/news/13617423/uk-championship-snooker-2026-draw-and-results-ronnie-osullivan-mark-allen-judd-trump-and-mark-williams-among-players-at-york-barbican",
-    "source": "Sky Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The F1 season ends with the Abu Dhabi Grand Prix on Sunday, with Kimi Antonelli already world champion and Mercedes already constructors' champions.",
-    "sport": "Formula 1",
-    "url": "https://www.skysports.com/f1",
-    "source": "Sky Sports",
-    "kind": "event",
+    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
+    "source": "Wikipedia",
+    "kind": "story",
     "spoiler": false
   }
 ]

@@ -1,19 +1,18 @@
 {
-  "date": "2026-12-01",
-  "headline": "No Tier 1 games today; the big ones come Wednesday with England's T20I finale in Canberra at 3:15 AM and Arsenal at Brentford at 3:15 PM.",
+  "date": "2026-12-02",
+  "headline": "Arsenal visit Brentford at 3:15 PM today, with Game 7 of the world chess championship free on Lichess at 9:00 AM.",
   "today": [
-    "11:00 AM: London Chess Classic, Round 6, Lichess",
-    "3:00 PM: Ipswich Town at Coventry City, English football, Hulu Live",
-    "7:30 PM: Sharks at Devils, NHL, ESPN+/Hulu Live",
-    "8:00 PM: Avalanche at Bruins, NHL, Hulu Live"
+    "9:00 AM: Gukesh v Sindarov, world chess championship Game 7, Lichess",
+    "3:15 PM: Arsenal at Brentford, Premier League, Peacock",
+    "8:00 AM: UK Championship round two, York, US broadcaster TBC"
   ],
   "recaps": [
     {
-      "text": "Sindarov beat Gukesh in 25 moves in Game 6 of the world chess championship, winning Games 5 and 6 to lead 4-2; today is a rest day."
+      "text": "England lost the fifth T20I in Canberra by 33 runs, with Tom Banton captaining and Thomas Rew debuting, but had already won the series 3-2."
     },
     {
-      "text": "At the UK Championship in York, Ronnie O'Sullivan beat Jack Lisowski 6-4 and Ding Junhui edged Ali Carter 6-5 in the last 32."
+      "text": "Sindarov leads Gukesh 4-2 after winning Games 5 and 6 of the world chess championship in Cologny, near Geneva."
     }
   ],
-  "lookAhead": "Wednesday has England's fifth T20I (3:15 AM) and Arsenal at Brentford (3:15 PM); Saturday brings Liverpool v Chelsea (7:30 AM) and England v Ukraine (12:30 PM); Sunday has Arsenal at Tottenham (11:30 AM) and the Abu Dhabi GP (8:00 AM)."
+  "lookAhead": "Thursday has Chiefs at Rams on Prime Video (8:15 PM); Saturday brings Liverpool v Chelsea (7:30 AM) and England v Ukraine (12:30 PM); Sunday has the Abu Dhabi GP (8:00 AM)."
 }
