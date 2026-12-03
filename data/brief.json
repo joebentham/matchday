@@ -1,18 +1,19 @@
 {
-  "date": "2026-12-02",
-  "headline": "Arsenal visit Brentford at 3:15 PM today, with Game 7 of the world chess championship free on Lichess at 9:00 AM.",
+  "date": "2026-12-03",
+  "headline": "Game 8 of the world chess championship is free on Lichess at 9:00 AM, and Chiefs at Rams is on Prime Video tonight at 8:15 PM.",
   "today": [
-    "9:00 AM: Gukesh v Sindarov, world chess championship Game 7, Lichess",
-    "3:15 PM: Arsenal at Brentford, Premier League, Peacock",
-    "8:00 AM: UK Championship round two, York, US broadcaster TBC"
+    "9:00 AM: Gukesh v Sindarov, world chess championship Game 8, Lichess",
+    "8:15 PM: Kansas City Chiefs at Los Angeles Rams, Thursday Night Football, Prime Video"
   ],
   "recaps": [
     {
-      "text": "England lost the fifth T20I in Canberra by 33 runs, with Tom Banton captaining and Thomas Rew debuting, but had already won the series 3-2."
+      "text": "Arsenal's trip to Brentford finished 1-1.",
+      "spoiler": true,
+      "label": "Arsenal result"
     },
     {
-      "text": "Sindarov leads Gukesh 4-2 after winning Games 5 and 6 of the world chess championship in Cologny, near Geneva."
+      "text": "Game 7 of the world chess championship was a 48-move draw, so Sindarov leads Gukesh 4.5-2.5 after seven games."
     }
   ],
-  "lookAhead": "Thursday has Chiefs at Rams on Prime Video (8:15 PM); Saturday brings Liverpool v Chelsea (7:30 AM) and England v Ukraine (12:30 PM); Sunday has the Abu Dhabi GP (8:00 AM)."
+  "lookAhead": "Saturday brings Liverpool at Chelsea (7:30 AM), Abu Dhabi GP qualifying (9:00 AM) and the SEC Championship (4:00 PM); Sunday has the Abu Dhabi GP race (8:00 AM) and the north London derby (11:30 AM)."
 }

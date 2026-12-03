@@ -1,30 +1,27 @@
 {
-  "cricket-1528710": {
-    "why": "Fifth and final T20I of the tour at Manuka Oval in Canberra, 3:15 AM New York time Wednesday; Tom Banton captained England and Thomas Rew made his debut."
-  },
   "soccer-401878750": {
-    "why": "Arsenal visit Brentford in the Premier League, 3:15 PM New York time on Wednesday 2 December."
-  },
-  "soccer-401930339": {
-    "why": "England host Ukraine in an international friendly, 12:30 PM New York time on Saturday 5 December."
+    "why": "Arsenal's Premier League trip to Brentford, played Wednesday 2 December."
   },
   "soccer-401879209": {
     "why": "Arsenal visit Tottenham Hotspur in the north London derby, 11:30 AM New York time on Sunday 6 December."
   },
-  "chess-OZYNuhhF": {
+  "soccer-401915367": {
+    "why": "Real Madrid visit Arsenal in the Champions League at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
+  },
+  "chess-K9grUNXr": {
     "tier": "wildcard",
-    "why": "Game 7 of the world championship near Geneva, with Sindarov leading Gukesh 4-2 after winning Games 5 and 6; free on Lichess at 9:00 AM New York time."
+    "why": "Game 8 of the world championship near Geneva, with Sindarov leading Gukesh 4.5-2.5 and Gukesh on White; free on Lichess at 9:00 AM New York time."
   },
   "football-401873096": {
     "tier": "marquee",
-    "why": "Thursday Night Football on Prime Video, Chiefs at Rams, 8:15 PM New York time."
+    "why": "Thursday Night Football on Prime Video: the Rams, on a five-game win streak, host the Chiefs at 8:15 PM New York time."
   },
   "soccer-401879213": {
     "tier": "marquee",
-    "why": "Liverpool host Chelsea in the Premier League's early Saturday kick-off, 7:30 AM New York time."
+    "why": "Liverpool visit Chelsea at Stamford Bridge in the Premier League's early Saturday kick-off, 7:30 AM New York time."
   },
   "football-401869545": {
     "tier": "marquee",
-    "why": "Texas play Georgia in the SEC Championship game, 4:00 PM New York time on Saturday 5 December."
+    "why": "Texas play Georgia in the SEC Championship game at Mercedes-Benz Stadium, 4:00 PM New York time on Saturday 5 December."
   }
 }

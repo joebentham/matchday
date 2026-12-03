@@ -1,6 +1,6 @@
 [
   {
-    "text": "Javokhir Sindarov leads Gukesh 4-2 in the world chess championship after winning Games 5 and 6, with Game 7 on Wednesday at 9:00 AM New York time.",
+    "text": "Javokhir Sindarov leads Gukesh 4.5-2.5 after Game 7 was drawn; he needs 7.5 points to win, and Game 8 is Thursday at 9:00 AM New York time.",
     "sport": "Chess",
     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
     "source": "Wikipedia",
@@ -8,15 +8,15 @@
     "spoiler": false
   },
   {
-    "text": "England lost the fifth T20I in Canberra by 33 runs, but had already won the five-match series 3-2; Thomas Rew made his debut.",
-    "sport": "Cricket",
-    "url": "https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_2026–27",
+    "text": "At the UK Championship in York, defending champion Mark Selby lost 6-4 to Chang Bingyu in the last 16, while Ronnie O'Sullivan beat Neil Robertson 6-3.",
+    "sport": "Snooker",
+    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
     "source": "Wikipedia",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Kimi Antonelli and Mercedes are already world champions, so the Abu Dhabi Grand Prix on Sunday at 8:00 AM New York time closes the season.",
+    "text": "Kimi Antonelli and Mercedes have already clinched both titles, so the Abu Dhabi Grand Prix, with the race on Sunday at 8:00 AM New York time, is the season's final round.",
     "sport": "Formula 1",
     "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
     "source": "Wikipedia",
@@ -24,18 +24,18 @@
     "spoiler": false
   },
   {
-    "text": "Italy beat Spain 2-1 in the Davis Cup final in Bologna, becoming the first nation since the United States in 1968-1972 to win four straight titles.",
-    "sport": "Tennis",
-    "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals",
-    "source": "Wikipedia",
-    "kind": "story",
+    "text": "Israel Adesanya, on a four-fight losing run, faces Shara Magomedov in a five-round main event in Riyadh on Saturday, streaming on Paramount+.",
+    "sport": "MMA",
+    "url": "https://www.fightmag.com/adesanya-vs-magomedov-headlines-ufc-fight-night-in-riyadh-in-december/",
+    "source": "Fightmag",
+    "kind": "event",
     "spoiler": false
   },
   {
-    "text": "At the UK Championship in York, Ding Junhui and Wu Yize both won last-32 matches 6-5, and Barry Hawkins whitewashed Tom Ford.",
-    "sport": "Snooker",
-    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
-    "source": "Wikipedia",
+    "text": "The Rams bring a five-game win streak into Thursday night against the Chiefs, who lost 13-10 at Buffalo last week on a last-second field goal.",
+    "sport": "NFL",
+    "url": "https://www.therams.com/news/first-look-rams-back-in-primetime-hosting-chiefs-on-thursday-night-football-in-week-13-2026",
+    "source": "Los Angeles Rams",
     "kind": "story",
     "spoiler": false
   }
