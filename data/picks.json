@@ -1,20 +1,13 @@
 {
-  "soccer-401878750": {
-    "why": "Arsenal's Premier League trip to Brentford, played Wednesday 2 December."
-  },
   "soccer-401879209": {
     "why": "Arsenal visit Tottenham Hotspur in the north London derby, 11:30 AM New York time on Sunday 6 December."
   },
   "soccer-401915367": {
     "why": "Real Madrid visit Arsenal in the Champions League at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
   },
-  "chess-K9grUNXr": {
+  "chess-gBI5kKDi": {
     "tier": "wildcard",
-    "why": "Game 8 of the world championship near Geneva, with Sindarov leading Gukesh 4.5-2.5 and Gukesh on White; free on Lichess at 9:00 AM New York time."
-  },
-  "football-401873096": {
-    "tier": "marquee",
-    "why": "Thursday Night Football on Prime Video: the Rams, on a five-game win streak, host the Chiefs at 8:15 PM New York time."
+    "why": "Game 9 of the world championship, with Sindarov leading Gukesh 5-3 after Game 8 was drawn; free on Lichess at 9:00 AM New York time."
   },
   "soccer-401879213": {
     "tier": "marquee",
@@ -23,5 +16,13 @@
   "football-401869545": {
     "tier": "marquee",
     "why": "Texas play Georgia in the SEC Championship game at Mercedes-Benz Stadium, 4:00 PM New York time on Saturday 5 December."
+  },
+  "mma-600062700": {
+    "tier": "wildcard",
+    "why": "Israel Adesanya headlines UFC Fight Night in Riyadh; main card 1:00 PM New York time, all on Paramount+."
+  },
+  "soccer-401915285": {
+    "tier": "marquee",
+    "why": "Manchester City visit Barcelona in the Champions League at 3:00 PM New York time on Tuesday 8 December, on Paramount+."
   }
 }

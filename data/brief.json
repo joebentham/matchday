@@ -1,19 +1,13 @@
 {
-  "date": "2026-12-03",
-  "headline": "Game 8 of the world chess championship is free on Lichess at 9:00 AM, and Chiefs at Rams is on Prime Video tonight at 8:15 PM.",
+  "date": "2026-12-04",
+  "headline": "Game 9 of the world chess championship is free on Lichess at 9:00 AM, and Saturday brings Liverpool at Chelsea, the SEC Championship and UFC Riyadh.",
   "today": [
-    "9:00 AM: Gukesh v Sindarov, world chess championship Game 8, Lichess",
-    "8:15 PM: Kansas City Chiefs at Los Angeles Rams, Thursday Night Football, Prime Video"
+    "9:00 AM: Gukesh v Sindarov, world chess championship Game 9, Lichess",
+    "10:46 AM: Hero World Challenge final round, Peacock/Hulu Live"
   ],
   "recaps": [
-    {
-      "text": "Arsenal's trip to Brentford finished 1-1.",
-      "spoiler": true,
-      "label": "Arsenal result"
-    },
-    {
-      "text": "Game 7 of the world chess championship was a 48-move draw, so Sindarov leads Gukesh 4.5-2.5 after seven games."
-    }
+    {"text": "Arsenal's trip to Brentford finished 1-1.", "spoiler": true, "label": "Arsenal result"},
+    {"text": "Game 8 of the world chess championship was a 41-move draw, so Sindarov leads Gukesh 5-3 with six games to play."}
   ],
-  "lookAhead": "Saturday brings Liverpool at Chelsea (7:30 AM), Abu Dhabi GP qualifying (9:00 AM) and the SEC Championship (4:00 PM); Sunday has the Abu Dhabi GP race (8:00 AM) and the north London derby (11:30 AM)."
+  "lookAhead": "Saturday has Liverpool at Chelsea (7:30 AM), Abu Dhabi GP qualifying (9:00 AM) and the SEC Championship (4:00 PM); Sunday has the Abu Dhabi GP race (8:00 AM) and the north London derby (11:30 AM)."
 }
