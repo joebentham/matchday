@@ -1,13 +1,20 @@
 {
-  "date": "2026-12-04",
-  "headline": "Game 9 of the world chess championship is free on Lichess at 9:00 AM, and Saturday brings Liverpool at Chelsea, the SEC Championship and UFC Riyadh.",
+  "date": "2026-12-05",
+  "headline": "Saturday has Liverpool at Chelsea at 7:30 AM, Abu Dhabi GP qualifying at 9:00 AM, UFC Riyadh and the final SEC Championship game, with the north London derby on Sunday.",
   "today": [
-    "9:00 AM: Gukesh v Sindarov, world chess championship Game 9, Lichess",
-    "10:46 AM: Hero World Challenge final round, Peacock/Hulu Live"
+    "7:30 AM: Liverpool at Chelsea, Peacock",
+    "9:00 AM: Abu Dhabi Grand Prix qualifying, Apple TV",
+    "11:11 AM: Hero World Challenge final round, Peacock/Hulu Live",
+    "1:00 PM: UFC Fight Night in Riyadh, main card, Paramount+",
+    "4:00 PM: Texas v Georgia, SEC Championship, Hulu Live"
   ],
   "recaps": [
-    {"text": "Arsenal's trip to Brentford finished 1-1.", "spoiler": true, "label": "Arsenal result"},
-    {"text": "Game 8 of the world chess championship was a 41-move draw, so Sindarov leads Gukesh 5-3 with six games to play."}
+    {
+      "text": "Game 9 of the world chess championship was a 41-move draw, so Sindarov leads Gukesh 5½-3½."
+    },
+    {
+      "text": "In the UK Championship quarter-finals Chang Bingyu beat Mark Williams 6-0, Judd Trump beat Ronnie O'Sullivan 6-4, Wu Yize beat Shaun Murphy 6-2 and Zhang Anda beat Mark Allen 6-4."
+    }
   ],
-  "lookAhead": "Saturday has Liverpool at Chelsea (7:30 AM), Abu Dhabi GP qualifying (9:00 AM) and the SEC Championship (4:00 PM); Sunday has the Abu Dhabi GP race (8:00 AM) and the north London derby (11:30 AM)."
+  "lookAhead": "Sunday has the Abu Dhabi GP race (8:00 AM), chess Game 10 (9:00 AM) and the north London derby (11:30 AM), then Real Madrid visit Arsenal on Wednesday at 3:00 PM."
 }

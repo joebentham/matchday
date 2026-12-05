@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "manual-pdc-worlds-opening-2026-12-11",
+    "sport": "darts",
+    "league": "PDC World Championship",
+    "title": "PDC World Championship opens at Alexandra Palace",
+    "start": "2026-12-11T19:00:00Z",
+    "timeTbc": true,
+    "tier": "wildcard",
+    "why": "The World Darts Championship opens on 11 December in the Great Hall for the first time; session time to be confirmed."
+  }
+]

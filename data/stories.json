@@ -1,7 +1,42 @@
 [
-  {"text": "Javokhir Sindarov leads Gukesh 5-3 after Game 8 was a 41-move draw, and needs 2.5 points from the last six games to win the title.", "sport": "Chess", "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026", "source": "Wikipedia", "kind": "event", "spoiler": false},
-  {"text": "Defending champion Mark Selby lost 6-4 to Chang Bingyu in the UK Championship last 16, and the final in York is on Sunday.", "sport": "Snooker", "url": "https://en.wikipedia.org/wiki/2026_UK_Championship", "source": "Wikipedia", "kind": "story", "spoiler": false},
-  {"text": "Kimi Antonelli is already world champion, so the Abu Dhabi Grand Prix on Sunday at 8:00 AM New York time closes the season with Haas and Audi fighting over seventh.", "sport": "Formula 1", "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7", "source": "Formula 1", "kind": "event", "spoiler": false},
-  {"text": "The PDC World Championship opens at Alexandra Palace on 11 December, moving to the 5,200-seat Great Hall, with Luke Littler chasing a third straight title.", "sport": "Darts", "url": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time", "source": "Sky Sports", "kind": "event", "spoiler": false},
-  {"text": "Israel Adesanya headlines UFC Fight Night in Riyadh on Saturday, with the main card at 1:00 PM New York time on Paramount+.", "sport": "MMA", "url": "https://www.fightmag.com/adesanya-vs-magomedov-headlines-ufc-fight-night-in-riyadh-in-december/", "source": "Fightmag", "kind": "event", "spoiler": false}
+  {
+    "text": "Javokhir Sindarov leads Gukesh 5½-3½ after three straight draws and needs 2 more points from the remaining games to win the world title.",
+    "sport": "Chess",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+    "source": "Wikipedia",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Chang Bingyu, who knocked out defending champion Mark Selby, whitewashed Mark Williams 6-0 in the UK Championship quarter-finals; the final in York is Sunday.",
+    "sport": "Snooker",
+    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
+    "source": "Wikipedia",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Kimi Antonelli is already world champion, so the Abu Dhabi Grand Prix on Sunday at 8:00 AM New York time is a season finale with the F2 title also decided.",
+    "sport": "Formula 1",
+    "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
+    "source": "Formula 1",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "The PDC World Championship starts at Alexandra Palace on 11 December, in the bigger Great Hall for the first time, with Luke Littler defending and a Sunday final on 3 January.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time",
+    "source": "Sky Sports",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Georgia and Texas meet in the 35th and final SEC Championship game on Saturday, with Georgia, ranked No. 1, a near 10-point favorite.",
+    "sport": "College football",
+    "url": "https://www.kctv5.com/2026/11/30/georgia-texas-meet-final-sec-championship-with-playoff-stakes-history-line/",
+    "source": "AP via KCTV5",
+    "kind": "event",
+    "spoiler": false
+  }
 ]
