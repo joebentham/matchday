@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-05",
-  "headline": "Saturday has Liverpool at Chelsea at 7:30 AM, Abu Dhabi GP qualifying at 9:00 AM, UFC Riyadh and the final SEC Championship game, with the north London derby on Sunday.",
+  "date": "2026-12-06",
+  "headline": "Sunday has the Abu Dhabi Grand Prix finale at 8:00 AM and the north London derby at 11:30 AM, then Real Madrid visit Arsenal on Wednesday.",
   "today": [
-    "7:30 AM: Liverpool at Chelsea, Peacock",
-    "9:00 AM: Abu Dhabi Grand Prix qualifying, Apple TV",
-    "11:11 AM: Hero World Challenge final round, Peacock/Hulu Live",
-    "1:00 PM: UFC Fight Night in Riyadh, main card, Paramount+",
-    "4:00 PM: Texas v Georgia, SEC Championship, Hulu Live"
+    "8:00 AM: Abu Dhabi Grand Prix, Apple TV",
+    "9:00 AM: Chess world championship Game 10, Lichess",
+    "11:30 AM: Arsenal at Tottenham Hotspur, Peacock/Hulu Live",
+    "UK Championship snooker final, Trump v Wu Yize at York, time TBC"
   ],
   "recaps": [
     {
-      "text": "Game 9 of the world chess championship was a 41-move draw, so Sindarov leads Gukesh 5½-3½."
+      "text": "Isack Hadjar took his first Formula 1 pole for the Abu Dhabi Grand Prix, with Kimi Antonelli and George Russell behind him."
     },
     {
-      "text": "In the UK Championship quarter-finals Chang Bingyu beat Mark Williams 6-0, Judd Trump beat Ronnie O'Sullivan 6-4, Wu Yize beat Shaun Murphy 6-2 and Zhang Anda beat Mark Allen 6-4."
+      "text": "UK Championship semi-finals: Judd Trump beat Chang Bingyu 6-4 and Wu Yize beat Zhang Anda 6-4, so Trump and Wu meet in Sunday's final."
     }
   ],
-  "lookAhead": "Sunday has the Abu Dhabi GP race (8:00 AM), chess Game 10 (9:00 AM) and the north London derby (11:30 AM), then Real Madrid visit Arsenal on Wednesday at 3:00 PM."
+  "lookAhead": "Manchester City visit Barcelona on Tuesday at 3:00 PM, Real Madrid visit Arsenal on Wednesday at 3:00 PM, the PDC World Championship opens on Friday and UFC 335 is Saturday night."
 }

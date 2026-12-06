@@ -1,42 +1,8 @@
 [
-  {
-    "text": "Javokhir Sindarov leads Gukesh 5½-3½ after three straight draws and needs 2 more points from the remaining games to win the world title.",
-    "sport": "Chess",
-    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
-    "source": "Wikipedia",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Chang Bingyu, who knocked out defending champion Mark Selby, whitewashed Mark Williams 6-0 in the UK Championship quarter-finals; the final in York is Sunday.",
-    "sport": "Snooker",
-    "url": "https://en.wikipedia.org/wiki/2026_UK_Championship",
-    "source": "Wikipedia",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Kimi Antonelli is already world champion, so the Abu Dhabi Grand Prix on Sunday at 8:00 AM New York time is a season finale with the F2 title also decided.",
-    "sport": "Formula 1",
-    "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
-    "source": "Formula 1",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The PDC World Championship starts at Alexandra Palace on 11 December, in the bigger Great Hall for the first time, with Luke Littler defending and a Sunday final on 3 January.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time",
-    "source": "Sky Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Georgia and Texas meet in the 35th and final SEC Championship game on Saturday, with Georgia, ranked No. 1, a near 10-point favorite.",
-    "sport": "College football",
-    "url": "https://www.kctv5.com/2026/11/30/georgia-texas-meet-final-sec-championship-with-playoff-stakes-history-line/",
-    "source": "AP via KCTV5",
-    "kind": "event",
-    "spoiler": false
-  }
+  {"text":"Judd Trump and Wu Yize, newly world number one, meet in the UK Championship final at York Barbican today, a best-of-19 over two sessions.","sport":"Snooker","url":"https://en.wikipedia.org/wiki/2026_UK_Championship","source":"Wikipedia","kind":"event","spoiler":false},
+  {"text":"Javokhir Sindarov led Gukesh 5½-3½ after nine games of the world chess championship and needs two more points to win; Game 10 is today.","sport":"Chess","url":"https://en.wikipedia.org/wiki/World_Chess_Championship_2026","source":"Wikipedia","kind":"event","spoiler":false},
+  {"text":"Isack Hadjar took his first F1 pole for the Abu Dhabi finale, with champion Kimi Antonelli and George Russell behind him; lights out at 8:00 AM New York time.","sport":"Formula 1","url":"https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7","source":"Formula 1","kind":"event","spoiler":false},
+  {"text":"The PDC World Championship starts at Alexandra Palace on 11 December, in the bigger Great Hall for the first time, with Luke Littler defending and a Sunday final on 3 January.","sport":"Darts","url":"https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time","source":"Sky Sports","kind":"event","spoiler":false},
+  {"text":"Charles Oliveira defends the BMF title against Diego Lopes, making his lightweight debut, at UFC 335 in Las Vegas on 12 December, with Pereira v Pavlovich as co-main.","sport":"MMA","url":"https://en.wikipedia.org/wiki/UFC_335","source":"Wikipedia","kind":"event","spoiler":false},
+  {"text":"The Jets, 4-8 after a 23-12 win at Miami on 29 November, host the 8-3 Broncos on 13 December while chasing a first playoff place in 15 years.","sport":"NFL","url":"https://en.wikipedia.org/wiki/2026_New_York_Jets_season","source":"Wikipedia","kind":"story","spoiler":false}
 ]
