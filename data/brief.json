@@ -1,19 +1,25 @@
 {
-  "date": "2026-12-06",
-  "headline": "Sunday has the Abu Dhabi Grand Prix finale at 8:00 AM and the north London derby at 11:30 AM, then Real Madrid visit Arsenal on Wednesday.",
+  "date": "2026-12-07",
+  "headline": "Sindarov leads Gukesh 6-4 going into Game 11 of the world chess championship at 9:00 AM, with Manchester City at Barcelona tomorrow.",
   "today": [
-    "8:00 AM: Abu Dhabi Grand Prix, Apple TV",
-    "9:00 AM: Chess world championship Game 10, Lichess",
-    "11:30 AM: Arsenal at Tottenham Hotspur, Peacock/Hulu Live",
-    "UK Championship snooker final, Trump v Wu Yize at York, time TBC"
+    "9:00 AM: Chess world championship Game 11, Gukesh v Sindarov, Lichess",
+    "8:15 PM: Dallas Cowboys at Seattle Seahawks, Monday Night Football, Hulu Live"
   ],
   "recaps": [
     {
-      "text": "Isack Hadjar took his first Formula 1 pole for the Abu Dhabi Grand Prix, with Kimi Antonelli and George Russell behind him."
+      "text": "Max Verstappen won the Abu Dhabi Grand Prix from Oscar Piastri after passing him on the penultimate lap, with Kimi Antonelli third."
     },
     {
-      "text": "UK Championship semi-finals: Judd Trump beat Chang Bingyu 6-4 and Wu Yize beat Zhang Anda 6-4, so Trump and Wu meet in Sunday's final."
+      "text": "Judd Trump beat world champion Wu Yize 10-6 in the UK Championship final at York, his third title in the event."
+    },
+    {
+      "text": "Gukesh and Sindarov drew Game 10 in 43 moves after Gukesh missed a winning chance, leaving Sindarov 6-4 up with four games left."
+    },
+    {
+      "text": "Tottenham 1-1 Arsenal in the north London derby.",
+      "spoiler": true,
+      "label": "Arsenal result"
     }
   ],
-  "lookAhead": "Manchester City visit Barcelona on Tuesday at 3:00 PM, Real Madrid visit Arsenal on Wednesday at 3:00 PM, the PDC World Championship opens on Friday and UFC 335 is Saturday night."
+  "lookAhead": "Manchester City visit Barcelona on Tuesday, Real Madrid visit Arsenal on Wednesday, the PDC World Championship opens on Friday at 2:00 PM, and the Jets host the Broncos and UFC 335 follows at the weekend."
 }

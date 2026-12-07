@@ -1,20 +1,23 @@
 {
-  "soccer-401879209": {
-    "why": "Arsenal visit Tottenham Hotspur in the north London derby, 11:30 AM New York time on Sunday 6 December."
-  },
   "soccer-401915367": {
-    "why": "Real Madrid visit Arsenal in the Champions League at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
+    "why": "Real Madrid, first in the 36-team league phase on 15 points, visit the Emirates in the Champions League at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
+  },
+  "soccer-401878746": {
+    "why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."
+  },
+  "football-401873112": {
+    "why": "The 4-8 Jets host the Broncos, 9-3 and favored by 3.5 points, at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."
   },
   "chess-bAU22Apj": {
     "tier": "wildcard",
-    "why": "Game 11 of the world championship, free on Lichess at 9:00 AM New York time; Sindarov led Gukesh 5½-3½ after nine games and needs two more points."
+    "why": "Game 11 of the world championship, free on Lichess at 9:00 AM New York time; Sindarov leads Gukesh 6-4 and needs 1.5 more points."
   },
   "soccer-401915285": {
     "tier": "marquee",
-    "why": "Manchester City visit Barcelona in the Champions League at 3:00 PM New York time on Tuesday 8 December, on Paramount+."
+    "why": "Manchester City visit Barcelona in the Champions League at 3:00 PM New York time on Tuesday 8 December, on Paramount+; Barcelona have won all three of their Camp Nou meetings with City."
   },
   "mma-600061401": {
     "tier": "wildcard",
-    "why": "UFC 335 in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main, on Paramount+."
+    "why": "UFC 335 in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday, on Paramount+."
   }
 }
