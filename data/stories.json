@@ -1,14 +1,38 @@
 [
  {
-  "text": "Gukesh won Game 11 with Black after Sindarov missed a draw, cutting his lead to 6-5, and Game 12 is today at 9:00 AM New York time.",
+  "text": "Sindarov beat Gukesh in Game 12 with a queen sacrifice to lead the world chess championship 7-5, needing only a draw from the last two games.",
   "sport": "Chess",
-  "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
-  "source": "FIDE",
+  "url": "https://chessbase.in/news/world-championship-2026-game-12-report",
+  "source": "ChessBase India",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Matt Dunstone beat Scotland's Grant Hardie 9-4 at the Goldline Open for a second Grand Slam title this season, with American Korey Dropkin filling in at second.",
+  "sport": "Curling",
+  "url": "https://www.cbc.ca/sports/olympics/winter/curling/grand-slam-of-curling-goldline-open-final-recap-9.7450539",
+  "source": "CBC Sports",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Kate Douglass finished the short-course world championships in Beijing with eight golds and nine world records.",
+  "sport": "Swimming",
+  "url": "https://sports.yahoo.com/olympics/articles/kate-douglass-finishes-short-course-114338457.html",
+  "source": "Yahoo Sports",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Defending champion Luke Littler opens the World Darts Championship against Christian Kist in the first session at Alexandra Palace on Friday, starting 2:00 PM New York time.",
+  "sport": "Darts",
+  "url": "https://www.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+  "source": "PDC",
   "kind": "event",
   "spoiler": false
  },
  {
-  "text": "MLB owners locked out the players at 12:01 a.m. on 2 December after the labor deal expired, freezing Mets transactions until a new agreement.",
+  "text": "The MLB lockout is a week old with no deal, and Mets transactions stay frozen while owners push a salary cap the players oppose.",
   "sport": "Baseball",
   "url": "https://www.amny.com/sports/mlb-lockout-mets-yankees-12-2-26/",
   "source": "amNY",
@@ -16,43 +40,19 @@
   "spoiler": false
  },
  {
-  "text": "The World Darts Championship opens at Alexandra Palace on Friday, with Luke Littler against Christian Kist expected around 4:30 PM New York time.",
-  "sport": "Darts",
-  "url": "https://www.sportinglife.com/darts/news/i-might-go-if-i-win-inside-20-minutes-luke-littler-says-its-unlikely-hell-be-able-to-go-and-watch-tyson-fury-v-anthony-joshua-in-cardiff/235795",
-  "source": "Sporting Life",
-  "kind": "event",
-  "spoiler": false
- },
- {
-  "text": "The women's World Cup giant slaloms at Tremblant, Canada, set for 5 and 6 December were cancelled because of a lack of snow.",
-  "sport": "Skiing",
-  "url": "https://www.snow-online.com/skimag/ski-world-cup-tremblant-2026-races-cancelled-due-to-lack-of-snow.htm",
-  "source": "Snow Online",
+  "text": "The Knicks take a five-game losing streak to Charlotte on Thursday, with the 5-16 Hornets also struggling.",
+  "sport": "Basketball",
+  "url": "https://hoopsnightly.com/games/2026-12-10-nyk-at-cha",
+  "source": "Hoops Nightly",
   "kind": "story",
   "spoiler": false
  },
  {
-  "text": "Charles Oliveira defends the BMF title against Diego Lopes in the main event of UFC 335 in Las Vegas on Saturday.",
+  "text": "Charles Oliveira defends the BMF title against Diego Lopes at UFC 335 in Las Vegas on Saturday, with the main card at 9:00 PM New York time.",
   "sport": "MMA",
-  "url": "https://cagesidepress.com/2026/10/03/charles-oliveira-vs-diego-lopes-bmf-title-fight-tops-ufc-335/",
-  "source": "Cageside Press",
+  "url": "https://www.forbes.com/sites/brianmazique/2026/12/08/charles-oliveira-is-defending-a-belt-at-ufc-335-that-isnt-a-world-title-against-a-man-making-his-lightweight-debut/",
+  "source": "Forbes",
   "kind": "event",
-  "spoiler": false
- },
- {
-  "text": "Judd Trump held off a late Wu fightback to beat world champion Wu Yize 10-6 and win a third UK Championship, while Wu still becomes world number one.",
-  "sport": "Snooker",
-  "url": "https://www.espn.com/snooker/story/_/id/50707469/judd-trump-wu-yize-uk-championship",
-  "source": "ESPN",
-  "kind": "story",
-  "spoiler": false
- },
- {
-  "text": "Scottie Scheffler shot 64 to win the Hero World Challenge by two strokes, while Tiger Woods finished last on his return after nearly 30 months away.",
-  "sport": "Golf",
-  "url": "https://www.skysports.com/golf/live-blog/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years",
-  "source": "Sky Sports",
-  "kind": "story",
   "spoiler": false
  }
 ]

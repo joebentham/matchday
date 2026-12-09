@@ -1,27 +1,26 @@
 {
   "soccer-401915367": {
-    "why": "Real Madrid, first in the 36-team league phase on 15 points, visit the Emirates in the Champions League at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
+    "why": "Real Madrid visit the Emirates for matchday six of the Champions League league phase at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
+  },
+  "cricket-1525670": {
+    "why": "England's first match of the South Africa tour is a warm-up against a Cricket South Africa Invitation XI at Kingsmead, Durban, starting 7:30 AM UK (2:30 AM New York) and running to 11 December; the US broadcaster is unconfirmed."
   },
   "soccer-401878746": {
     "why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."
   },
   "football-401873112": {
-    "why": "The 4-8 Jets host the Broncos at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."
+    "why": "The 4-8 Jets host the 9-3 Broncos at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."
   },
-  "chess-bAU22Apj": {
+  "chess-S4C6oJ1k": {
     "tier": "wildcard",
-    "why": "Game 11 of the world championship, which Gukesh won with Black to cut Sindarov's lead to 6-5 with three games left."
+    "why": "Game 13 of the world championship, free on Lichess at 9:00 AM New York time; Sindarov leads Gukesh 7-5 with two games left and needs only a draw from them to take the title."
   },
-  "soccer-401915285": {
-    "tier": "marquee",
-    "why": "Barcelona (12 points, fourth) host Manchester City (10 points, eighth) in the Champions League league phase at 3:00 PM New York time on Tuesday 8 December, on Paramount+."
+  "chess-MDkKXuQD": {
+    "tier": "wildcard",
+    "why": "Game 14, the last scheduled game of the world championship, free on Lichess at 9:00 AM New York time; Gukesh must win both remaining games to force a tiebreak."
   },
   "mma-600061401": {
     "tier": "wildcard",
-    "why": "UFC 335 in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday, on Paramount+."
-  },
-  "chess-vRbnvNEi": {
-    "tier": "wildcard",
-    "why": "Game 12 of the world championship, free on Lichess at 9:00 AM New York time; Gukesh has White and trails Sindarov 6-5 with three games left."
+    "why": "UFC 335 at T-Mobile Arena in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday 12 December, on Paramount+."
   }
 }

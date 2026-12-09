@@ -1,17 +1,20 @@
 {
-  "date": "2026-12-08",
-  "headline": "Gukesh, trailing Sindarov 6-5, has White in Game 12 of the world chess championship at 9:00 AM, with Manchester City at Barcelona at 3:00 PM.",
+  "date": "2026-12-09",
+  "headline": "Real Madrid visit Arsenal in the Champions League at 3:00 PM, and England began their South Africa tour overnight with a warm-up in Durban.",
   "today": [
-    "9:00 AM: Chess world championship Game 12, Gukesh v Sindarov, Lichess",
-    "3:00 PM: Barcelona v Manchester City, Champions League, Paramount+"
+    "3:00 PM: Real Madrid at Arsenal, Champions League, Paramount+",
+    "2:30 AM: England v CSA Invitation XI, tour warm-up day one in Durban (US broadcaster unconfirmed)"
   ],
   "recaps": [
     {
-      "text": "Gukesh beat Sindarov with Black in 68 moves in Game 11, his first win of the match, after Sindarov missed a draw at move 42 and erred again on move 54; Sindarov still leads 6-5."
+      "text": "Sindarov beat Gukesh with Black in 33 moves in Game 12 of the world chess championship, finishing with a queen sacrifice, and leads 7-5 with two games left."
     },
     {
-      "text": "Seattle beat Dallas 36-10 on Monday Night Football."
+      "text": "Barcelona beat Manchester City 2-1 at the Camp Nou, with Raphinha scoring the winner in the 78th minute after Haaland had equalised."
+    },
+    {
+      "text": "The Rangers lost 6-0 at Carolina, their third straight defeat."
     }
   ],
-  "lookAhead": "Real Madrid visit Arsenal on Wednesday, the PDC World Championship opens on Friday with Littler v Kist, and the Jets host the Broncos and UFC 335 is on Saturday night."
+  "lookAhead": "Games 13 and 14 of the chess final are Thursday and Friday at 9:00 AM, the PDC World Championship opens Friday, and Arsenal host Bournemouth, the Jets host the Broncos and UFC 335 follows through the weekend."
 }
