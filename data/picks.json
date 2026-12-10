@@ -1,26 +1,8 @@
 {
-  "soccer-401915367": {
-    "why": "Real Madrid visit the Emirates for matchday six of the Champions League league phase at 3:00 PM New York time on Wednesday 9 December, on Paramount+."
-  },
-  "cricket-1525670": {
-    "why": "England's first match of the South Africa tour is a warm-up against a Cricket South Africa Invitation XI at Kingsmead, Durban, starting 7:30 AM UK (2:30 AM New York) and running to 11 December; the US broadcaster is unconfirmed."
-  },
-  "soccer-401878746": {
-    "why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."
-  },
-  "football-401873112": {
-    "why": "The 4-8 Jets host the 9-3 Broncos at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."
-  },
-  "chess-S4C6oJ1k": {
-    "tier": "wildcard",
-    "why": "Game 13 of the world championship, free on Lichess at 9:00 AM New York time; Sindarov leads Gukesh 7-5 with two games left and needs only a draw from them to take the title."
-  },
-  "chess-MDkKXuQD": {
-    "tier": "wildcard",
-    "why": "Game 14, the last scheduled game of the world championship, free on Lichess at 9:00 AM New York time; Gukesh must win both remaining games to force a tiebreak."
-  },
-  "mma-600061401": {
-    "tier": "wildcard",
-    "why": "UFC 335 at T-Mobile Arena in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday 12 December, on Paramount+."
-  }
+  "soccer-401878746": {"why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."},
+  "football-401873112": {"why": "The 4-8 Jets, winners of their last two, host the 9-3 Broncos at MetLife Stadium at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."},
+  "cricket-1525671": {"why": "The first Test of England's three-match series in South Africa starts on 17 December, around 3:00 AM New York time; the US broadcaster is unconfirmed, usually Willow."},
+  "chess-S4C6oJ1k": {"tier": "wildcard", "why": "Game 13 of the world championship, free on Lichess at 9:00 AM New York time; Sindarov leads Gukesh 7-5 with two games left and needs only a draw to take the title."},
+  "chess-MDkKXuQD": {"tier": "wildcard", "why": "Game 14, the last scheduled game of the world championship, free on Lichess at 9:00 AM New York time on Friday 11 December; it is only live if Gukesh wins Game 13."},
+  "mma-600061401": {"tier": "wildcard", "why": "UFC 335 at T-Mobile Arena in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday 12 December, on Paramount+."}
 }

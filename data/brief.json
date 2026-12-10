@@ -1,20 +1,15 @@
 {
-  "date": "2026-12-09",
-  "headline": "Real Madrid visit Arsenal in the Champions League at 3:00 PM, and England began their South Africa tour overnight with a warm-up in Durban.",
+  "date": "2026-12-10",
+  "headline": "Game 13 of the world chess championship is live at 9:00 AM with Sindarov needing only a draw, and the Knicks visit Charlotte tonight.",
   "today": [
-    "3:00 PM: Real Madrid at Arsenal, Champions League, Paramount+",
-    "2:30 AM: England v CSA Invitation XI, tour warm-up day one in Durban (US broadcaster unconfirmed)"
+    "9:00 AM: Sindarov v Gukesh, world chess championship Game 13, Lichess",
+    "7:00 PM: New York Knicks at Charlotte Hornets, MSG Networks",
+    "England v CSA Invitation XI, tour warm-up day two in Durban (US broadcaster unconfirmed)"
   ],
   "recaps": [
-    {
-      "text": "Sindarov beat Gukesh with Black in 33 moves in Game 12 of the world chess championship, finishing with a queen sacrifice, and leads 7-5 with two games left."
-    },
-    {
-      "text": "Barcelona beat Manchester City 2-1 at the Camp Nou, with Raphinha scoring the winner in the 78th minute after Haaland had equalised."
-    },
-    {
-      "text": "The Rangers lost 6-0 at Carolina, their third straight defeat."
-    }
+    {"text": "Arsenal's Champions League result against Real Madrid is hidden.", "spoiler": true, "label": "Arsenal result"},
+    {"text": "Porto beat Liverpool 2-1 at Anfield, scoring twice in the last half hour with Borja Sainz's winner in the 89th minute."},
+    {"text": "England bowled the CSA Invitation XI out for 52 in Durban, Gus Atkinson taking 4-15, and closed day one on 232-6."}
   ],
-  "lookAhead": "Games 13 and 14 of the chess final are Thursday and Friday at 9:00 AM, the PDC World Championship opens Friday, and Arsenal host Bournemouth, the Jets host the Broncos and UFC 335 follows through the weekend."
+  "lookAhead": "Darts' World Championship opens Friday at 2:00 PM, UFC 335 headlines Saturday night, and Arsenal host Bournemouth and the Jets host the Broncos on Sunday."
 }
