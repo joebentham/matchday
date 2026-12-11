@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-10",
-  "headline": "Game 13 of the world chess championship is live at 9:00 AM with Sindarov needing only a draw, and the Knicks visit Charlotte tonight.",
+  "date": "2026-12-11",
+  "headline": "The World Darts Championship opens at 2:00 PM New York time with Luke Littler defending his title, and Chelsea visit Manchester City on Saturday.",
   "today": [
-    "9:00 AM: Sindarov v Gukesh, world chess championship Game 13, Lichess",
-    "7:00 PM: New York Knicks at Charlotte Hornets, MSG Networks",
-    "England v CSA Invitation XI, tour warm-up day two in Durban (US broadcaster unconfirmed)"
+    "2:00 PM: PDC World Darts Championship opening session, Littler v Kist third on the card, ESPN+ (US broadcaster unconfirmed)",
+    "7:00 PM: New York Rangers at Detroit Red Wings, NHL Network/MSG Networks",
+    "England v CSA Invitation XI, tour warm-up final day in Durban (US broadcaster unconfirmed)"
   ],
   "recaps": [
-    {"text": "Arsenal's Champions League result against Real Madrid is hidden.", "spoiler": true, "label": "Arsenal result"},
-    {"text": "Porto beat Liverpool 2-1 at Anfield, scoring twice in the last half hour with Borja Sainz's winner in the 89th minute."},
-    {"text": "England bowled the CSA Invitation XI out for 52 in Durban, Gus Atkinson taking 4-15, and closed day one on 232-6."}
+    {"text": "Javokhir Sindarov became world chess champion by drawing Game 13 in 69 moves in Geneva, winning the match 7.5-5.5 with one game to spare."},
+    {"text": "The Knicks beat the Hornets 114-103 in Charlotte, ending a five-game losing streak after trailing by 13, with Karl-Anthony Towns scoring 33."},
+    {"text": "England were all out for 369 in Durban, Jamie Smith and Liam Patterson-White retiring on 54 and 62, and the CSA Invitation XI closed day two on 60-3, trailing by 257."}
   ],
-  "lookAhead": "Darts' World Championship opens Friday at 2:00 PM, UFC 335 headlines Saturday night, and Arsenal host Bournemouth and the Jets host the Broncos on Sunday."
+  "lookAhead": "UFC 335 headlines Saturday night, Chelsea visit Manchester City at 12:30 PM Saturday, the Jets host the Broncos on Sunday, and England's first Test in South Africa starts on 17 December."
 }
