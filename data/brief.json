@@ -1,15 +1,23 @@
 {
-  "date": "2026-12-11",
-  "headline": "The World Darts Championship opens at 2:00 PM New York time with Luke Littler defending his title, and Chelsea visit Manchester City on Saturday.",
+  "date": "2026-12-12",
+  "headline": "Chelsea visit second-placed Manchester City at 12:30 PM, UFC 335 headlines Saturday night, and the Jets host the Broncos on Sunday.",
   "today": [
-    "2:00 PM: PDC World Darts Championship opening session, Littler v Kist third on the card, ESPN+ (US broadcaster unconfirmed)",
-    "7:00 PM: New York Rangers at Detroit Red Wings, NHL Network/MSG Networks",
-    "England v CSA Invitation XI, tour warm-up final day in Durban (US broadcaster unconfirmed)"
+    "10:00 AM: Wigan Athletic at Luton Town, League One, Paramount+",
+    "12:30 PM: Chelsea at Manchester City, Premier League, Peacock/Hulu Live",
+    "2:00 PM: PDC World Darts Championship evening session, Wade v Greaves third on, ESPN+ (US broadcaster unconfirmed)",
+    "8:30 PM: New York Knicks at Miami Heat, NBA, Hulu Live",
+    "9:00 PM: UFC 335 main card, Oliveira v Lopes for the BMF title, Paramount+"
   ],
   "recaps": [
-    {"text": "Javokhir Sindarov became world chess champion by drawing Game 13 in 69 moves in Geneva, winning the match 7.5-5.5 with one game to spare."},
-    {"text": "The Knicks beat the Hornets 114-103 in Charlotte, ending a five-game losing streak after trailing by 13, with Karl-Anthony Towns scoring 33."},
-    {"text": "England were all out for 369 in Durban, Jamie Smith and Liam Patterson-White retiring on 54 and 62, and the CSA Invitation XI closed day two on 60-3, trailing by 257."}
+    {
+      "text": "The Rangers beat the Red Wings 5-4 in overtime in Detroit, Will Cuylle scoring twice including the winner, after blowing a 4-0 lead."
+    },
+    {
+      "text": "Defending champion Luke Littler opened the World Darts Championship with a 3-0 win over Christian Kist."
+    },
+    {
+      "text": "England's tour warm-up against the CSA Invitation XI in Durban ended in a draw, with Ben Duckett and Emilio Gay both making fifties."
+    }
   ],
-  "lookAhead": "UFC 335 headlines Saturday night, Chelsea visit Manchester City at 12:30 PM Saturday, the Jets host the Broncos on Sunday, and England's first Test in South Africa starts on 17 December."
+  "lookAhead": "The Jets host the Broncos at 1:00 PM on Sunday, Arsenal's game is at 9:00 AM, and England's first Test in South Africa starts on 17 December."
 }

@@ -1,9 +1,58 @@
 [
- {"text":"Javokhir Sindarov, 21, is the new world chess champion and the first from Uzbekistan, drawing Game 13 to beat Gukesh 7.5-5.5 in Geneva.","sport":"Chess","url":"https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21","source":"Al Jazeera","kind":"story","spoiler":false},
- {"text":"The Knicks ended a five-game skid with a 114-103 win in Charlotte, Karl-Anthony Towns scoring 33 as they recovered from a 13-point deficit.","sport":"Basketball","url":"https://www.espn.com/nba/recap?gameId=401937107","source":"ESPN","kind":"story","spoiler":false},
- {"text":"Defending champion Luke Littler opens the World Darts Championship against Christian Kist on Friday, the third match of an opening session starting 2:00 PM New York time.","sport":"Darts","url":"https://help.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule","source":"PDC","kind":"event","spoiler":false},
- {"text":"Bai Yulu beat fellow world number one Wu Yize at the Snooker Shoot Out in Blackpool, where the second round is on Friday.","sport":"Snooker","url":"https://snookerhq.com/2026/12/11/2026-snooker-shoot-out","source":"SnookerHQ","kind":"story","spoiler":false},
- {"text":"Four men's teams were tied at the top of the Championship Pool at the Canadian Senior Curling Championships on Thursday afternoon.","sport":"Curling","url":"https://curling.ca/blog/2026/12/10/mens-field-in-lockstep-at-2026-canadian-senior-curling-championships","source":"Curling Canada","kind":"story","spoiler":false},
- {"text":"Charles Oliveira defends the BMF title against Diego Lopes at UFC 335 in Las Vegas on Saturday, with the main card at 9:00 PM New York time.","sport":"MMA","url":"https://www.forbes.com/sites/brianmazique/2026/12/08/charles-oliveira-is-defending-a-belt-at-ufc-335-that-isnt-a-world-title-against-a-man-making-his-lightweight-debut/","source":"Forbes","kind":"event","spoiler":false},
- {"text":"MLB owners and the players' union met on Thursday for the first time since the lockout began, with the owners insisting on a salary cap and another session planned for 17 December.","sport":"Baseball","url":"https://www.cbc.ca/sports/baseball/mlb/mlb-lockout-talks-resume-9.7454902","source":"CBC Sports","kind":"story","spoiler":false}
+ {
+  "text": "The Rangers beat the Red Wings 5-4 in overtime, Will Cuylle scoring twice, after holding a 4-0 lead that Detroit erased before Cuylle won it at 1:25 of the extra period.",
+  "sport": "Hockey",
+  "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026",
+  "source": "NHL.com",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Defending champion Luke Littler began his World Darts Championship defence with a 3-0 win over Christian Kist, averaging 102.10, and plays Maik Kuivenhoven or Adam Sevada next.",
+  "sport": "Darts",
+  "url": "https://skysports.com/darts/news/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist",
+  "source": "Sky Sports",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Beau Greaves faces seeded James Wade in the third match of Saturday's evening session at the World Darts Championship, which starts at 7:00 PM GMT.",
+  "sport": "Darts",
+  "url": "https://www.scotsman.com/sport/other-sport/today-at-the-world-darts-championship-2027-prize-money-full-saturday-order-of-play-tournament-schedule-trophy-how-to-watch-what-time-is-beau-greaves-playing-9499959",
+  "source": "The Scotsman",
+  "kind": "event",
+  "spoiler": false
+ },
+ {
+  "text": "Rei Sakamoto became the first Japanese player to reach the Next Gen ATP Finals semifinals and meets top seed Martin Landaluce in Reggio Calabria on Saturday.",
+  "sport": "Tennis",
+  "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html",
+  "source": "Tennis Majors",
+  "kind": "event",
+  "spoiler": false
+ },
+ {
+  "text": "Bai Yulu came back from 47-0 down to beat world champion Wu Yize at the Snooker Shoot Out in Blackpool, where the final is on Saturday.",
+  "sport": "Snooker",
+  "url": "https://www.tntsports.co.uk/snooker/alfie-burden-wu-yize-zhao-xintong-blackpool_sto23362943/story.shtml",
+  "source": "TNT Sports",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "Junior Tafa missed weight by 15.5 pounds for UFC 335, so his bout goes ahead at a 222-pound catchweight with 40 percent of his purse forfeited.",
+  "sport": "MMA",
+  "url": "https://bvmsports.com/2026/12/11/ufc-335-weigh-in-results-oliveira-lopes-make-weight-tafa-misses-by-15-5-pounds/",
+  "source": "BVM Sports",
+  "kind": "story",
+  "spoiler": false
+ },
+ {
+  "text": "England drew their Durban warm-up against a CSA Invitation XI, bowling the hosts out for 52 in the first innings, and open the Test series in Johannesburg on 17 December.",
+  "sport": "Cricket",
+  "url": "https://misryoum.com/gay-fifty-eases-finger-fears-durban-draw",
+  "source": "Misryoum",
+  "kind": "story",
+  "spoiler": false
+ }
 ]

@@ -1,7 +1,16 @@
 {
-  "soccer-401878746": {"why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."},
-  "football-401873112": {"why": "The 4-8 Jets, winners of their last two, host the 9-3 Broncos at MetLife Stadium at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."},
-  "cricket-1525671": {"why": "The first Test of England's three-match series in South Africa starts on 17 December, around 3:00 AM New York time; the US broadcaster is unconfirmed, usually Willow."},
-  "soccer-401878742": {"tier": "marquee", "why": "Second-placed Manchester City host seventh-placed Chelsea at the Etihad at 12:30 PM New York time on Saturday 12 December, on Peacock or NBC on Hulu Live."},
-  "mma-600061401": {"tier": "wildcard", "why": "UFC 335 at T-Mobile Arena in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday 12 December, on Paramount+."}
+  "soccer-401878746": {
+    "why": "AFC Bournemouth visit Arsenal in the Premier League at 9:00 AM New York time on Sunday 13 December, on Peacock or NBC/USA on Hulu Live."
+  },
+  "football-401873112": {
+    "why": "The 4-8 Jets, winners of their last two, host the 9-3 Broncos at MetLife Stadium at 1:00 PM New York time on Sunday 13 December, on CBS (Paramount+ or Hulu Live)."
+  },
+  "soccer-401878742": {
+    "tier": "marquee",
+    "why": "Second-placed Manchester City (27 points) host seventh-placed Chelsea (22) at the Etihad at 12:30 PM New York time on Saturday 12 December, on Peacock or NBC on Hulu Live."
+  },
+  "mma-600061401": {
+    "tier": "wildcard",
+    "why": "UFC 335 at T-Mobile Arena in Las Vegas has Charles Oliveira defending the BMF title against Diego Lopes, with Alex Pereira v Sergei Pavlovich as co-main; main card 9:00 PM New York time Saturday 12 December, on Paramount+."
+  }
 }
