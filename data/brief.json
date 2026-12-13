@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12",
-  "headline": "Chelsea visit second-placed Manchester City at 12:30 PM, UFC 335 headlines Saturday night, and the Jets host the Broncos on Sunday.",
+  "date": "2026-12-13",
+  "headline": "Arsenal host Bournemouth at 9:00 AM, the Jets host the Broncos at 1:00 PM, and Bills at Packers closes Sunday night.",
   "today": [
-    "10:00 AM: Wigan Athletic at Luton Town, League One, Paramount+",
-    "12:30 PM: Chelsea at Manchester City, Premier League, Peacock/Hulu Live",
-    "2:00 PM: PDC World Darts Championship evening session, Wade v Greaves third on, ESPN+ (US broadcaster unconfirmed)",
-    "8:30 PM: New York Knicks at Miami Heat, NBA, Hulu Live",
-    "9:00 PM: UFC 335 main card, Oliveira v Lopes for the BMF title, Paramount+"
+    "9:00 AM: AFC Bournemouth at Arsenal, Premier League, Peacock/Hulu Live",
+    "11:00 AM: Landaluce v Blanch, Next Gen ATP Finals final, US broadcaster unconfirmed",
+    "1:00 PM: Denver Broncos at New York Jets, NFL, Paramount+/Hulu Live",
+    "2:45 PM: AC Milan at Napoli, Serie A, Paramount+",
+    "8:20 PM: Buffalo Bills at Green Bay Packers, NFL, Peacock/Hulu Live"
   ],
   "recaps": [
     {
-      "text": "The Rangers beat the Red Wings 5-4 in overtime in Detroit, Will Cuylle scoring twice including the winner, after blowing a 4-0 lead."
+      "text": "Manchester City and Chelsea drew 3-3 at the Etihad, with Haaland and Ndiaye scoring for City and Colwill, Rogers and Palmer for Chelsea."
     },
     {
-      "text": "Defending champion Luke Littler opened the World Darts Championship with a 3-0 win over Christian Kist."
+      "text": "At UFC 335 in Las Vegas, Diego Lopes was marked the winner of the main event against Charles Oliveira, and Alex Pereira beat Sergei Pavlovich in the co-main."
     },
     {
-      "text": "England's tour warm-up against the CSA Invitation XI in Durban ended in a draw, with Ben Duckett and Emilio Gay both making fifties."
+      "text": "The Knicks lost 104-98 at the Miami Heat."
     }
   ],
-  "lookAhead": "The Jets host the Broncos at 1:00 PM on Sunday, Arsenal's game is at 9:00 AM, and England's first Test in South Africa starts on 17 December."
+  "lookAhead": "England's first Test in South Africa starts on 17 December, and the College Football Playoff first round begins on Friday 18 December."
 }
