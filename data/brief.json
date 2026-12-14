@@ -1,23 +1,30 @@
 {
-  "date": "2026-12-13",
-  "headline": "Arsenal host Bournemouth at 9:00 AM, the Jets host the Broncos at 1:00 PM, and Bills at Packers closes Sunday night.",
+  "date": "2026-12-14",
+  "headline": "Monday is light on your teams: Steelers at Jaguars on Monday Night Football at 8:15 PM, and the Knicks at the Rockets at 8:30 PM.",
   "today": [
-    "9:00 AM: AFC Bournemouth at Arsenal, Premier League, Peacock/Hulu Live",
-    "11:00 AM: Landaluce v Blanch, Next Gen ATP Finals final, US broadcaster unconfirmed",
-    "1:00 PM: Denver Broncos at New York Jets, NFL, Paramount+/Hulu Live",
-    "2:45 PM: AC Milan at Napoli, Serie A, Paramount+",
-    "8:20 PM: Buffalo Bills at Green Bay Packers, NFL, Peacock/Hulu Live"
+    "12:30 PM: Genoa at Atalanta, Serie A, Paramount+",
+    "2:45 PM: Monza at Juventus, Serie A, Paramount+",
+    "8:15 PM: Pittsburgh Steelers at Jacksonville Jaguars, NFL, Hulu Live (ESPN)",
+    "8:30 PM: New York Knicks at Houston Rockets, NBA, MSG Networks (not on your services)"
   ],
   "recaps": [
     {
-      "text": "Manchester City and Chelsea drew 3-3 at the Etihad, with Haaland and Ndiaye scoring for City and Colwill, Rogers and Palmer for Chelsea."
+      "text": "The Broncos beat the Jets 24-22 at MetLife when Wil Lutz kicked a 38-yard field goal on the final play, after the Jets had gone ahead with 37 seconds left."
     },
     {
-      "text": "At UFC 335 in Las Vegas, Diego Lopes was marked the winner of the main event against Charles Oliveira, and Alex Pereira beat Sergei Pavlovich in the co-main."
+      "text": "Arsenal beat Bournemouth 4-1 at the Emirates, with Martin Ødegaard scoring twice.",
+      "spoiler": true,
+      "label": "Arsenal result"
     },
     {
-      "text": "The Knicks lost 104-98 at the Miami Heat."
+      "text": "The Bills beat the Packers 40-37 in Green Bay, with Josh Allen scoring on a 1-yard sneak with 21 seconds left after Buffalo trailed by 17 in the second half."
+    },
+    {
+      "text": "Martín Landaluce won the Next Gen ATP Finals, beating Darwin Blanch in the final to finish the week unbeaten."
+    },
+    {
+      "text": "AC Milan drew 1-1 at Napoli, Scott McTominay cancelling out Christian Pulisic's opener to end Milan's winning run."
     }
   ],
-  "lookAhead": "England's first Test in South Africa starts on 17 December, and the College Football Playoff first round begins on Friday 18 December."
+  "lookAhead": "England open their Test series at the Wanderers on Thursday 17 December (3:00 AM New York), and the College Football Playoff starts Friday 18 December."
 }

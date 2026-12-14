@@ -16,5 +16,27 @@
   "tennis-187768": {
     "tier": "wildcard",
     "why": "Martin Landaluce plays Darwin Blanch in the Next Gen ATP Finals men's final at 11:00 AM New York time; the US broadcaster is unconfirmed, Tennis Channel is the likeliest."
+  },
+  "football-401873123": {
+    "tier": "marquee",
+    "why": "Monday Night Football pairs two 8-4 AFC teams, Pittsburgh at Jacksonville, at 8:15 PM New York time on ESPN (Hulu Live)."
+  },
+  "soccer-401879204": {
+    "why": "Manchester United visit Arsenal in the Premier League at 11:30 AM New York time on Sunday 20 December, on Peacock or NBC/USA on Hulu Live."
+  },
+  "football-401873135": {
+    "why": "The Jets travel to Arizona to face the Cardinals at 4:05 PM New York time on Sunday 20 December, on Hulu Live."
+  },
+  "soccer-401916972": {
+    "tier": "wildcard",
+    "why": "Barcelona visit Bayern in the Women's Champions League league-phase finale on Wednesday 16 December at 3:00 PM New York time, on Paramount+."
+  },
+  "football-401874295": {
+    "tier": "marquee",
+    "why": "The College Football Playoff opens with ninth-seeded Indiana at eighth-seeded BYU at 8:00 PM New York time on Friday 18 December, on ESPN (Hulu Live)."
+  },
+  "football-401873126": {
+    "tier": "marquee",
+    "why": "Saturday primetime NFL: the Bills host the Bears at 8:20 PM New York time on 19 December, on Paramount+ or Hulu Live."
   }
 }

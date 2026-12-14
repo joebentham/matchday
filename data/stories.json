@@ -1,42 +1,58 @@
 [
- {
-  "text": "Martin Landaluce beat Rei Sakamoto in the Next Gen ATP Finals semifinals and plays Darwin Blanch in Sunday's final in Reggio Calabria.",
-  "sport": "Tennis",
-  "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html",
-  "source": "Tennis Majors",
-  "kind": "event",
-  "spoiler": false
- },
- {
-  "text": "Defending champion Luke Littler began his World Darts Championship defence with a 3-0 win over Christian Kist, averaging 102.10.",
-  "sport": "Darts",
-  "url": "https://skysports.com/darts/news/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist",
-  "source": "Sky Sports",
-  "kind": "story",
-  "spoiler": false
- },
- {
-  "text": "Junior Tafa missed weight by 15.5 pounds for UFC 335, so his bout went ahead at a 222-pound catchweight with 40 percent of his purse forfeited.",
-  "sport": "MMA",
-  "url": "https://bvmsports.com/2026/12/11/ufc-335-weigh-in-results-oliveira-lopes-make-weight-tafa-misses-by-15-5-pounds/",
-  "source": "BVM Sports",
-  "kind": "story",
-  "spoiler": false
- },
- {
-  "text": "England drew their Durban warm-up against a CSA Invitation XI, bowling the hosts out for 52 in the first innings, and open the Test series in Johannesburg on 17 December.",
-  "sport": "Cricket",
-  "url": "https://misryoum.com/gay-fifty-eases-finger-fears-durban-draw",
-  "source": "Misryoum",
-  "kind": "story",
-  "spoiler": false
- },
- {
-  "text": "The Rangers beat the Red Wings 5-4 in overtime, Will Cuylle scoring twice, after holding a 4-0 lead that Detroit erased before Cuylle won it in the extra period.",
-  "sport": "Hockey",
-  "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026",
-  "source": "NHL.com",
-  "kind": "story",
-  "spoiler": false
- }
+  {
+    "text": "The Broncos beat the Jets 24-22 on a last-play Wil Lutz field goal, moments after the Jets had taken the lead with 37 seconds left.",
+    "sport": "NFL",
+    "url": "https://www.amny.com/sports/jets-broncos-12-13-26/",
+    "source": "amNY",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Martín Landaluce won the Next Gen ATP Finals unbeaten, beating Darwin Blanch in the final and becoming the second Spaniard to take the title after Carlos Alcaraz.",
+    "sport": "Tennis",
+    "url": "https://wkzo.com/2026/12/13/tennis-landaluce-downs-blanch-to-clinch-next-gen-atp-finals-title/",
+    "source": "WKZO (Reuters)",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "England start the Test series in South Africa on 17 December under new red-ball coach Stephen Fleming, with Ben Duckett set to play his fiftieth Test.",
+    "sport": "Cricket",
+    "url": "https://www.crictracker.com/cricket-news/bethell-returns-patterson-white-earns-maiden-call-up-as-england-name-stephen-flemings-first-test-squad-for-south-africa/",
+    "source": "CricTracker",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Rico Hoey won PGA Tour Q-School at 14 under, one shot clear, and regained full PGA Tour status along with four others.",
+    "sport": "Golf",
+    "url": "https://www.golfpost.com/rico-hoey-wins-pga-tour-q-school-as-five-players-earn-their-cards-888234707/",
+    "source": "Golf Post",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Cor Dekker knocked out 16th seed Chris Dobey 3-2 in the first round of the World Darts Championship at Alexandra Palace.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The Bills beat the Packers 40-37 after trailing 30-13 in the second half, with Josh Allen's sneak with 21 seconds left deciding it.",
+    "sport": "NFL",
+    "url": "https://www.espn.com/nfl/recap?gameId=401873122",
+    "source": "ESPN",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The 12-team College Football Playoff begins Friday 18 December with Indiana at BYU, then three games on Saturday on campuses of the higher seeds.",
+    "sport": "College football",
+    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
+    "source": "CBS Sports",
+    "kind": "event",
+    "spoiler": false
+  }
 ]
