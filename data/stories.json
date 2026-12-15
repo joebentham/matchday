@@ -1,5 +1,37 @@
 [
   {
+    "text": "Sofia Goggia won the season-opening World Cup super-G at Beaver Creek by 0.15 seconds, with Mikaela Shiffrin tied for 10th in the first speed race.",
+    "sport": "Alpine skiing",
+    "url": "https://www.yourvalley.net/stories/sofia-goggia-wins-season-opening-world-cup-super-g-at-birds-of-prey-mikaela-shiffrin-ties-for-10th,749236",
+    "source": "AP via Your Valley",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Haruki Muramatsu swept Kim Huybrechts 3-0 in round one of the World Darts Championship, and seed Rob Cross beat Derek Coulson 3-0.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "England start the Test series in South Africa on 17 December under new red-ball coach Stephen Fleming, with Ben Duckett set to play his fiftieth Test.",
+    "sport": "Cricket",
+    "url": "https://www.crictracker.com/cricket-news/bethell-returns-patterson-white-earns-maiden-call-up-as-england-name-stephen-flemings-first-test-squad-for-south-africa/",
+    "source": "CricTracker",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "The 12-team College Football Playoff begins Friday 18 December with Indiana at BYU, then three games on Saturday on campuses of the higher seeds.",
+    "sport": "College football",
+    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
+    "source": "CBS Sports",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
     "text": "The Broncos beat the Jets 24-22 on a last-play Wil Lutz field goal, moments after the Jets had taken the lead with 37 seconds left.",
     "sport": "NFL",
     "url": "https://www.amny.com/sports/jets-broncos-12-13-26/",
@@ -16,43 +48,11 @@
     "spoiler": false
   },
   {
-    "text": "England start the Test series in South Africa on 17 December under new red-ball coach Stephen Fleming, with Ben Duckett set to play his fiftieth Test.",
-    "sport": "Cricket",
-    "url": "https://www.crictracker.com/cricket-news/bethell-returns-patterson-white-earns-maiden-call-up-as-england-name-stephen-flemings-first-test-squad-for-south-africa/",
-    "source": "CricTracker",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
     "text": "Rico Hoey won PGA Tour Q-School at 14 under, one shot clear, and regained full PGA Tour status along with four others.",
     "sport": "Golf",
     "url": "https://www.golfpost.com/rico-hoey-wins-pga-tour-q-school-as-five-players-earn-their-cards-888234707/",
     "source": "Golf Post",
     "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Cor Dekker knocked out 16th seed Chris Dobey 3-2 in the first round of the World Darts Championship at Alexandra Palace.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "The Bills beat the Packers 40-37 after trailing 30-13 in the second half, with Josh Allen's sneak with 21 seconds left deciding it.",
-    "sport": "NFL",
-    "url": "https://www.espn.com/nfl/recap?gameId=401873122",
-    "source": "ESPN",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "The 12-team College Football Playoff begins Friday 18 December with Indiana at BYU, then three games on Saturday on campuses of the higher seeds.",
-    "sport": "College football",
-    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
-    "source": "CBS Sports",
-    "kind": "event",
     "spoiler": false
   }
 ]

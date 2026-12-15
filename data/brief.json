@@ -1,30 +1,20 @@
 {
-  "date": "2026-12-14",
-  "headline": "Monday is light on your teams: Steelers at Jaguars on Monday Night Football at 8:15 PM, and the Knicks at the Rockets at 8:30 PM.",
+  "date": "2026-12-15",
+  "headline": "A quiet Tuesday: Rangers at Devils at 7:00 PM is the only game from your teams, before England open their Test series in South Africa at 3:00 AM Thursday.",
   "today": [
-    "12:30 PM: Genoa at Atalanta, Serie A, Paramount+",
-    "2:45 PM: Monza at Juventus, Serie A, Paramount+",
-    "8:15 PM: Pittsburgh Steelers at Jacksonville Jaguars, NFL, Hulu Live (ESPN)",
-    "8:30 PM: New York Knicks at Houston Rockets, NBA, MSG Networks (not on your services)"
+    "3:00 PM: Bradford City at Manchester City, Carabao Cup, Paramount+",
+    "7:00 PM: New York Rangers at New Jersey Devils, NHL, MSG Networks (not on your services)"
   ],
   "recaps": [
     {
-      "text": "The Broncos beat the Jets 24-22 at MetLife when Wil Lutz kicked a 38-yard field goal on the final play, after the Jets had gone ahead with 37 seconds left."
+      "text": "The Jaguars beat the Steelers 27-9 on Monday Night Football in steady rain, leaning on the ground game and defense, to move to 9-4 while Pittsburgh fell to 8-5."
     },
     {
-      "text": "Arsenal beat Bournemouth 4-1 at the Emirates, with Martin Ødegaard scoring twice.",
-      "spoiler": true,
-      "label": "Arsenal result"
+      "text": "The Knicks beat the Rockets 113-107 in Houston to move to 14-12; Houston dropped to 19-7."
     },
     {
-      "text": "The Bills beat the Packers 40-37 in Green Bay, with Josh Allen scoring on a 1-yard sneak with 21 seconds left after Buffalo trailed by 17 in the second half."
-    },
-    {
-      "text": "Martín Landaluce won the Next Gen ATP Finals, beating Darwin Blanch in the final to finish the week unbeaten."
-    },
-    {
-      "text": "AC Milan drew 1-1 at Napoli, Scott McTominay cancelling out Christian Pulisic's opener to end Milan's winning run."
+      "text": "Sofia Goggia won the World Cup super-G at Beaver Creek by 0.15 seconds from Marta Bassino, with Mikaela Shiffrin tied for 10th."
     }
   ],
-  "lookAhead": "England open their Test series at the Wanderers on Thursday 17 December (3:00 AM New York), and the College Football Playoff starts Friday 18 December."
+  "lookAhead": "England start the first Test at the Wanderers at 3:00 AM New York time Thursday, the College Football Playoff opens Friday night, and Manchester United visit Arsenal on Sunday at 11:30 AM."
 }
