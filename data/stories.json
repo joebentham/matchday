@@ -1,22 +1,38 @@
 [
   {
-    "text": "Sofia Goggia won the season-opening World Cup super-G at Beaver Creek by 0.15 seconds, with Mikaela Shiffrin tied for 10th in the first speed race.",
-    "sport": "Alpine skiing",
-    "url": "https://www.yourvalley.net/stories/sofia-goggia-wins-season-opening-world-cup-super-g-at-birds-of-prey-mikaela-shiffrin-ties-for-10th,749236",
-    "source": "AP via Your Valley",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Haruki Muramatsu swept Kim Huybrechts 3-0 in round one of the World Darts Championship, and seed Rob Cross beat Derek Coulson 3-0.",
+    "text": "Joe Hunt, ranked around 82nd in the world, beat fifth seed Jonny Clayton 3-2 on his World Championship debut, and 17-year-old Archie Self won his first match 3-1.",
     "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+    "url": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut",
     "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "England start the Test series in South Africa on 17 December under new red-ball coach Stephen Fleming, with Ben Duckett set to play his fiftieth Test.",
+    "text": "The Rangers came from 2-0 down to beat the Devils 3-2 on a Mika Zibanejad goal with 12.5 seconds left, ending New Jersey's 10-game winning streak.",
+    "sport": "NHL",
+    "url": "https://www.cbssports.com/nhl/gametracker/recap/NHL_20261215_NYR@NJ/",
+    "source": "CBS Sports (AP)",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Barcelona are already through, but Bayern need only a win at home on Wednesday to reach the Women's Champions League quarter-finals, and a loss could drop them as low as eighth.",
+    "sport": "Women's football",
+    "url": "https://www.cbssports.com/soccer/news/uefa-womens-champions-league-matchday-6-how-to-watch-schedule-what-to-know-as-league-phase-concludes/",
+    "source": "CBS Sports",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "The Grand Slam of Curling's Players' Cup is under way in Kingston, Ontario until 20 December, with Homan, Mouat and Jacobs among the entries and a stream on Rock Channel.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/events/gsoc-players-cup-11",
+    "source": "Grand Slam of Curling",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "England begin the Test series in South Africa on 17 December in Stephen Fleming's first match as head coach, with Nottinghamshire's Liam Patterson-White earning a first Test call-up.",
     "sport": "Cricket",
     "url": "https://www.crictracker.com/cricket-news/bethell-returns-patterson-white-earns-maiden-call-up-as-england-name-stephen-flemings-first-test-squad-for-south-africa/",
     "source": "CricTracker",
@@ -24,35 +40,11 @@
     "spoiler": false
   },
   {
-    "text": "The 12-team College Football Playoff begins Friday 18 December with Indiana at BYU, then three games on Saturday on campuses of the higher seeds.",
+    "text": "The 12-team College Football Playoff starts Friday 18 December with ninth-seeded Indiana at eighth-seeded BYU at 8 PM ET on ESPN, then three games on Saturday.",
     "sport": "College football",
     "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
     "source": "CBS Sports",
     "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The Broncos beat the Jets 24-22 on a last-play Wil Lutz field goal, moments after the Jets had taken the lead with 37 seconds left.",
-    "sport": "NFL",
-    "url": "https://www.amny.com/sports/jets-broncos-12-13-26/",
-    "source": "amNY",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Martín Landaluce won the Next Gen ATP Finals unbeaten, beating Darwin Blanch in the final and becoming the second Spaniard to take the title after Carlos Alcaraz.",
-    "sport": "Tennis",
-    "url": "https://wkzo.com/2026/12/13/tennis-landaluce-downs-blanch-to-clinch-next-gen-atp-finals-title/",
-    "source": "WKZO (Reuters)",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Rico Hoey won PGA Tour Q-School at 14 under, one shot clear, and regained full PGA Tour status along with four others.",
-    "sport": "Golf",
-    "url": "https://www.golfpost.com/rico-hoey-wins-pga-tour-q-school-as-five-players-earn-their-cards-888234707/",
-    "source": "Golf Post",
-    "kind": "story",
     "spoiler": false
   }
 ]

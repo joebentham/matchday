@@ -1,20 +1,24 @@
 {
-  "date": "2026-12-15",
-  "headline": "A quiet Tuesday: Rangers at Devils at 7:00 PM is the only game from your teams, before England open their Test series in South Africa at 3:00 AM Thursday.",
+  "date": "2026-12-16",
+  "headline": "No Tier 1 games today: Barcelona visit Bayern in the Women's Champions League at 3:00 PM, with Rangers at the Flyers tonight, before England open the Test series in South Africa at 3:00 AM Thursday.",
   "today": [
-    "3:00 PM: Bradford City at Manchester City, Carabao Cup, Paramount+",
-    "7:00 PM: New York Rangers at New Jersey Devils, NHL, MSG Networks (not on your services)"
+    "3:00 PM: Barcelona at Bayern Munich, Women's Champions League, Paramount+",
+    "2:30 PM: Sunderland at Crystal Palace, Carabao Cup, Paramount+",
+    "3:00 PM: AFC Bournemouth at Liverpool, Carabao Cup, Paramount+",
+    "7:30 PM: New York Rangers at Philadelphia Flyers, NHL, Hulu Live",
+    "8:00 PM: New York Knicks at New Orleans Pelicans, NBA, MSG Networks (not on your services)"
   ],
   "recaps": [
     {
-      "text": "The Jaguars beat the Steelers 27-9 on Monday Night Football in steady rain, leaning on the ground game and defense, to move to 9-4 while Pittsburgh fell to 8-5."
+      "text": "The Rangers beat the Devils 3-2 at the Prudential Center after trailing 2-0, with Mika Zibanejad scoring with 12.5 seconds left; it ended New Jersey's 10-game winning streak."
     },
     {
-      "text": "The Knicks beat the Rockets 113-107 in Houston to move to 14-12; Houston dropped to 19-7."
+      "text": "Manchester City beat 10-man Bradford City 5-0 in the Carabao Cup quarter-final to reach the semi-finals, with Rayan Cherki scoring once and setting up three more."
     },
     {
-      "text": "Sofia Goggia won the World Cup super-G at Beaver Creek by 0.15 seconds from Marta Bassino, with Mikaela Shiffrin tied for 10th."
+      "text": "Debutant Joe Hunt knocked out fifth seed Jonny Clayton 3-2 in round one of the World Darts Championship, while 17-year-old Archie Self won his debut 3-1 and meets Hunt next.",
+      "label": "Darts"
     }
   ],
-  "lookAhead": "England start the first Test at the Wanderers at 3:00 AM New York time Thursday, the College Football Playoff opens Friday night, and Manchester United visit Arsenal on Sunday at 11:30 AM."
+  "lookAhead": "England start the first Test at the Wanderers at 3:00 AM New York time Thursday, the College Football Playoff opens Friday at 8:00 PM, and Manchester United visit Arsenal on Sunday at 11:30 AM before the Jets travel to Arizona at 4:05 PM."
 }
