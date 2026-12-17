@@ -1,50 +1,50 @@
 [
   {
-    "text": "Joe Hunt, ranked around 82nd in the world, beat fifth seed Jonny Clayton 3-2 on his World Championship debut, and 17-year-old Archie Self won his first match 3-1.",
+    "text": "England won the toss and batted in the first Test at the Wanderers, and were 136-0 at lunch, with Ben Duckett on 71 and Emilio Gay on 60.",
+    "sport": "Cricket",
+    "url": "https://supersport.com/cricket/news/94cb0f46-3a0a-45d6-9ef2-5b8af6d09ccf/live-1st-test---day-1---south-africa-v-england",
+    "source": "SuperSport",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Bayern beat holders Barcelona 4-2 to finish second in the Women's Champions League league phase, and Chelsea's 4-0 win over Leuven secured them third.",
+    "sport": "Women's football",
+    "url": "https://www.kiro7.com/sports/womens-champions/XDFC3TD3U423PBL4FDH4OXBWCQ/",
+    "source": "KIRO 7 (AP)",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Kerri Einarson ended a six-game Grand Slam losing streak with a 7-2 win over Selena Sturmay at the Players' Cup in Kingston, shooting 92 per cent.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/news/einarson-snaps-slam-slump-with-big-win-over-sturmay-at-kioti-players-cup",
+    "source": "Grand Slam of Curling",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The US dominated the World Short Course Swimming Championships in Beijing: Kate Douglass set a 22.57 world record in the 50m freestyle on her way to eight golds.",
+    "sport": "Swimming",
+    "url": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-wins-eighth-gold-medal-as-us-breaks-four-more-world-records-151034542.html",
+    "source": "Yahoo Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Seventeen-year-old Archie Self won his World Darts Championship debut 3-1 against Cristo Reyes, while fifth seed Jonny Clayton went out 3-2 to debutant Joe Hunt.",
     "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut",
+    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
     "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "The Rangers came from 2-0 down to beat the Devils 3-2 on a Mika Zibanejad goal with 12.5 seconds left, ending New Jersey's 10-game winning streak.",
-    "sport": "NHL",
-    "url": "https://www.cbssports.com/nhl/gametracker/recap/NHL_20261215_NYR@NJ/",
-    "source": "CBS Sports (AP)",
+    "text": "Liverpool and Crystal Palace joined Manchester City in the Carabao Cup semi-finals, with Everton at Fleetwood on Thursday deciding the fourth place.",
+    "sport": "Football",
+    "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final",
+    "source": "Sky Sports",
     "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Barcelona are already through, but Bayern need only a win at home on Wednesday to reach the Women's Champions League quarter-finals, and a loss could drop them as low as eighth.",
-    "sport": "Women's football",
-    "url": "https://www.cbssports.com/soccer/news/uefa-womens-champions-league-matchday-6-how-to-watch-schedule-what-to-know-as-league-phase-concludes/",
-    "source": "CBS Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The Grand Slam of Curling's Players' Cup is under way in Kingston, Ontario until 20 December, with Homan, Mouat and Jacobs among the entries and a stream on Rock Channel.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/events/gsoc-players-cup-11",
-    "source": "Grand Slam of Curling",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "England begin the Test series in South Africa on 17 December in Stephen Fleming's first match as head coach, with Nottinghamshire's Liam Patterson-White earning a first Test call-up.",
-    "sport": "Cricket",
-    "url": "https://www.crictracker.com/cricket-news/bethell-returns-patterson-white-earns-maiden-call-up-as-england-name-stephen-flemings-first-test-squad-for-south-africa/",
-    "source": "CricTracker",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The 12-team College Football Playoff starts Friday 18 December with ninth-seeded Indiana at eighth-seeded BYU at 8 PM ET on ESPN, then three games on Saturday.",
-    "sport": "College football",
-    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
-    "source": "CBS Sports",
-    "kind": "event",
     "spoiler": false
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "id": "manual-england-sa-test1-2026-12-17",
-    "sport": "cricket",
-    "league": "England tour of South Africa",
-    "title": "South Africa v England, first Test, Wanderers",
-    "start": "2026-12-17T08:00:00Z",
-    "tier": "wildcard",
-    "why": "England open a three-Test series at the Wanderers in Johannesburg, starting 10:00 local (3:00 AM New York); US broadcaster is likely Willow but unconfirmed.",
-    "watchKeys": [
-      "willow"
-    ]
-  },
-  {
     "id": "manual-darts-bunting-sakai-2026-12-17",
     "sport": "darts",
     "league": "PDC World Championship",
@@ -19,7 +7,7 @@
     "start": "2026-12-17T12:30:00Z",
     "timeTbc": true,
     "tier": "wildcard",
-    "why": "Bunting plays Sakai in round one in the afternoon session that starts 12:30 PM UK (7:30 AM New York); the exact match time within the session is not confirmed.",
+    "why": "Bunting, the tenth seed, plays Sakai in round one in the afternoon session that starts 12:30 PM UK (7:30 AM New York); the exact match time within the session is not confirmed.",
     "watchKeys": [
       "espn"
     ]

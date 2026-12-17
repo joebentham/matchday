@@ -1,24 +1,26 @@
 {
-  "date": "2026-12-16",
-  "headline": "No Tier 1 games today: Barcelona visit Bayern in the Women's Champions League at 3:00 PM, with Rangers at the Flyers tonight, before England open the Test series in South Africa at 3:00 AM Thursday.",
+  "date": "2026-12-17",
+  "headline": "England are under way in the first Test at the Wanderers (started 3:00 AM), Stephen Bunting opens his World Darts Championship campaign this afternoon, and the College Football Playoff starts tomorrow night.",
   "today": [
-    "3:00 PM: Barcelona at Bayern Munich, Women's Champions League, Paramount+",
-    "2:30 PM: Sunderland at Crystal Palace, Carabao Cup, Paramount+",
-    "3:00 PM: AFC Bournemouth at Liverpool, Carabao Cup, Paramount+",
-    "7:30 PM: New York Rangers at Philadelphia Flyers, NHL, Hulu Live",
-    "8:00 PM: New York Knicks at New Orleans Pelicans, NBA, MSG Networks (not on your services)"
+    "3:00 AM (live now): South Africa v England, first Test, Wanderers, Willow",
+    "7:30 AM: Stephen Bunting v Motomu Sakai, World Darts Championship (afternoon session starts 12:30 PM UK, exact time TBC), ESPN+",
+    "3:00 PM: Everton at Fleetwood Town, Carabao Cup quarter-final, Paramount+",
+    "8:15 PM: San Francisco 49ers at Los Angeles Chargers, NFL, Prime Video"
   ],
   "recaps": [
     {
-      "text": "The Rangers beat the Devils 3-2 at the Prudential Center after trailing 2-0, with Mika Zibanejad scoring with 12.5 seconds left; it ended New Jersey's 10-game winning streak."
+      "text": "Bayern beat Barcelona 4-2 in the Women's Champions League to finish second in the league phase and reach the quarter-finals directly; Barcelona dropped to fourth but also go straight through."
     },
     {
-      "text": "Manchester City beat 10-man Bradford City 5-0 in the Carabao Cup quarter-final to reach the semi-finals, with Rayan Cherki scoring once and setting up three more."
+      "text": "The Knicks edged the Pelicans 114-113 in New Orleans, sealed by a late Josh Hart steal."
     },
     {
-      "text": "Debutant Joe Hunt knocked out fifth seed Jonny Clayton 3-2 in round one of the World Darts Championship, while 17-year-old Archie Self won his debut 3-1 and meets Hunt next.",
-      "label": "Darts"
+      "text": "The Flyers beat the Rangers 4-2 in Philadelphia, ending New York's three-game winning streak despite two third-period power-play goals from Alexis Lafreniere."
+    },
+    {
+      "text": "Liverpool beat Bournemouth 4-2 at Anfield and Crystal Palace beat Sunderland 1-0 to reach the Carabao Cup semi-finals; Everton visit Fleetwood on Thursday for the last place.",
+      "label": "Carabao Cup"
     }
   ],
-  "lookAhead": "England start the first Test at the Wanderers at 3:00 AM New York time Thursday, the College Football Playoff opens Friday at 8:00 PM, and Manchester United visit Arsenal on Sunday at 11:30 AM before the Jets travel to Arizona at 4:05 PM."
+  "lookAhead": "Indiana visit BYU in the first College Football Playoff game on Friday at 8:00 PM, Manchester United visit Arsenal on Sunday at 11:30 AM, and the Jets play at Arizona at 4:05 PM."
 }
