@@ -1,13 +1,13 @@
 [
   {
-    "id": "manual-darts-bunting-sakai-2026-12-17",
+    "id": "manual-darts-worlds-evening-2026-12-18",
     "sport": "darts",
     "league": "PDC World Championship",
-    "title": "Stephen Bunting v Motomu Sakai (afternoon session)",
-    "start": "2026-12-17T12:30:00Z",
+    "title": "World Darts Championship evening session: Fallon Sherrock v Keane Barry, Michael van Gerwen v Jose Marques",
+    "start": "2026-12-18T19:00:00Z",
     "timeTbc": true,
     "tier": "wildcard",
-    "why": "Bunting, the tenth seed, plays Sakai in round one in the afternoon session that starts 12:30 PM UK (7:30 AM New York); the exact match time within the session is not confirmed.",
+    "why": "The evening session starts at 7:00 PM UK (2:00 PM New York) with Fallon Sherrock against Keane Barry and sixth seed Michael van Gerwen against Jose Marques; the order of the matches within the session is not confirmed.",
     "watchKeys": [
       "espn"
     ]

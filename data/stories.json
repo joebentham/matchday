@@ -1,38 +1,30 @@
 [
   {
-    "text": "England won the toss and batted in the first Test at the Wanderers, and were 136-0 at lunch, with Ben Duckett on 71 and Emilio Gay on 60.",
+    "text": "England finished day one of the first Test at the Wanderers on 342-9, with Anrich Nortje taking 6-75 after Ben Duckett and Emilio Gay put on 173 for the first wicket.",
     "sport": "Cricket",
-    "url": "https://supersport.com/cricket/news/94cb0f46-3a0a-45d6-9ef2-5b8af6d09ccf/live-1st-test---day-1---south-africa-v-england",
-    "source": "SuperSport",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Bayern beat holders Barcelona 4-2 to finish second in the Women's Champions League league phase, and Chelsea's 4-0 win over Leuven secured them third.",
-    "sport": "Women's football",
-    "url": "https://www.kiro7.com/sports/womens-champions/XDFC3TD3U423PBL4FDH4OXBWCQ/",
-    "source": "KIRO 7 (AP)",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Kerri Einarson ended a six-game Grand Slam losing streak with a 7-2 win over Selena Sturmay at the Players' Cup in Kingston, shooting 92 per cent.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/news/einarson-snaps-slam-slump-with-big-win-over-sturmay-at-kioti-players-cup",
-    "source": "Grand Slam of Curling",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "The US dominated the World Short Course Swimming Championships in Beijing: Kate Douglass set a 22.57 world record in the 50m freestyle on her way to eight golds.",
-    "sport": "Swimming",
-    "url": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-wins-eighth-gold-medal-as-us-breaks-four-more-world-records-151034542.html",
+    "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-1st-test-213800380.html",
     "source": "Yahoo Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Seventeen-year-old Archie Self won his World Darts Championship debut 3-1 against Cristo Reyes, while fifth seed Jonny Clayton went out 3-2 to debutant Joe Hunt.",
+    "text": "Everton thrashed Fleetwood 4-0 to reach their first League Cup semi-final since 2015-16, where they meet holders Manchester City over two legs in January and February.",
+    "sport": "Football",
+    "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Fallon Sherrock plays Keane Barry in tonight's World Darts Championship evening session, which starts at 7:00 PM UK time, with Michael van Gerwen also in action.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+    "source": "Sky Sports",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Third seed Gerwyn Price went out of the World Darts Championship in round one, losing 3-2 to Raymond Smith, while tenth seed Stephen Bunting beat Motomu Sakai 3-0.",
     "sport": "Darts",
     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
     "source": "Sky Sports",
@@ -40,10 +32,26 @@
     "spoiler": false
   },
   {
-    "text": "Liverpool and Crystal Palace joined Manchester City in the Carabao Cup semi-finals, with Everton at Fleetwood on Thursday deciding the fourth place.",
-    "sport": "Football",
-    "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final",
-    "source": "Sky Sports",
+    "text": "Rachel Homan leads the women's standings at 3-0 at the KIOTI Players' Cup in Kingston, the last Grand Slam of Curling event of the season.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/news/einarson-snaps-slam-slump-with-big-win-over-sturmay-at-kioti-players-cup",
+    "source": "Grand Slam of Curling",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The College Football Playoff begins tonight at 8:00 PM New York time with ninth-seeded Indiana at eighth-seeded BYU, followed by three more first-round games on Saturday.",
+    "sport": "College football",
+    "url": "https://www.tsn.ca/ncaa/article/college-football-playoff-kicks-off-with-four-games-friday-and-saturday-on-tsn/",
+    "source": "TSN",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "The 49ers beat the Chargers 31-21 to improve to 13-1, while the 2-12 Chargers and 1-12 Dolphins, who meet next week, lead the race for the top draft pick.",
+    "sport": "NFL",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/49ers-chargers-score-purdy-herbert/6586220/",
+    "source": "NBC New York",
     "kind": "story",
     "spoiler": false
   }
