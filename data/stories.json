@@ -1,58 +1,8 @@
 [
-  {
-    "text": "England finished day one of the first Test at the Wanderers on 342-9, with Anrich Nortje taking 6-75 after Ben Duckett and Emilio Gay put on 173 for the first wicket.",
-    "sport": "Cricket",
-    "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-1st-test-213800380.html",
-    "source": "Yahoo Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Everton thrashed Fleetwood 4-0 to reach their first League Cup semi-final since 2015-16, where they meet holders Manchester City over two legs in January and February.",
-    "sport": "Football",
-    "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Fallon Sherrock plays Keane Barry in tonight's World Darts Championship evening session, which starts at 7:00 PM UK time, with Michael van Gerwen also in action.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-    "source": "Sky Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Third seed Gerwyn Price went out of the World Darts Championship in round one, losing 3-2 to Raymond Smith, while tenth seed Stephen Bunting beat Motomu Sakai 3-0.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Rachel Homan leads the women's standings at 3-0 at the KIOTI Players' Cup in Kingston, the last Grand Slam of Curling event of the season.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/news/einarson-snaps-slam-slump-with-big-win-over-sturmay-at-kioti-players-cup",
-    "source": "Grand Slam of Curling",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "The College Football Playoff begins tonight at 8:00 PM New York time with ninth-seeded Indiana at eighth-seeded BYU, followed by three more first-round games on Saturday.",
-    "sport": "College football",
-    "url": "https://www.tsn.ca/ncaa/article/college-football-playoff-kicks-off-with-four-games-friday-and-saturday-on-tsn/",
-    "source": "TSN",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The 49ers beat the Chargers 31-21 to improve to 13-1, while the 2-12 Chargers and 1-12 Dolphins, who meet next week, lead the race for the top draft pick.",
-    "sport": "NFL",
-    "url": "https://www.nbcnewyork.com/news/sports/nfl/49ers-chargers-score-purdy-herbert/6586220/",
-    "source": "NBC New York",
-    "kind": "story",
-    "spoiler": false
-  }
+  {"text":"England lead South Africa by 310 runs after day two of the first Test in Johannesburg, with the series moving to Centurion on 26 December.","sport":"Cricket","url":"https://www.skysports.com/cricket/live-blog/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg","source":"Sky Sports","kind":"story","spoiler":false},
+  {"text":"Wu Yize will finish the year as snooker's world number one after Zhao Xintong lost 4-3 to Si Jiahui in the Scottish Open last 16.","sport":"Snooker","url":"https://www.tntsports.co.uk/snooker/betvictor-scottish-open/2026/christmas-no.-1-zhao-xintong-wu-yize_sto23365693/story.shtml","source":"TNT Sports","kind":"story","spoiler":false},
+  {"text":"Rachel Homan and Kerri Einarson have byes into the women's semifinals at the KIOTI Players' Cup, with the men's quarterfinals and semifinals also on Saturday.","sport":"Curling","url":"https://www.thegrandslamofcurling.com/news/hardie-schwaller-secure-byes-to-kioti-players-cup-semifinals","source":"Grand Slam of Curling","kind":"story","spoiler":false},
+  {"text":"The Bears and Bills, both 11-2, meet in Buffalo on Saturday night in what is billed as a possible Super Bowl preview with No. 1-seed implications.","sport":"NFL","url":"https://www.irishtimes.com/sport/2026/12/18/nfl-playoff-race-bears-v-bills-is-a-riveting-potential-super-bowl-preview/","source":"Irish Times","kind":"event","spoiler":false},
+  {"text":"Third seed Gerwyn Price is out of the World Darts Championship and Stephen Bunting, who beat Motomu Sakai 3-0, will face Lukas Wenig in round two.","sport":"Darts","url":"https://news.bet365.com/en-gb/article/who-will-stephen-bunting-play-in-the-second-round-of-the-world-darts-championship/2026121716240507668","source":"bet365 News","kind":"story","spoiler":false},
+  {"text":"Miami and Texas Tech, who both lost their conference title games by a single score, meet in the College Football Playoff first round on Saturday night.","sport":"College football","url":"https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia","source":"College Football Playoff","kind":"event","spoiler":false}
 ]

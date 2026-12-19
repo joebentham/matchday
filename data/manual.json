@@ -1,15 +1,13 @@
 [
   {
-    "id": "manual-darts-worlds-evening-2026-12-18",
+    "id": "manual-darts-worlds-evening-2026-12-19",
     "sport": "darts",
     "league": "PDC World Championship",
-    "title": "World Darts Championship evening session: Fallon Sherrock v Keane Barry, Michael van Gerwen v Jose Marques",
-    "start": "2026-12-18T19:00:00Z",
-    "timeTbc": true,
+    "title": "World Darts Championship evening session: Aspinall v van Schie, Pietreczko v Klose",
+    "start": "2026-12-19T19:00:00Z",
+    "timeTbc": false,
     "tier": "wildcard",
-    "why": "The evening session starts at 7:00 PM UK (2:00 PM New York) with Fallon Sherrock against Keane Barry and sixth seed Michael van Gerwen against Jose Marques; the order of the matches within the session is not confirmed.",
-    "watchKeys": [
-      "espn"
-    ]
+    "why": "The round-one evening session starts at 7:00 PM UK (2:00 PM New York) with Nathan Aspinall against Jimmy van Schie and Ricardo Pietreczko against Daniel Klose; the order within the session is not confirmed.",
+    "watchKeys": ["espn"]
   }
 ]

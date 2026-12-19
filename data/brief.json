@@ -1,28 +1,21 @@
 {
-  "date": "2026-12-18",
-  "headline": "England's first Test in Johannesburg moves to day two, Fallon Sherrock and Michael van Gerwen play in the World Darts Championship evening session (2:00 PM New York), and the College Football Playoff opens with Indiana at BYU at 8:00 PM.",
+  "date": "2026-12-19",
+  "headline": "No Tier 1 game today: Tottenham at Liverpool (12:30 PM) and the Bears at the Bills (8:20 PM) lead a Saturday that sets up Arsenal and the Jets on Sunday.",
   "today": [
-    "Early morning: South Africa v England, first Test, day two, Wanderers, Willow (US broadcaster unconfirmed)",
-    "2:00 PM: World Darts Championship evening session (Sherrock v Barry, van Gerwen v Marques; order TBC), ESPN+",
-    "8:00 PM: Indiana at BYU, College Football Playoff first round, ESPN (Hulu Live)"
+    "12:30 PM: Tottenham at Liverpool, Premier League, Peacock/Hulu Live",
+    "2:00 PM: World Darts Championship evening session (Aspinall v van Schie, Pietreczko v Klose; order TBC), ESPN+",
+    "7:30 PM: Texas Tech at Miami, College Football Playoff first round, Hulu Live",
+    "8:20 PM: Chicago Bears at Buffalo Bills, NFL, Paramount+/Hulu Live"
   ],
   "recaps": [
     {
-      "text": "England closed day one of the first Test at 342-9 after Anrich Nortje took 6-75; Ben Duckett made 94 and Emilio Gay 84 in an opening stand worth 173.",
+      "text": "England lead South Africa by 310 runs after day two of the first Test at the Wanderers, having made 372 and bowled the hosts out for 150 before batting again.",
       "label": "England Test"
     },
     {
-      "text": "Everton beat Fleetwood 4-0 at Highbury, with Thierno Barry scoring twice, and will play holders Manchester City in the Carabao Cup semi-finals, starting the week of 10 January.",
-      "label": "Carabao Cup"
-    },
-    {
-      "text": "The 49ers beat the Chargers 31-21 on Thursday Night Football to move to 13-1; Brock Purdy threw for 327 yards and three touchdowns.",
-      "label": "NFL"
-    },
-    {
-      "text": "At the World Darts Championship Stephen Bunting beat Motomu Sakai 3-0, while third seed Gerwyn Price lost 3-2 to Raymond Smith.",
-      "label": "Darts"
+      "text": "Wu Yize is confirmed as snooker's world number one at Christmas after Zhao Xintong lost 4-3 to Si Jiahui at the Scottish Open.",
+      "label": "Snooker"
     }
   ],
-  "lookAhead": "Manchester United visit Arsenal on Sunday at 11:30 AM, the Jets play at Arizona at 4:05 PM, and the Bills host the Bears on Saturday at 8:20 PM."
+  "lookAhead": "Manchester United visit Arsenal on Sunday at 11:30 AM, the Jets play at Arizona at 4:05 PM, and England's second Test starts at Centurion on 26 December."
 }
