@@ -1,21 +1,16 @@
 {
-  "date": "2026-12-19",
-  "headline": "No Tier 1 game today: Tottenham at Liverpool (12:30 PM) and the Bears at the Bills (8:20 PM) lead a Saturday that sets up Arsenal and the Jets on Sunday.",
+  "date": "2026-12-20",
+  "headline": "Arsenal host Manchester United at 11:30 AM and the Jets visit Arizona at 4:05 PM, with Lions at Vikings on Sunday Night Football at 8:20 PM.",
   "today": [
-    "12:30 PM: Tottenham at Liverpool, Premier League, Peacock/Hulu Live",
-    "2:00 PM: World Darts Championship evening session (Aspinall v van Schie, Pietreczko v Klose; order TBC), ESPN+",
-    "7:30 PM: Texas Tech at Miami, College Football Playoff first round, Hulu Live",
-    "8:20 PM: Chicago Bears at Buffalo Bills, NFL, Paramount+/Hulu Live"
+    "11:30 AM: Manchester United at Arsenal, Premier League, Peacock/Hulu Live",
+    "4:05 PM: New York Jets at Arizona Cardinals, NFL, Hulu Live",
+    "8:20 PM: Detroit Lions at Minnesota Vikings, NFL Sunday Night Football, Peacock/Hulu Live"
   ],
   "recaps": [
     {
-      "text": "England lead South Africa by 310 runs after day two of the first Test at the Wanderers, having made 372 and bowled the hosts out for 150 before batting again.",
+      "text": "England declared on 328-8 in their second innings, set South Africa 551 to win and left them 160-2 at the close of day three at the Wanderers, with Marques Ackerman unbeaten on 108.",
       "label": "England Test"
-    },
-    {
-      "text": "Wu Yize is confirmed as snooker's world number one at Christmas after Zhao Xintong lost 4-3 to Si Jiahui at the Scottish Open.",
-      "label": "Snooker"
     }
   ],
-  "lookAhead": "Manchester United visit Arsenal on Sunday at 11:30 AM, the Jets play at Arizona at 4:05 PM, and England's second Test starts at Centurion on 26 December."
+  "lookAhead": "The Jets-Cardinals game is followed by Patriots at Chiefs on Monday night, then England's second Test starts at Centurion on 26 December at 3:00 AM New York time."
 }

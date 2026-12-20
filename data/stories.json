@@ -1,8 +1,42 @@
 [
-  {"text":"England lead South Africa by 310 runs after day two of the first Test in Johannesburg, with the series moving to Centurion on 26 December.","sport":"Cricket","url":"https://www.skysports.com/cricket/live-blog/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg","source":"Sky Sports","kind":"story","spoiler":false},
-  {"text":"Wu Yize will finish the year as snooker's world number one after Zhao Xintong lost 4-3 to Si Jiahui in the Scottish Open last 16.","sport":"Snooker","url":"https://www.tntsports.co.uk/snooker/betvictor-scottish-open/2026/christmas-no.-1-zhao-xintong-wu-yize_sto23365693/story.shtml","source":"TNT Sports","kind":"story","spoiler":false},
-  {"text":"Rachel Homan and Kerri Einarson have byes into the women's semifinals at the KIOTI Players' Cup, with the men's quarterfinals and semifinals also on Saturday.","sport":"Curling","url":"https://www.thegrandslamofcurling.com/news/hardie-schwaller-secure-byes-to-kioti-players-cup-semifinals","source":"Grand Slam of Curling","kind":"story","spoiler":false},
-  {"text":"The Bears and Bills, both 11-2, meet in Buffalo on Saturday night in what is billed as a possible Super Bowl preview with No. 1-seed implications.","sport":"NFL","url":"https://www.irishtimes.com/sport/2026/12/18/nfl-playoff-race-bears-v-bills-is-a-riveting-potential-super-bowl-preview/","source":"Irish Times","kind":"event","spoiler":false},
-  {"text":"Third seed Gerwyn Price is out of the World Darts Championship and Stephen Bunting, who beat Motomu Sakai 3-0, will face Lukas Wenig in round two.","sport":"Darts","url":"https://news.bet365.com/en-gb/article/who-will-stephen-bunting-play-in-the-second-round-of-the-world-darts-championship/2026121716240507668","source":"bet365 News","kind":"story","spoiler":false},
-  {"text":"Miami and Texas Tech, who both lost their conference title games by a single score, meet in the College Football Playoff first round on Saturday night.","sport":"College football","url":"https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia","source":"College Football Playoff","kind":"event","spoiler":false}
+  {
+    "text": "England declared on 328-8 after a Joe Root century and set South Africa 551 to win; Marques Ackerman hit an 87-ball hundred as the hosts closed day three on 160-2.",
+    "sport": "Cricket",
+    "url": "https://www.skysports.com/cricket/news/13625700/englands-joe-root-scores-superb-century-vs-south-africa-in-first-test-before-marques-ackerman-slams-87-ball-ton",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Zhou Yuelong and Wu Yize meet in the Scottish Open final in Edinburgh on Sunday, a best-of-17 played over two sessions after both won semifinals.",
+    "sport": "Snooker",
+    "url": "https://en.wikipedia.org/wiki/2026_Scottish_Open_(snooker)",
+    "source": "Wikipedia",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "The KIOTI Players' Cup in Kingston, Ontario, the final Grand Slam of Curling event of the season, finishes with its finals on Sunday.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/news/hardie-schwaller-secure-byes-to-kioti-players-cup-semifinals",
+    "source": "Grand Slam of Curling",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Stephen Bunting beat Motomu Sakai 3-0 at the World Darts Championship and will face Lukas Wenig in round two, while Jonny Clayton, Josh Rock and Chris Dobey all went out in round one.",
+    "sport": "Darts",
+    "url": "https://www.sport1.de/?p=5776614",
+    "source": "SPORT1",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The 4-9 Jets visit the 4-9 Cardinals on Sunday, looking to bounce back from a 24-22 last-second loss to Denver with four regular-season games left.",
+    "sport": "NFL",
+    "url": "https://www.newyorkjets.com/news/jets-cardinals-game-preview-geno-smith-kedon-slovis-week-15-12-20-2026",
+    "source": "New York Jets",
+    "kind": "story",
+    "spoiler": false
+  }
 ]
