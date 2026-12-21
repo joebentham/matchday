@@ -1,16 +1,25 @@
 {
-  "date": "2026-12-20",
-  "headline": "Arsenal host Manchester United at 11:30 AM and the Jets visit Arizona at 4:05 PM, with Lions at Vikings on Sunday Night Football at 8:20 PM.",
+  "date": "2026-12-21",
+  "headline": "Monday night is Patriots at Chiefs at 8:15 PM on Hulu Live, after Villa at Chelsea at 3:00 PM and the Knicks at Cleveland at 7:00 PM.",
   "today": [
-    "11:30 AM: Manchester United at Arsenal, Premier League, Peacock/Hulu Live",
-    "4:05 PM: New York Jets at Arizona Cardinals, NFL, Hulu Live",
-    "8:20 PM: Detroit Lions at Minnesota Vikings, NFL Sunday Night Football, Peacock/Hulu Live"
+    "3:00 PM: Aston Villa at Chelsea, Premier League, Hulu Live",
+    "7:00 PM: New York Knicks at Cleveland Cavaliers, NBA, Peacock",
+    "8:15 PM: New England Patriots at Kansas City Chiefs, NFL Monday Night Football, Hulu Live (ESPN/ABC)"
   ],
   "recaps": [
     {
-      "text": "England declared on 328-8 in their second innings, set South Africa 551 to win and left them 160-2 at the close of day three at the Wanderers, with Marques Ackerman unbeaten on 108.",
+      "text": "England beat South Africa by 218 runs on day four at the Wanderers to take a 1-0 lead in the three-Test series, with Gus Atkinson taking 4-51 in the match.",
       "label": "England Test"
+    },
+    {
+      "text": "The Jets beat the Cardinals 35-14 in Arizona, leading from start to finish to move to 5-9, with Geno Smith throwing two touchdowns.",
+      "label": "Jets"
+    },
+    {
+      "text": "Arsenal beat Manchester United 3-2 at the Emirates and moved six points clear at the top of the Premier League.",
+      "spoiler": true,
+      "label": "Arsenal result"
     }
   ],
-  "lookAhead": "The Jets-Cardinals game is followed by Patriots at Chiefs on Monday night, then England's second Test starts at Centurion on 26 December at 3:00 AM New York time."
+  "lookAhead": "Stephen Bunting plays Lukas Wenig at the World Darts Championship on Tuesday at 7:30 AM New York time, and England's second Test starts at Centurion on Saturday at 3:00 AM."
 }

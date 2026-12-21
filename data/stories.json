@@ -1,42 +1,50 @@
 [
   {
-    "text": "England declared on 328-8 after a Joe Root century and set South Africa 551 to win; Marques Ackerman hit an 87-ball hundred as the hosts closed day three on 160-2.",
+    "text": "England won the first Test at the Wanderers by 218 runs on the fourth day, with Gus Atkinson taking 4-51, in Stephen Fleming's first match as coach.",
     "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket/news/13625700/englands-joe-root-scores-superb-century-vs-south-africa-in-first-test-before-marques-ackerman-slams-87-ball-ton",
-    "source": "Sky Sports",
+    "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test",
+    "source": "Dawn",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Zhou Yuelong and Wu Yize meet in the Scottish Open final in Edinburgh on Sunday, a best-of-17 played over two sessions after both won semifinals.",
-    "sport": "Snooker",
-    "url": "https://en.wikipedia.org/wiki/2026_Scottish_Open_(snooker)",
-    "source": "Wikipedia",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "The KIOTI Players' Cup in Kingston, Ontario, the final Grand Slam of Curling event of the season, finishes with its finals on Sunday.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/news/hardie-schwaller-secure-byes-to-kioti-players-cup-semifinals",
-    "source": "Grand Slam of Curling",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Stephen Bunting beat Motomu Sakai 3-0 at the World Darts Championship and will face Lukas Wenig in round two, while Jonny Clayton, Josh Rock and Chris Dobey all went out in round one.",
-    "sport": "Darts",
-    "url": "https://www.sport1.de/?p=5776614",
-    "source": "SPORT1",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "The 4-9 Jets visit the 4-9 Cardinals on Sunday, looking to bounce back from a 24-22 last-second loss to Denver with four regular-season games left.",
+    "text": "The Jets beat the Cardinals 35-14, their season-high point total, and have won three of their last four games.",
     "sport": "NFL",
-    "url": "https://www.newyorkjets.com/news/jets-cardinals-game-preview-geno-smith-kedon-slovis-week-15-12-20-2026",
+    "url": "https://www.newyorkjets.com/news/jets-cardinals-nfl-game-recap-12-20-2026",
     "source": "New York Jets",
     "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final in Edinburgh, taking his fourth ranking title and the £100,000 top prize.",
+    "sport": "Snooker",
+    "url": "https://snookerhq.com/2026/12/21/wu-yize-wins-2026-scottish-open/",
+    "source": "SnookerHQ",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Grant Hardie came from behind to beat Yannick Schwaller 7-6 in the Players' Cup final, his first Grand Slam of Curling title as a skip.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/news/hardie-captures-first-grand-slam-title-as-a-skip-at-kioti-players-cup",
+    "source": "Grand Slam of Curling",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Switzerland's Xenia Schwaller won her first Grand Slam title, edging Sweden's Isabella Wranå 7-6 in an extra end at the Players' Cup in Kingston, Ontario.",
+    "sport": "Curling",
+    "url": "https://www.thegrandslamofcurling.com/news/xenia-schwaller-wins-first-grand-slam-title-at-kioti-players-cup",
+    "source": "Grand Slam of Curling",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Tenth seed Stephen Bunting plays Lukas Wenig in round two of the World Darts Championship on Tuesday afternoon, with the session starting at 12:30 PM UK time.",
+    "sport": "Darts",
+    "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+    "source": "Alexandra Palace",
+    "kind": "event",
     "spoiler": false
   }
 ]

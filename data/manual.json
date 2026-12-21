@@ -1,13 +1,13 @@
 [
   {
-    "id": "manual-darts-worlds-evening-2026-12-19",
+    "id": "manual-darts-bunting-wenig-2026-12-22",
     "sport": "darts",
     "league": "PDC World Championship",
-    "title": "World Darts Championship evening session: Aspinall v van Schie, Pietreczko v Klose",
-    "start": "2026-12-19T19:00:00Z",
-    "timeTbc": false,
+    "title": "Stephen Bunting v Lukas Wenig (afternoon session)",
+    "start": "2026-12-22T12:30:00Z",
+    "timeTbc": true,
     "tier": "wildcard",
-    "why": "The round-one evening session starts at 7:00 PM UK (2:00 PM New York) with Nathan Aspinall against Jimmy van Schie and Ricardo Pietreczko against Daniel Klose; the order within the session is not confirmed.",
+    "why": "Tenth seed Bunting plays Lukas Wenig in round two in the afternoon session that starts 12:30 PM UK (7:30 AM New York); the exact match time within the session is not confirmed.",
     "watchKeys": ["espn"]
   }
 ]
