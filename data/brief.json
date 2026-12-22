@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-21",
-  "headline": "Monday night is Patriots at Chiefs at 8:15 PM on Hulu Live, after Villa at Chelsea at 3:00 PM and the Knicks at Cleveland at 7:00 PM.",
+  "date": "2026-12-22",
+  "headline": "Stephen Bunting's World Darts Championship session starts at 7:30 AM New York time on ESPN+, before the Independence Bowl at 8:30 PM on Hulu Live.",
   "today": [
-    "3:00 PM: Aston Villa at Chelsea, Premier League, Hulu Live",
-    "7:00 PM: New York Knicks at Cleveland Cavaliers, NBA, Peacock",
-    "8:15 PM: New England Patriots at Kansas City Chiefs, NFL Monday Night Football, Hulu Live (ESPN/ABC)"
+    "7:30 AM: Stephen Bunting v Lukas Wenig, World Darts Championship (session start; match time TBC), ESPN+",
+    "2:00 PM: Crystal Palace U21 at Luton Town, EFL Trophy, Paramount+ (may not be on US TV)",
+    "7:00 PM: New Jersey Devils at New York Rangers, NHL, MSG Networks (not on your services)",
+    "8:30 PM: Arizona State at Washington, Independence Bowl, Hulu Live"
   ],
   "recaps": [
     {
-      "text": "England beat South Africa by 218 runs on day four at the Wanderers to take a 1-0 lead in the three-Test series, with Gus Atkinson taking 4-51 in the match.",
-      "label": "England Test"
+      "text": "The Patriots beat the Chiefs 23-20 on Monday night when Tommy DeVito threw a touchdown pass to Hunter Henry with 8 seconds left, after New England trailed late.",
+      "label": "Patriots at Chiefs"
     },
     {
-      "text": "The Jets beat the Cardinals 35-14 in Arizona, leading from start to finish to move to 5-9, with Geno Smith throwing two touchdowns.",
-      "label": "Jets"
+      "text": "The Knicks lost 107-100 at Cleveland, where Cavaliers guard Sam Merrill made eight 3-pointers.",
+      "label": "Knicks"
     },
     {
-      "text": "Arsenal beat Manchester United 3-2 at the Emirates and moved six points clear at the top of the Premier League.",
-      "spoiler": true,
-      "label": "Arsenal result"
+      "text": "Ten-man Aston Villa won 2-0 at Chelsea after a VAR drama at Stamford Bridge.",
+      "label": "Premier League"
     }
   ],
-  "lookAhead": "Stephen Bunting plays Lukas Wenig at the World Darts Championship on Tuesday at 7:30 AM New York time, and England's second Test starts at Centurion on Saturday at 3:00 AM."
+  "lookAhead": "England's second Test against South Africa starts at Centurion on Saturday at 3:00 AM New York time, and the Patriots visit the Jets on Sunday at 1:00 PM."
 }

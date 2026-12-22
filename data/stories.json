@@ -1,17 +1,25 @@
 [
   {
-    "text": "England won the first Test at the Wanderers by 218 runs on the fourth day, with Gus Atkinson taking 4-51, in Stephen Fleming's first match as coach.",
-    "sport": "Cricket",
-    "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test",
-    "source": "Dawn",
+    "text": "The Patriots beat the Chiefs 23-20 on a Tommy DeVito touchdown pass to Hunter Henry with 8 seconds left, a week before they visit the Jets.",
+    "sport": "NFL",
+    "url": "http://www.espn.com/nfl/recap?gameId=401873139",
+    "source": "ESPN",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "The Jets beat the Cardinals 35-14, their season-high point total, and have won three of their last four games.",
-    "sport": "NFL",
-    "url": "https://www.newyorkjets.com/news/jets-cardinals-nfl-game-recap-12-20-2026",
-    "source": "New York Jets",
+    "text": "The Knicks lost 107-100 at Cleveland as Cavaliers guard Sam Merrill made eight 3-pointers.",
+    "sport": "NBA",
+    "url": "http://www.espn.com/nba/recap?gameId=401910160",
+    "source": "ESPN",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "England won the first Test at the Wanderers by 218 runs on the fourth day, with Gus Atkinson taking 4-51, in Stephen Fleming's first match as coach.",
+    "sport": "Cricket",
+    "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test",
+    "source": "Dawn",
     "kind": "story",
     "spoiler": false
   },
