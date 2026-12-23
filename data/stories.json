@@ -1,25 +1,33 @@
 [
   {
-    "text": "The Patriots beat the Chiefs 23-20 on a Tommy DeVito touchdown pass to Hunter Henry with 8 seconds left, a week before they visit the Jets.",
-    "sport": "NFL",
-    "url": "http://www.espn.com/nfl/recap?gameId=401873139",
+    "text": "The Rangers beat the Devils 3-2 on Tuesday as Joonas Korpisalo made 24 saves and Mika Zibanejad scored a highlight-reel goal.",
+    "sport": "NHL",
+    "url": "http://www.espn.com/nhl/recap?gameId=401892985",
     "source": "ESPN",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "The Knicks lost 107-100 at Cleveland as Cavaliers guard Sam Merrill made eight 3-pointers.",
-    "sport": "NBA",
-    "url": "http://www.espn.com/nba/recap?gameId=401910160",
-    "source": "ESPN",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "England won the first Test at the Wanderers by 218 runs on the fourth day, with Gus Atkinson taking 4-51, in Stephen Fleming's first match as coach.",
+    "text": "England must choose between Asa Tribe, Jordan Cox and a fit-again Jamie Smith for the second Test at Centurion, which starts on 26 December.",
     "sport": "Cricket",
-    "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test",
-    "source": "Dawn",
+    "url": "https://www.skysports.com/cricket/news/13626484/england-selection-dilemma-with-jamie-smith-available-for-second-test-against-south-africa-analysed-by-michael-atherton-and-james-anderson",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Beau Greaves came back from 2-0 down to beat Gabriel Clemens 3-2, winning nine straight legs to match Fallon Sherrock's run to the World Darts Championship third round.",
+    "sport": "Darts",
+    "url": "https://www.irishtimes.com/sport/2026/12/20/beau-greaves-equals-fallon-sherrock-run-with-stunning-comeback-win-at-ally-pally/",
+    "source": "Irish Times",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Defending champion Luke Littler beat Adam Sevada 3-0 in round two and will face Scott Williams in round three after the Christmas break.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/13626168/world-darts-championship-luke-littler-admits-being-cocky-during-second-round-win-and-looks-ahead-to-scott-williams",
+    "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
@@ -37,22 +45,6 @@
     "url": "https://www.thegrandslamofcurling.com/news/hardie-captures-first-grand-slam-title-as-a-skip-at-kioti-players-cup",
     "source": "Grand Slam of Curling",
     "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Switzerland's Xenia Schwaller won her first Grand Slam title, edging Sweden's Isabella Wranå 7-6 in an extra end at the Players' Cup in Kingston, Ontario.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/news/xenia-schwaller-wins-first-grand-slam-title-at-kioti-players-cup",
-    "source": "Grand Slam of Curling",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Tenth seed Stephen Bunting plays Lukas Wenig in round two of the World Darts Championship on Tuesday afternoon, with the session starting at 12:30 PM UK time.",
-    "sport": "Darts",
-    "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-    "source": "Alexandra Palace",
-    "kind": "event",
     "spoiler": false
   }
 ]

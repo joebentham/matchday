@@ -1,24 +1,23 @@
 {
-  "date": "2026-12-22",
-  "headline": "Stephen Bunting's World Darts Championship session starts at 7:30 AM New York time on ESPN+, before the Independence Bowl at 8:30 PM on Hulu Live.",
+  "date": "2026-12-23",
+  "headline": "A quiet day with no Arsenal, Jets, Mets or England fixtures: the World Darts Championship has round-two sessions at 7:30 AM and 2:00 PM New York time on ESPN+, and the Nations Championship rugby feed is currently failing.",
   "today": [
-    "7:30 AM: Stephen Bunting v Lukas Wenig, World Darts Championship (session start; match time TBC), ESPN+",
-    "2:00 PM: Crystal Palace U21 at Luton Town, EFL Trophy, Paramount+ (may not be on US TV)",
-    "7:00 PM: New Jersey Devils at New York Rangers, NHL, MSG Networks (not on your services)",
-    "8:30 PM: Arizona State at Washington, Independence Bowl, Hulu Live"
+    "7:30 AM: World Darts Championship round two, afternoon session, Alexandra Palace, ESPN+",
+    "2:00 PM: World Darts Championship round two, evening session, Alexandra Palace, ESPN+",
+    "7:30 PM: Utah Jazz at New York Knicks, NBA, MSG Networks (not on your services)"
   ],
   "recaps": [
     {
-      "text": "The Patriots beat the Chiefs 23-20 on Monday night when Tommy DeVito threw a touchdown pass to Hunter Henry with 8 seconds left, after New England trailed late.",
-      "label": "Patriots at Chiefs"
+      "text": "The Rangers beat the Devils 3-2 on Tuesday night, with Joonas Korpisalo making 24 saves and Mika Zibanejad scoring a standout goal.",
+      "label": "Devils at Rangers"
     },
     {
-      "text": "The Knicks lost 107-100 at Cleveland, where Cavaliers guard Sam Merrill made eight 3-pointers.",
-      "label": "Knicks"
+      "text": "Stephen Bunting beat Lukas Wenig 3-0 in round two of the World Darts Championship on Tuesday afternoon to reach the third round.",
+      "label": "Darts"
     },
     {
-      "text": "Ten-man Aston Villa won 2-0 at Chelsea after a VAR drama at Stamford Bridge.",
-      "label": "Premier League"
+      "text": "No. 19 Washington beat Arizona State 41-23 in the Independence Bowl.",
+      "label": "College football"
     }
   ],
   "lookAhead": "England's second Test against South Africa starts at Centurion on Saturday at 3:00 AM New York time, and the Patriots visit the Jets on Sunday at 1:00 PM."
