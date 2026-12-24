@@ -1,13 +1,5 @@
 [
   {
-    "text": "The Rangers beat the Devils 3-2 on Tuesday as Joonas Korpisalo made 24 saves and Mika Zibanejad scored a highlight-reel goal.",
-    "sport": "NHL",
-    "url": "http://www.espn.com/nhl/recap?gameId=401892985",
-    "source": "ESPN",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
     "text": "England must choose between Asa Tribe, Jordan Cox and a fit-again Jamie Smith for the second Test at Centurion, which starts on 26 December.",
     "sport": "Cricket",
     "url": "https://www.skysports.com/cricket/news/13626484/england-selection-dilemma-with-jamie-smith-available-for-second-test-against-south-africa-analysed-by-michael-atherton-and-james-anderson",
@@ -32,7 +24,7 @@
     "spoiler": false
   },
   {
-    "text": "Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final in Edinburgh, taking his fourth ranking title and the £100,000 top prize.",
+    "text": "Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final, taking his fourth ranking title and the £100,000 top prize.",
     "sport": "Snooker",
     "url": "https://snookerhq.com/2026/12/21/wu-yize-wins-2026-scottish-open/",
     "source": "SnookerHQ",
