@@ -1,9 +1,17 @@
 {
-  "date": "2026-12-24",
-  "headline": "No Arsenal, Jets, Mets or England fixtures today; the pick is Texans at Eagles on Prime Video at 8:15 PM New York time, and the Nations Championship rugby feed is currently failing.",
+  "date": "2026-12-25",
+  "headline": "Christmas Day brings the Knicks hosting the Spurs at noon and the Rams at the Seahawks at 8:15 PM New York time on Hulu Live; the Nations Championship rugby feed is failing.",
   "today": [
-    "8:15 PM: Houston Texans at Philadelphia Eagles, NFL, Prime Video"
+    "12:00 PM: San Antonio Spurs at New York Knicks, NBA, Hulu Live (ABC/ESPN)",
+    "8:15 PM: Los Angeles Rams at Seattle Seahawks, NFL, Hulu Live"
   ],
-  "recaps": [],
-  "lookAhead": "England's second Test against South Africa starts at Centurion on Saturday at 3:00 AM New York time, the Knicks host the Spurs on Christmas Day at 12:00 PM, and the Patriots visit the Jets on Sunday at 1:00 PM."
+  "recaps": [
+    {
+      "text": "Texans 17, Eagles 13 in Thursday's Christmas Eve NFL game on Prime Video."
+    },
+    {
+      "text": "England beat South Africa by 218 runs in the first Test in Johannesburg and lead the series 1-0; the second Test at Centurion starts Saturday."
+    }
+  ],
+  "lookAhead": "The World Rapid & Blitz Championships open in Istanbul on Saturday with Carlsen defending both titles, and the Patriots visit the Jets on Sunday at 1:00 PM."
 }

@@ -1,42 +1,8 @@
 [
-  {
-    "text": "England must choose between Asa Tribe, Jordan Cox and a fit-again Jamie Smith for the second Test at Centurion, which starts on 26 December.",
-    "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket/news/13626484/england-selection-dilemma-with-jamie-smith-available-for-second-test-against-south-africa-analysed-by-michael-atherton-and-james-anderson",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Beau Greaves came back from 2-0 down to beat Gabriel Clemens 3-2, winning nine straight legs to match Fallon Sherrock's run to the World Darts Championship third round.",
-    "sport": "Darts",
-    "url": "https://www.irishtimes.com/sport/2026/12/20/beau-greaves-equals-fallon-sherrock-run-with-stunning-comeback-win-at-ally-pally/",
-    "source": "Irish Times",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Defending champion Luke Littler beat Adam Sevada 3-0 in round two and will face Scott Williams in round three after the Christmas break.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13626168/world-darts-championship-luke-littler-admits-being-cocky-during-second-round-win-and-looks-ahead-to-scott-williams",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final, taking his fourth ranking title and the £100,000 top prize.",
-    "sport": "Snooker",
-    "url": "https://snookerhq.com/2026/12/21/wu-yize-wins-2026-scottish-open/",
-    "source": "SnookerHQ",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Grant Hardie came from behind to beat Yannick Schwaller 7-6 in the Players' Cup final, his first Grand Slam of Curling title as a skip.",
-    "sport": "Curling",
-    "url": "https://www.thegrandslamofcurling.com/news/hardie-captures-first-grand-slam-title-as-a-skip-at-kioti-players-cup",
-    "source": "Grand Slam of Curling",
-    "kind": "story",
-    "spoiler": false
-  }
+  {"text":"England lead South Africa 1-0 after winning the first Test by 218 runs, and must pick between Asa Tribe, Jordan Cox and a fit-again Jamie Smith for the second Test.","sport":"Cricket","url":"https://www.dawn.com/news/2053094/england-face-selection-dilemma-for-second-south-africa-test","source":"Dawn (Reuters)","kind":"story","spoiler":false},
+  {"text":"The World Rapid & Blitz Championships run 26 to 30 December in Istanbul, with Magnus Carlsen top seed and defending both titles.","sport":"Chess","url":"https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year","source":"ChessBase","kind":"event","spoiler":false},
+  {"text":"Houston beat Philadelphia 17-13 on Christmas Eve, leaving the 4-10 Eagles out of the playoff picture.","sport":"NFL","url":"https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114","source":"Fox Sports","kind":"story","spoiler":false},
+  {"text":"Defending champion Luke Littler beat Adam Sevada 3-0 in round two and will face Scott Williams in round three after the Christmas break.","sport":"Darts","url":"https://www.skysports.com/darts/news/13626168/world-darts-championship-luke-littler-admits-being-cocky-during-second-round-win-and-looks-ahead-to-scott-williams","source":"Sky Sports","kind":"story","spoiler":false},
+  {"text":"Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final, taking his fourth ranking title and the £100,000 top prize.","sport":"Snooker","url":"https://snookerhq.com/2026/12/21/wu-yize-wins-2026-scottish-open/","source":"SnookerHQ","kind":"story","spoiler":false},
+  {"text":"Grant Hardie came from behind to beat Yannick Schwaller 7-6 in the Players' Cup final, his first Grand Slam of Curling title as a skip.","sport":"Curling","url":"https://www.thegrandslamofcurling.com/news/hardie-captures-first-grand-slam-title-as-a-skip-at-kioti-players-cup","source":"Grand Slam of Curling","kind":"story","spoiler":false}
 ]
