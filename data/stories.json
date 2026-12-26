@@ -1,8 +1,42 @@
 [
-  {"text":"England lead South Africa 1-0 after winning the first Test by 218 runs, and must pick between Asa Tribe, Jordan Cox and a fit-again Jamie Smith for the second Test.","sport":"Cricket","url":"https://www.dawn.com/news/2053094/england-face-selection-dilemma-for-second-south-africa-test","source":"Dawn (Reuters)","kind":"story","spoiler":false},
-  {"text":"The World Rapid & Blitz Championships run 26 to 30 December in Istanbul, with Magnus Carlsen top seed and defending both titles.","sport":"Chess","url":"https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year","source":"ChessBase","kind":"event","spoiler":false},
-  {"text":"Houston beat Philadelphia 17-13 on Christmas Eve, leaving the 4-10 Eagles out of the playoff picture.","sport":"NFL","url":"https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114","source":"Fox Sports","kind":"story","spoiler":false},
-  {"text":"Defending champion Luke Littler beat Adam Sevada 3-0 in round two and will face Scott Williams in round three after the Christmas break.","sport":"Darts","url":"https://www.skysports.com/darts/news/13626168/world-darts-championship-luke-littler-admits-being-cocky-during-second-round-win-and-looks-ahead-to-scott-williams","source":"Sky Sports","kind":"story","spoiler":false},
-  {"text":"Wu Yize beat Zhou Yuelong 9-3 in the Scottish Open final, taking his fourth ranking title and the £100,000 top prize.","sport":"Snooker","url":"https://snookerhq.com/2026/12/21/wu-yize-wins-2026-scottish-open/","source":"SnookerHQ","kind":"story","spoiler":false},
-  {"text":"Grant Hardie came from behind to beat Yannick Schwaller 7-6 in the Players' Cup final, his first Grand Slam of Curling title as a skip.","sport":"Curling","url":"https://www.thegrandslamofcurling.com/news/hardie-captures-first-grand-slam-title-as-a-skip-at-kioti-players-cup","source":"Grand Slam of Curling","kind":"story","spoiler":false}
+  {
+    "text": "South Africa captain Temba Bavuma warned of a 'green mamba' pitch for the second Test, and fast bowler Lungi Ngidi will miss the rest of the series.",
+    "sport": "Cricket",
+    "url": "https://skysports.com/cricket/news/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-blow",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The World Rapid & Blitz Championships run 26 to 30 December in Istanbul, with Magnus Carlsen top seed and defending both titles.",
+    "sport": "Chess",
+    "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+    "source": "ChessBase",
+    "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Elliot Anderson returns to St James' Park with Manchester City, the club Newcastle sold him to for £35m in 2024, and leads the Premier League for line-breaking passes.",
+    "sport": "Football",
+    "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Tigist Gashaw won the Taipei Marathon in 2:22:43, beating the women's course record of 2:24:17 set last year, and took home $100,000.",
+    "sport": "Running",
+    "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/24/2003870019",
+    "source": "Taipei Times",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Wu Yize beat fellow Chinese player Zhou Yuelong 9-3 in the Scottish Open final in Edinburgh on 20 December.",
+    "sport": "Snooker",
+    "url": "https://www.sportinglife.com/snooker/news/snooker-results-wu-yize-beats-zhou-yuelong-9-3-in-scottish-open-final/236158",
+    "source": "Sporting Life",
+    "kind": "story",
+    "spoiler": false
+  }
 ]
