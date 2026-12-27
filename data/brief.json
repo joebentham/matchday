@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-26",
-  "headline": "England's second Test at Centurion is under way (started 3:00 AM New York time, Willow), with Manchester City at Newcastle at 3:00 PM on Peacock or Hulu Live; the Nations Championship rugby feed is still failing.",
+  "date": "2026-12-27",
+  "headline": "The Patriots visit the Jets at 1:00 PM New York time on CBS, with England's Boxing Day Test and the World Rapid Championship in Istanbul also running; the Nations Championship rugby feed is still failing.",
   "today": [
-    "3:00 AM: South Africa v England, second Test, Willow",
-    "3:00 PM: Manchester City at Newcastle United, Premier League, Peacock or Hulu Live",
-    "6:05 AM: World Rapid Championship round 1, Istanbul, Lichess (free)"
+    "1:00 PM: New England Patriots at New York Jets, NFL, Paramount+ or Hulu Live",
+    "2:00 PM: Arsenal at Crystal Palace, Premier League, Peacock or Hulu Live",
+    "10:05 AM: World Rapid Championship round 9, Istanbul, Lichess (free)"
   ],
   "recaps": [
-    {
-      "text": "England won the first Test in Johannesburg by 218 runs to lead the series 1-0; South Africa fast bowler Lungi Ngidi is out for the rest of the series with a viral infection."
-    }
+    {"text": "England bowled South Africa out for 247 on day one of the second Test at Centurion and reached 8/0 at stumps; Temba Bavuma top-scored with 84."},
+    {"text": "Manchester City won 2-1 at Newcastle on Boxing Day, with Erling Haaland and Jeremy Doku scoring for City."}
   ],
-  "lookAhead": "The Patriots visit the Jets on Sunday at 1:00 PM New York time, and the World Rapid Championship continues in Istanbul on Lichess through Monday."
+  "lookAhead": "Arsenal are at Fulham on Wednesday at 2:30 PM New York time, the College Football Playoff quarterfinals start that night, and England's third Test begins on Sunday 3 January."
 }

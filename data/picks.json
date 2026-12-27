@@ -1,25 +1,9 @@
 {
-  "cricket-1525672": {
-    "why": "England lead the series 1-0 and the second Test at Centurion started at 3:00 AM New York time, on Willow, with South Africa's captain warning of a seam-friendly 'green mamba' pitch."
-  },
-  "football-401873151": {
-    "why": "The Patriots visit the Jets at 1:00 PM New York time on Sunday 27 December, on CBS via Paramount+ or Hulu Live."
-  },
-  "soccer-401878735": {
-    "why": "Arsenal visit Crystal Palace in the Premier League at 2:00 PM New York time on Sunday 27 December, on Peacock or Hulu Live."
-  },
-  "soccer-401879191": {
-    "why": "Arsenal visit Fulham in the Premier League at 2:30 PM New York time on Wednesday 30 December, on Peacock or Hulu Live."
-  },
-  "basketball-401909097": {
-    "why": "The Knicks hosted the Spurs on Christmas Day at 12:00 PM New York time, on ABC/ESPN via Hulu Live."
-  },
-  "football-401873143": {
-    "tier": "marquee",
-    "why": "The Rams visited the Seahawks in the Christmas Day NFL night game at 8:15 PM New York time, on Hulu Live."
-  },
-  "soccer-401878732": {
-    "tier": "marquee",
-    "why": "Manchester City visit Newcastle at 3:00 PM New York time on Peacock or Hulu Live, with Elliot Anderson back at St James' Park for the first time since joining City."
-  }
+  "football-401873151": {"why": "The Patriots visit the Jets at 1:00 PM New York time on Sunday 27 December, on CBS via Paramount+ or Hulu Live."},
+  "soccer-401878735": {"why": "Arsenal visit Crystal Palace in the Premier League at 2:00 PM New York time on Sunday 27 December, on Peacock or Hulu Live."},
+  "soccer-401879191": {"why": "Arsenal visit Fulham in the Premier League at 2:30 PM New York time on Wednesday 30 December, on Peacock or Hulu Live."},
+  "soccer-401879185": {"why": "Ipswich Town visit Arsenal in the Premier League at 10:00 AM New York time on Saturday 2 January, on Peacock or Hulu Live."},
+  "cricket-1525673": {"why": "The third and final Test of England's tour of South Africa starts in Cape Town at 3:30 AM New York time on Sunday 3 January; England lead the series 1-0, on Willow."},
+  "chess-sAGCqd0u": {"tier": "wildcard", "why": "Round 9 of the World Rapid Championship in Istanbul at 10:05 AM New York time, free on Lichess; Alexey Sarana led the Open after day one with 5/5, half a point ahead of Magnus Carlsen."},
+  "football-401874299": {"tier": "marquee", "why": "Miami play Utah in a College Football Playoff quarterfinal at the Fiesta Bowl, 7:30 PM New York time on Wednesday 30 December, on Hulu Live."}
 }

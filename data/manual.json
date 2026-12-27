@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "manual-darts-2026-12-29-pm",
+    "sport": "darts",
+    "league": "PDC World Championship",
+    "title": "PDC World Darts Championship: afternoon session (Stephen Bunting v Raymond van Barneveld listed)",
+    "start": "2026-12-29T12:30:00Z",
+    "timeTbc": true,
+    "tier": "wildcard",
+    "why": "Stephen Bunting is listed against Raymond van Barneveld in the Round Three afternoon session at Alexandra Palace; the session starts at 12:30 GMT (7:30 AM New York) and his match time is not confirmed.",
+    "watchKeys": ["espn"]
+  }
+]
