@@ -1,41 +1,57 @@
 [
   {
-    "text": "England bowled South Africa out for 247 on day one of the Centurion Test and reached 8/0, with Gus Atkinson sparking a late collapse of four wickets for 34.",
-    "sport": "Cricket",
-    "url": "https://www.aninews.in/news/sports/cricket/england-bundle-south-africa-for-247-reach-80-at-stumps-on-day-1-of-boxing-day-test20261227011043/",
-    "source": "ANI",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Serbia's Alexey Sarana leads the World Rapid Championship Open with a perfect 5/5, with top seed Magnus Carlsen half a point back on 4/5.",
-    "sport": "Chess",
-    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/",
-    "source": "FIDE",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Manchester City won 2-1 at Newcastle on Boxing Day, with Erling Haaland and Jeremy Doku scoring and Jacob Murphy equalising after a Donnarumma throw.",
-    "sport": "Football",
-    "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
+    "text": "The Jets beat the Patriots 34-0, their first shutout of New England in 33 years, with backup Cade Klubnik throwing two touchdown passes.",
+    "sport": "American football",
+    "url": "https://www.espn.com/nfl/recap?gameId=401873151",
     "source": "ESPN",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Tigist Gashaw won the Taipei Marathon in 2:22:43, beating the women's course record of 2:24:17 set last year, and took home $100,000.",
-    "sport": "Running",
-    "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/24/2003870019",
-    "source": "Taipei Times",
+    "text": "Beau Greaves became the first woman to reach the last 16 of the PDC World Darts Championship, beating Jack Drayton 4-2.",
+    "sport": "Darts",
+    "url": "https://www.live-darts.com/pdc-darts-news/pdc-world-championship/greaves-and-schindler-make-history-at-ally-pally/",
+    "source": "LiveDarts",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Stephen Bunting is listed against Raymond van Barneveld in the Round Three afternoon session at Alexandra Palace on Tuesday 29 December, which starts at 12:30 GMT.",
+    "text": "Six players, including Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa and Fabiano Caruana, share the lead on 7/9 going into the final day of the World Rapid Championship.",
+    "sport": "Chess",
+    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+    "source": "ChessBase",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Gus Atkinson's 75 dragged England to 267 and a 20-run first-innings lead at Centurion, but South Africa closed day two 63 runs ahead.",
+    "sport": "Cricket",
+    "url": "https://www.skysports.com/cricket/news/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "The Knicks beat the Nets 115-106 for a 16th straight win over Brooklyn, ending a four-game losing streak.",
+    "sport": "Basketball",
+    "url": "https://medicinehatnews.com/sports/national-sports/2026/12/27/knicks-beat-the-nets-for-the-16th-straight-time-win-115-106-to-end-their-4-game-skid/",
+    "source": "The Canadian Press",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Ronnie O'Sullivan faced Ken Doherty in the quarter-finals of the British Seniors Open in Derby, with the event continuing on 28 December.",
+    "sport": "Snooker",
+    "url": "https://snookerhq.com/2026/12/27/2026-british-seniors-open-draw-preview-schedule-how-watch/",
+    "source": "Snooker HQ",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Stephen Bunting meets Raymond van Barneveld in the World Darts Championship third round on Tuesday 29 December, in a session starting at 12:30 GMT.",
     "sport": "Darts",
-    "url": "https://sports.yahoo.com/general/articles/pdc-world-darts-championship-2026-143336473.html",
-    "source": "Yahoo Sports",
+    "url": "https://www.sportinglife.com/darts/news/dont-give-me-the-microphone-raymond-van-barneveld-explains-that-speech-about-stephen-bunting-as-he-sets-up-ally-pally-rematch-with-the-bullet/236216",
+    "source": "Sporting Life",
     "kind": "event",
     "spoiler": false
   }

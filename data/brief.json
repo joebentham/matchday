@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-27",
-  "headline": "The Patriots visit the Jets at 1:00 PM New York time on CBS, with England's Boxing Day Test and the World Rapid Championship in Istanbul also running; the Nations Championship rugby feed is still failing.",
+  "date": "2026-12-28",
+  "headline": "No Tier 1 games today, but the World Rapid Chess Championship reaches its final day in Istanbul with six players level at the top; the Nations Championship rugby feed is still failing.",
   "today": [
-    "1:00 PM: New England Patriots at New York Jets, NFL, Paramount+ or Hulu Live",
-    "2:00 PM: Arsenal at Crystal Palace, Premier League, Peacock or Hulu Live",
-    "10:05 AM: World Rapid Championship round 9, Istanbul, Lichess (free)"
+    "6:05 AM to 10:05 AM: World Rapid Championship rounds 10 to 13, Istanbul, Lichess (free)",
+    "8:15 PM: New York Giants at Detroit Lions, NFL, Hulu Live"
   ],
   "recaps": [
-    {"text": "England bowled South Africa out for 247 on day one of the second Test at Centurion and reached 8/0 at stumps; Temba Bavuma top-scored with 84."},
-    {"text": "Manchester City won 2-1 at Newcastle on Boxing Day, with Erling Haaland and Jeremy Doku scoring for City."}
+    {"text": "The Jets beat the Patriots 34-0 at MetLife Stadium, their first shutout of New England in 33 years, with backup Cade Klubnik throwing two touchdown passes after Geno Smith hurt his knee early."},
+    {"text": "South Africa lead England by 63 runs after day two at Centurion, closing on 83/2 after England's Gus Atkinson made 75 to put them 20 ahead on first innings."},
+    {"text": "The Knicks beat the Nets 115-106 for a 16th straight win over Brooklyn, with Jalen Brunson and Mikal Bridges each scoring 27."}
   ],
-  "lookAhead": "Arsenal are at Fulham on Wednesday at 2:30 PM New York time, the College Football Playoff quarterfinals start that night, and England's third Test begins on Sunday 3 January."
+  "lookAhead": "Arsenal are at Fulham on Wednesday at 2:30 PM New York time, Utah play Miami in the College Football Playoff that night, and England's third Test begins on Sunday 3 January."
 }
