@@ -1,57 +1,41 @@
 [
   {
-    "text": "The Jets beat the Patriots 34-0, their first shutout of New England in 33 years, with backup Cade Klubnik throwing two touchdown passes.",
-    "sport": "American football",
-    "url": "https://www.espn.com/nfl/recap?gameId=401873151",
-    "source": "ESPN",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Beau Greaves became the first woman to reach the last 16 of the PDC World Darts Championship, beating Jack Drayton 4-2.",
-    "sport": "Darts",
-    "url": "https://www.live-darts.com/pdc-darts-news/pdc-world-championship/greaves-and-schindler-make-history-at-ally-pally/",
-    "source": "LiveDarts",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Six players, including Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa and Fabiano Caruana, share the lead on 7/9 going into the final day of the World Rapid Championship.",
+    "text": "Pranav Venkatesh, 20, won the World Rapid Championship in Istanbul on 10/13, half a point ahead of Magnus Carlsen, who drew his final game.",
     "sport": "Chess",
-    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
     "source": "ChessBase",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Gus Atkinson's 75 dragged England to 267 and a 20-run first-innings lead at Centurion, but South Africa closed day two 63 runs ahead.",
+    "text": "David Bedingham made a career-best 182 as South Africa built a 385-run lead over England on day three at Centurion.",
     "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket/news/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs",
+    "url": "https://www.skysports.com/cricket/news/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
     "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "The Knicks beat the Nets 115-106 for a 16th straight win over Brooklyn, ending a four-game losing streak.",
-    "sport": "Basketball",
-    "url": "https://medicinehatnews.com/sports/national-sports/2026/12/27/knicks-beat-the-nets-for-the-16th-straight-time-win-115-106-to-end-their-4-game-skid/",
-    "source": "The Canadian Press",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Ronnie O'Sullivan faced Ken Doherty in the quarter-finals of the British Seniors Open in Derby, with the event continuing on 28 December.",
-    "sport": "Snooker",
-    "url": "https://snookerhq.com/2026/12/27/2026-british-seniors-open-draw-preview-schedule-how-watch/",
-    "source": "Snooker HQ",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Stephen Bunting meets Raymond van Barneveld in the World Darts Championship third round on Tuesday 29 December, in a session starting at 12:30 GMT.",
+    "text": "Daryl Gurney came back from 3-1 down to beat world No. 2 Gian van Veen 4-3 and will face Gary Anderson in the last 16.",
     "sport": "Darts",
-    "url": "https://www.sportinglife.com/darts/news/dont-give-me-the-microphone-raymond-van-barneveld-explains-that-speech-about-stephen-bunting-as-he-sets-up-ally-pally-rematch-with-the-bullet/236216",
+    "url": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Martin Schindler hit a nine-darter against Krzysztof Ratajski, the 17th perfect leg in World Championship history, and won 4-2.",
+    "sport": "Darts",
+    "url": "https://www.sportinglife.com/darts/news/darts-results-martin-schindler-hits-a-nine-dart-finish-at-the-pdc-world-darts-championship-against-krzysztof-ratajski/236276",
     "source": "Sporting Life",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Beau Greaves plays Rob Cross and Luke Littler meets Cor Dekker in the World Darts Championship fourth round on Tuesday evening, starting 7 PM GMT.",
+    "sport": "Darts",
+    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+    "source": "Sky Sports",
     "kind": "event",
     "spoiler": false
   }
