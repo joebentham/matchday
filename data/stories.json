@@ -1,42 +1,42 @@
 [
   {
-    "text": "Pranav Venkatesh, 20, won the World Rapid Championship in Istanbul on 10/13, half a point ahead of Magnus Carlsen, who drew his final game.",
-    "sport": "Chess",
-    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
-    "source": "ChessBase",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "David Bedingham made a career-best 182 as South Africa built a 385-run lead over England on day three at Centurion.",
+    "text": "South Africa beat England by 191 runs at Centurion, with Kagiso Rabada and Anrich Nortje taking 4-59 each, levelling the series 1-1 ahead of the Cape Town decider.",
     "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket/news/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
+    "url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order",
     "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Daryl Gurney came back from 3-1 down to beat world No. 2 Gian van Veen 4-3 and will face Gary Anderson in the last 16.",
+    "text": "Beau Greaves called her run to the World Darts Championship last 16, the first by a woman, massive after a 4-2 loss to Rob Cross; she is now in the world's top 60.",
     "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round",
+    "url": "https://www.skysports.com/darts/news/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault",
     "source": "Sky Sports",
     "kind": "story",
     "spoiler": false
   },
   {
-    "text": "Martin Schindler hit a nine-darter against Krzysztof Ratajski, the 17th perfect leg in World Championship history, and won 4-2.",
-    "sport": "Darts",
-    "url": "https://www.sportinglife.com/darts/news/darts-results-martin-schindler-hits-a-nine-dart-finish-at-the-pdc-world-darts-championship-against-krzysztof-ratajski/236276",
-    "source": "Sporting Life",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Beau Greaves plays Rob Cross and Luke Littler meets Cor Dekker in the World Darts Championship fourth round on Tuesday evening, starting 7 PM GMT.",
+    "text": "Stephen Bunting plays Ross Smith in the World Darts Championship last 16 this evening, with the winner meeting Daryl Gurney or Gary Anderson in Friday's quarter-finals.",
     "sport": "Darts",
     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
     "source": "Sky Sports",
     "kind": "event",
+    "spoiler": false
+  },
+  {
+    "text": "Bai Yulu became the first woman to beat a world No. 1 or reigning world champion in snooker, defeating Wu Yize earlier this month.",
+    "sport": "Snooker",
+    "url": "https://www.skysports.com/snooker/news",
+    "source": "Sky Sports",
+    "kind": "story",
+    "spoiler": false
+  },
+  {
+    "text": "Hans Niemann led the open World Blitz Championship in Istanbul on 10.5 points after 13 rounds, ahead of Magnus Carlsen and Arjun Erigaisi, with the final day on 30 December.",
+    "sport": "Chess",
+    "url": "https://en.chessbase.com/",
+    "source": "ChessBase",
+    "kind": "story",
     "spoiler": false
   }
 ]

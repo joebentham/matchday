@@ -1,16 +1,15 @@
 {
-  "date": "2026-12-29",
-  "headline": "No Tier 1 games today, but the World Darts Championship has Stephen Bunting's third-round match and a Greaves v Cross, Littler v Dekker evening session; the Nations Championship rugby feed is still failing.",
+  "date": "2026-12-30",
+  "headline": "Utah play Miami in a College Football Playoff quarterfinal tonight, with Arsenal at Fulham this afternoon and Stephen Bunting facing Ross Smith in the World Darts Championship.",
   "today": [
-    "7:30 AM onwards: PDC World Darts afternoon session incl. Bunting v van Barneveld (match time TBC), ESPN+",
-    "2:00 PM: PDC World Darts evening session, Greaves v Cross and Littler v Dekker, ESPN+",
-    "2:45 PM: Luton Town at AFC Wimbledon, League One, Paramount+",
-    "3:00 PM: Peterborough United at Reading, League One, Paramount+"
+    "2:00 PM: PDC World Darts evening session, Ross Smith v Stephen Bunting first, ESPN+",
+    "2:30 PM: Arsenal at Fulham, Premier League, Peacock/Hulu Live",
+    "7:30 PM: Utah v Miami, College Football Playoff Fiesta Bowl, Hulu Live (TNT)"
   ],
   "recaps": [
-    {"text": "Pranav Venkatesh, 20, won the World Rapid Championship in Istanbul on 10/13, half a point ahead of Magnus Carlsen, who was second on 9.5."},
-    {"text": "South Africa lead England by 385 runs after day three at Centurion, closing on 405/9 after David Bedingham's 182, with Gus Atkinson taking 3-92."},
-    {"text": "Daryl Gurney beat world No. 2 Gian van Veen 4-3 in the World Darts Championship third round, and Luke Humphries and Ross Smith also went through."}
+    {"text": "South Africa beat England by 191 runs at Centurion on day four, bowling them out for 217 chasing 409, to level the series 1-1 before the Cape Town decider on 3 January."},
+    {"text": "Rob Cross beat Beau Greaves 4-2 in the last 16 of the World Darts Championship, ending her run as the first woman to reach that stage, and Luke Littler beat Cor Dekker 4-1."},
+    {"text": "Stephen Bunting beat Raymond van Barneveld 4-1 in the third round and now plays Ross Smith."}
   ],
-  "lookAhead": "Arsenal are at Fulham on Wednesday at 2:30 PM New York time, Utah play Miami in the College Football Playoff that night, and England's third Test begins on Sunday 3 January."
+  "lookAhead": "Ipswich visit Arsenal on Saturday at 10 AM New York time, the Jets host the Vikings on Sunday at 1 PM, and England's third Test starts in Cape Town on Sunday."
 }

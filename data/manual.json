@@ -1,23 +1,23 @@
 [
   {
-    "id": "manual-darts-2026-12-29-pm",
+    "id": "manual-darts-2026-12-30-eve",
     "sport": "darts",
     "league": "PDC World Championship",
-    "title": "PDC World Darts Championship: afternoon session (Stephen Bunting v Raymond van Barneveld)",
-    "start": "2026-12-29T12:30:00Z",
-    "timeTbc": true,
+    "title": "PDC World Darts Championship: evening session (Ross Smith v Stephen Bunting, Humphries v Wattimena, Joyce v Chisnall)",
+    "start": "2026-12-30T19:00:00Z",
     "tier": "wildcard",
-    "why": "Stephen Bunting plays Raymond van Barneveld in the third round, with the winner meeting Ross Smith; the session starts at 12:30 GMT (7:30 AM New York) and his match time is not confirmed.",
+    "why": "Stephen Bunting plays Ross Smith in the last 16, listed first in the session starting 7 PM GMT (2 PM New York); the winner reaches a quarter-final on Friday.",
     "watchKeys": ["espn"]
   },
   {
-    "id": "manual-darts-2026-12-29-eve",
-    "sport": "darts",
-    "league": "PDC World Championship",
-    "title": "PDC World Darts Championship: evening session (Greaves v Cross, Littler v Dekker)",
-    "start": "2026-12-29T19:00:00Z",
+    "id": "manual-cricket-2026-sa-eng-3rd-test",
+    "sport": "cricket",
+    "league": "England tour of South Africa",
+    "title": "South Africa v England, third Test, Cape Town (day 1)",
+    "start": "2027-01-03T08:30:00Z",
+    "timeTbc": true,
     "tier": "wildcard",
-    "why": "Beau Greaves, the first woman in the last 16, plays Rob Cross, and defending champion Luke Littler meets Cor Dekker; the session starts at 7 PM GMT (2 PM New York).",
-    "watchKeys": ["espn"]
+    "why": "The series is level at 1-1 after South Africa won the second Test by 191 runs, so Newlands decides it; start time unconfirmed, reported as 8:30 GMT (3:30 AM New York).",
+    "watchKeys": ["willow"]
   }
 ]
