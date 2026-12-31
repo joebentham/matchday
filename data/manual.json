@@ -1,15 +1,5 @@
 [
   {
-    "id": "manual-darts-2026-12-30-eve",
-    "sport": "darts",
-    "league": "PDC World Championship",
-    "title": "PDC World Darts Championship: evening session (Ross Smith v Stephen Bunting, Humphries v Wattimena, Joyce v Chisnall)",
-    "start": "2026-12-30T19:00:00Z",
-    "tier": "wildcard",
-    "why": "Stephen Bunting plays Ross Smith in the last 16, listed first in the session starting 7 PM GMT (2 PM New York); the winner reaches a quarter-final on Friday.",
-    "watchKeys": ["espn"]
-  },
-  {
     "id": "manual-cricket-2026-sa-eng-3rd-test",
     "sport": "cricket",
     "league": "England tour of South Africa",
@@ -17,7 +7,7 @@
     "start": "2027-01-03T08:30:00Z",
     "timeTbc": true,
     "tier": "wildcard",
-    "why": "The series is level at 1-1 after South Africa won the second Test by 191 runs, so Newlands decides it; start time unconfirmed, reported as 8:30 GMT (3:30 AM New York).",
+    "why": "The series is level at 1-1 after South Africa won the second Test, so Newlands decides it; day-one start unconfirmed, likely 10:30 local (3:30 AM New York).",
     "watchKeys": ["willow"]
   }
 ]

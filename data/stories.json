@@ -1,42 +1,9 @@
 [
-  {
-    "text": "South Africa beat England by 191 runs at Centurion, with Kagiso Rabada and Anrich Nortje taking 4-59 each, levelling the series 1-1 ahead of the Cape Town decider.",
-    "sport": "Cricket",
-    "url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Beau Greaves called her run to the World Darts Championship last 16, the first by a woman, massive after a 4-2 loss to Rob Cross; she is now in the world's top 60.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Stephen Bunting plays Ross Smith in the World Darts Championship last 16 this evening, with the winner meeting Daryl Gurney or Gary Anderson in Friday's quarter-finals.",
-    "sport": "Darts",
-    "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-    "source": "Sky Sports",
-    "kind": "event",
-    "spoiler": false
-  },
-  {
-    "text": "Bai Yulu became the first woman to beat a world No. 1 or reigning world champion in snooker, defeating Wu Yize earlier this month.",
-    "sport": "Snooker",
-    "url": "https://www.skysports.com/snooker/news",
-    "source": "Sky Sports",
-    "kind": "story",
-    "spoiler": false
-  },
-  {
-    "text": "Hans Niemann led the open World Blitz Championship in Istanbul on 10.5 points after 13 rounds, ahead of Magnus Carlsen and Arjun Erigaisi, with the final day on 30 December.",
-    "sport": "Chess",
-    "url": "https://en.chessbase.com/",
-    "source": "ChessBase",
-    "kind": "story",
-    "spoiler": false
-  }
+  {"text": "Utah beat Miami 35-18 in the Fiesta Bowl, outscoring them 28-8 in the second half, to reach the Sugar Bowl semifinal at 14-0.", "sport": "College football", "url": "https://www.sltrib.com/sports/utah-utes/2026/12/30/utah-beats-miami-fiesta-bowl/", "source": "Salt Lake Tribune", "kind": "story", "spoiler": false},
+  {"text": "Arsenal fought back to beat Fulham 2-1 at Craven Cottage and move six points clear at the top of the Premier League.", "sport": "Football", "url": "https://www.skysports.com/football/news/13626749/fulham-1-2-arsenal-gunners-go-six-points-clear-at-top-of-premier-league-as-pressure-mounts-on-alvaro-arbeloa", "source": "Sky Sports", "kind": "story", "spoiler": true},
+  {"text": "Beau Greaves lost 4-2 to Rob Cross in the World Darts Championship last 16, the furthest a woman has reached, and Cross now faces Luke Littler.", "sport": "Darts", "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace", "source": "Sky Sports", "kind": "story", "spoiler": false},
+  {"text": "Ross Smith beat Stephen Bunting 4-2 to reach the World Darts Championship quarterfinals, where he plays Gary Anderson on 1 January.", "sport": "Darts", "url": "https://www.live-darts.com/pdc-darts-news/pdc-world-championship/humphries-anderson-and-smith-romp-into-quarter-finals/", "source": "LiveDarts", "kind": "story", "spoiler": false},
+  {"text": "Pranav V and Lei Tingjie won their first world rapid chess titles in the open and women's sections.", "sport": "Chess", "url": "https://chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships", "source": "Chess.com", "kind": "story", "spoiler": false},
+  {"text": "England face South Africa in a series-deciding third Test at Newlands from 3 January after South Africa levelled 1-1 at Centurion.", "sport": "Cricket", "url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order", "source": "Sky Sports", "kind": "event", "spoiler": false},
+  {"text": "The Vikings are 4.5-point favorites at the Jets on Sunday, having won the last four meetings between the teams.", "sport": "NFL", "url": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026", "source": "Sports Illustrated", "kind": "story", "spoiler": false}
 ]

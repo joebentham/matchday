@@ -1,15 +1,17 @@
 {
-  "date": "2026-12-30",
-  "headline": "Utah play Miami in a College Football Playoff quarterfinal tonight, with Arsenal at Fulham this afternoon and Stephen Bunting facing Ross Smith in the World Darts Championship.",
+  "date": "2026-12-31",
+  "headline": "A quiet New Year's Eve with Ravens at Bengals on Prime Video at 8:15 PM, before the College Football Playoff quarterfinals resume on New Year's Day.",
   "today": [
-    "2:00 PM: PDC World Darts evening session, Ross Smith v Stephen Bunting first, ESPN+",
-    "2:30 PM: Arsenal at Fulham, Premier League, Peacock/Hulu Live",
-    "7:30 PM: Utah v Miami, College Football Playoff Fiesta Bowl, Hulu Live (TNT)"
+    "4:00 PM: Denver Nuggets at Minnesota Timberwolves, NBA, Prime Video",
+    "8:15 PM: Baltimore Ravens at Cincinnati Bengals, NFL, Prime Video",
+    "9:00 PM: New York Knicks at Phoenix Suns, NBA, NBA TV (not owned)",
+    "9:00 PM: New York Rangers at Dallas Stars, NHL, MSG Networks (not owned)"
   ],
   "recaps": [
-    {"text": "South Africa beat England by 191 runs at Centurion on day four, bowling them out for 217 chasing 409, to level the series 1-1 before the Cape Town decider on 3 January."},
-    {"text": "Rob Cross beat Beau Greaves 4-2 in the last 16 of the World Darts Championship, ending her run as the first woman to reach that stage, and Luke Littler beat Cor Dekker 4-1."},
-    {"text": "Stephen Bunting beat Raymond van Barneveld 4-1 in the third round and now plays Ross Smith."}
+    {"text": "Arsenal came from behind to win at Fulham, going six points clear at the top of the Premier League.", "spoiler": true, "label": "Arsenal result"},
+    {"text": "Utah beat Miami 35-18 in the Fiesta Bowl, outscoring them 28-8 in the second half, and will play the Iowa-Notre Dame winner in the Sugar Bowl semifinal."},
+    {"text": "Ross Smith beat Stephen Bunting 4-2 in the World Darts Championship last 16, ending Bunting's run; Smith meets Gary Anderson in the quarterfinals on 1 January."},
+    {"text": "South Africa beat England by 191 runs in the second Test at Centurion to level the series 1-1 ahead of the Cape Town decider."}
   ],
-  "lookAhead": "Ipswich visit Arsenal on Saturday at 10 AM New York time, the Jets host the Vikings on Sunday at 1 PM, and England's third Test starts in Cape Town on Sunday."
+  "lookAhead": "Iowa play Notre Dame at noon on Friday, Ipswich visit Arsenal at 10 AM on Saturday, the Jets host the Vikings at 1 PM on Sunday, and England's deciding Test starts in Cape Town on Sunday."
 }
