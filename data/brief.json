@@ -1,22 +1,19 @@
 {
-  "date": "2027-01-01",
-  "headline": "New Year's Day brings three College Football Playoff quarterfinals, starting with Iowa v Notre Dame at noon on Hulu Live.",
+  "date": "2027-01-02",
+  "headline": "Arsenal host Ipswich at 10 AM on Peacock, with the storm-postponed Rose Bowl at 4 PM and the World Darts semi-finals this afternoon.",
   "today": [
-    "12:00 PM: Iowa at Notre Dame, College Football Playoff quarterfinal (Cotton Bowl), Hulu Live",
-    "3:00 PM: Everton at Leeds United, Premier League, Hulu Live",
-    "4:00 PM: BYU at Georgia, College Football Playoff quarterfinal (Peach Bowl), Hulu Live",
-    "8:00 PM: Texas at Wake Forest, College Football Playoff quarterfinal (Rose Bowl), Hulu Live"
+    "10:00 AM: Ipswich Town at Arsenal, Premier League, Peacock",
+    "4:00 PM: Texas at Wake Forest, College Football Playoff quarterfinal (Rose Bowl, postponed from Thursday), Hulu Live",
+    "2:30 PM (TBC): World Darts Championship semi-finals, Joyce v Smith then Littler v Humphries, ESPN+",
+    "5:00 PM: New York Knicks at Denver Nuggets, NBA TV (not on your services)"
   ],
   "recaps": [
     {
-      "text": "The Bengals beat the Ravens 37-30 in overtime on Prime Video on New Year's Eve."
+      "text": "Notre Dame beat Iowa 34-21 in the Cotton Bowl and Georgia beat BYU 31-15 in the Peach Bowl, so the Irish face Utah in the Sugar Bowl on 15 January."
     },
     {
-      "text": "The Rangers won 5-4 at Dallas, while the Knicks lost 121-102 at Phoenix."
-    },
-    {
-      "text": "Utah beat Miami 35-18 in the Fiesta Bowl and will face the Iowa-Notre Dame winner in the Sugar Bowl semifinal."
+      "text": "Luke Littler beat Rob Cross 5-3 and Ross Smith beat Gary Anderson 5-2 in the World Darts quarter-finals; Luke Humphries and Ryan Joyce also won."
     }
   ],
-  "lookAhead": "Ipswich visit Arsenal at 10 AM on Saturday, the Jets host the Vikings at 1 PM on Sunday, and England's deciding third Test against South Africa starts in Cape Town on Sunday."
+  "lookAhead": "The Jets host the Vikings at 1 PM on Sunday, the World Darts final is on Sunday, and England's deciding third Test against South Africa starts in Cape Town that morning."
 }

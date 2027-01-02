@@ -7,7 +7,29 @@
     "start": "2027-01-03T08:30:00Z",
     "timeTbc": true,
     "tier": "wildcard",
-    "why": "The series is level at 1-1 after South Africa won the second Test, so Newlands decides it; day-one start unconfirmed, likely 10:30 local (3:30 AM New York).",
+    "why": "The series is level at 1-1, so the Newlands Test decides it; the 08:30 UK start is from one preview and is unconfirmed, which is 3:30 AM New York.",
     "watchKeys": ["willow"]
+  },
+  {
+    "id": "manual-darts-2027-worlds-semis",
+    "sport": "darts",
+    "league": "PDC World Darts Championship",
+    "title": "World Darts Championship semi-finals: Joyce v Smith, Littler v Humphries",
+    "start": "2027-01-02T19:30:00Z",
+    "timeTbc": true,
+    "tier": "wildcard",
+    "why": "Luke Littler and Luke Humphries meet in a semi-final at Alexandra Palace after both won their quarter-finals; reports give the evening session start as 19:30 to 19:45 GMT, so the time is unconfirmed.",
+    "watchKeys": ["espn", "hulu"]
+  },
+  {
+    "id": "manual-darts-2027-worlds-final",
+    "sport": "darts",
+    "league": "PDC World Darts Championship",
+    "title": "World Darts Championship final",
+    "start": "2027-01-03T19:45:00Z",
+    "timeTbc": true,
+    "tier": "wildcard",
+    "why": "The final is on Sunday 3 January at Alexandra Palace; the start time is unconfirmed.",
+    "watchKeys": ["espn", "hulu"]
   }
 ]
